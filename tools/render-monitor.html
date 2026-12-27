@@ -1,24 +1,73 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZeRoFrames · Render monitor</title>
+<title>ZeRoFrames · Render dashboard</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101215;color:#f3f4f6;font:15px "Segoe UI",sans-serif;--mint:#a1efca;--dim:#adb4bc}main{width:min(1120px,94vw);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:26px 0;border-bottom:1px solid #383c41}header b{font-size:21px;letter-spacing:-1px}b i{color:var(--mint)}small,footer,dt,#log{color:var(--dim)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:9px}#online{font-size:13px;color:var(--mint)}h1{font-size:clamp(24px,3vw,38px);letter-spacing:-1.1px;line-height:1.16;margin:14px 0}h2{font-size:17px;margin:28px 0 12px}section{display:grid;grid-template-columns:43% 57%;margin:26px 0;background:#1a1d22;border:1px solid #30343b;border-radius:16px;overflow:hidden}figure{margin:0;height:clamp(415px,57vh,630px);background:#090b0e;position:relative;display:grid;place-items:center}img{width:100%;height:100%;object-fit:contain;position:absolute}figcaption{position:absolute;bottom:14px;left:15px;background:#101215cf;padding:6px 12px;border-radius:6px;font-size:12px}article{padding:clamp(18px,3vw,42px);display:flex;flex-direction:column;justify-content:center}#engine,dt{font-size:11px;letter-spacing:1.5px;font-weight:650;text-transform:uppercase}#stage{color:#d0d6de;font-size:18px}#state{border:1px solid currentColor;border-radius:18px;padding:5px 14px}#number{font-size:44px;letter-spacing:-2px;font-weight:600}#readout{margin:26px 0 6px;align-items:baseline}progress{appearance:none;width:100%;height:8px;border:0}progress::-webkit-progress-bar{background:#353940;border-radius:4px}progress::-webkit-progress-value{background:var(--mint);border-radius:4px}dl{display:flex;gap:28px;margin:32px 0}dd{margin:6px 0 0;font-variant-numeric:tabular-nums;font-size:18px}#log{font:12px Consolas,monospace;overflow-wrap:anywhere;line-height:1.6}button{border:0;color:inherit;background:none;display:grid;grid-template-columns:1.1fr 1.8fr 1fr .8fr;gap:10px;padding:15px 12px;text-align:left;width:100%;font:inherit;cursor:pointer;border-top:1px solid #383c41}button:hover,button.sel{background:#22272d}button span:last-child{text-align:right}footer{font-size:12px;margin:32px 0 20px}#history{max-height:335px;overflow:auto}#auto{color:var(--mint);font-size:14px;cursor:pointer}#detail{color:#f5b678;white-space:pre-wrap;overflow-wrap:anywhere}
-@media(max-width:740px){section{grid-template-columns:1fr}figure{height:40vh}button{grid-template-columns:1fr 1fr;font-size:13px}dl{gap:20px}dd{font-size:15px}}
+:root{color-scheme:dark;--gold:#ffd458;--orange:#ff862c;--line:#ffffff15;--dim:#bcb5aa;--gradient:linear-gradient(105deg,#ffe275,#ffb123 57%,#ff7629)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 78% 0,#47270865,transparent 48%),#100f0e;color:#fff9eb;font:15px/1.45 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+main{width:min(1080px,92%);margin:auto;padding:26px 0}
+header,.row,footer,label,header b{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin-bottom:24px}header b{font-size:22px;letter-spacing:-.8px}header small{border-left:1px solid #ffffff38;color:var(--dim);padding-left:16px;font-weight:400;letter-spacing:0;font-size:15px}
+header i{display:grid;place-items:center;width:36px;height:36px;color:#231500;background:var(--gradient);border-radius:11px;box-shadow:0 4px 24px #ee831225;font:italic 1000 25px Arial}
+#online,#state{border-radius:30px;font-size:13px;padding:5px 13px;background:#ffb5290e;border:1px solid #ffb52935;color:var(--gold);font-weight:600;text-transform:capitalize}
+#online:before{content:'';display:inline-block;background:currentColor;width:7px;height:7px;border-radius:50%;margin-right:8px;box-shadow:0 0 10px currentColor;animation:pulse 2.2s infinite}
+@keyframes pulse{50%{opacity:.48}}
+#retry{background:#402919;color:#ffe5a5;padding:12px 18px;border-radius:12px;margin-bottom:15px}
+section{display:grid;grid-template-columns:34% minmax(0,1fr);background:linear-gradient(125deg,#25231f,#191816 65%,#221b13);border:1px solid #ffcd722a;box-shadow:0 15px 48px #0003;border-radius:26px;padding:15px}
+figure{margin:0;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse,#352a1d,#0e0d0c 72%);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-height:375px}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+figcaption{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);padding:6px 12px;border:1px solid #ffffff23;border-radius:9px;white-space:nowrap;background:#10100edf;font-size:12px}
+article{padding:14px clamp(16px,3vw,40px) 10px;min-width:0}
+#engine,dt,.head,footer{font:600 12px/1.5 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.45px;color:var(--dim)}
+#engine{color:var(--gold);letter-spacing:2px}#engine:before{content:'◈';font-size:18px;vertical-align:middle;margin-right:8px}
+h1,h2{letter-spacing:-.045em;line-height:1.15}h1{font-size:clamp(28px,4vw,44px);margin:16px 0 5px;overflow-wrap:anywhere}
+#stage,#frames,#retry,#empty{color:var(--dim)}
+#readout{margin:26px 0 12px;align-items:baseline}
+#number{font-size:clamp(36px,5vw,58px);font-weight:700;line-height:1;letter-spacing:-.055em;background:var(--gradient);background-clip:text;color:transparent}
+dd,#frames,button span:last-child{font-variant-numeric:tabular-nums}
+.track{height:10px;border-radius:12px;background:#ffffff12;overflow:hidden}
+#fill{height:100%;border-radius:inherit;background:var(--gradient);width:0;transition:width .72s cubic-bezier(.22,.68,.25,1)}
+#fill.running:after{content:'';display:block;height:100%;background:linear-gradient(100deg,transparent 35%,#fff7,transparent 65%);background-size:300% 100%;animation:flow 2.2s linear infinite}
+@keyframes flow{from{background-position:100%}to{background-position:0}}
+dl{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 18px}
+dl div+div{border-left:1px solid var(--line);padding-left:clamp(10px,2vw,26px)}
+dd{margin:4px 0 0;font-size:clamp(15px,2vw,21px);font-weight:600;letter-spacing:-.03em}
+#log{font:12px/1.5 monospace;color:var(--dim);overflow-wrap:anywhere;border-top:1px solid var(--line);padding-top:14px}#detail{color:#ffbd75}
+h2{font-size:23px;margin:29px 0 18px}label{font-size:14px;cursor:pointer;gap:9px;color:#f8e7c9}
+input{appearance:none;border-radius:20px;background:#504a41;width:37px;height:21px;padding:3px;transition:background .2s;cursor:pointer}
+input:checked{background:var(--gradient)}input:before{content:'';display:block;width:15px;height:15px;background:#17140e;border-radius:50%;transition:transform .22s}input:checked:before{transform:translateX(16px)}
+.head,button{display:grid;width:100%;grid-template-columns:26% 43% 19% 12%;text-align:left;padding:13px 20px;align-items:center}
+.head{background:#ffffff05;font-size:11px}.head span:last-child,button span:last-child{text-align:right}
+.list{background:#191816;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+button{font:inherit;font-size:14px;color:#eee8dd;background:transparent;border:none;border-top:1px solid var(--line);cursor:pointer;transition:background .22s}
+button span{overflow-wrap:anywhere}button span:first-child{font-weight:600}button span:nth-child(2){color:var(--dim)}button span:nth-child(3){text-transform:capitalize}button:hover{background:#ffffff08}
+button.sel{background:linear-gradient(95deg,#ffab1521,#ffab1507);box-shadow:inset 3px 0 var(--gold)}button:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+#history:empty:after{content:'Start a preview or final render to see jobs here.';display:block;padding:22px;color:var(--dim)}
+footer{margin-top:22px;font-size:10px}
+@media(max-width:760px){main{padding:16px 0}header small,.head{display:none}section{grid-template-columns:1fr;padding:9px}figure{min-height:300px;height:38vh}article{padding:16px 8px 9px}#frames,dt{font-size:11px;letter-spacing:0}dd{font-size:14px}button{grid-template-columns:1fr auto;gap:4px 12px;padding:12px 15px}button span:nth-child(2){grid-area:2/1;font-size:12px}button span:nth-child(3){text-align:right}h2{font-size:19px}header b{font-size:19px}#online{font-size:12px}footer{letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
-<main><header><b><i>◩</i> ZeRoFrames <small> / Render monitor</small></b><span id="online">Connecting…</span></header>
-<div hidden id="retry" role="alert" style="background:#382c21;padding:16px;margin-top:18px;border-radius:10px">Updates paused. Showing the last known frame. Reconnecting automatically. If the computer restarted, open <b>Render Monitor.cmd</b> in the editing engine folder.</div>
-<section><figure><small id="empty">Waiting for a frame</small><img hidden alt="Latest saved Blender frame"><figcaption id="caption">Live preview</figcaption></figure>
-<article><div class="row"><span id="engine">Local queue</span><span id="state">Idle</span></div>
-<h1 id="project">Waiting for a job</h1><div id="stage"></div><div id="readout" class="row"><span id="number">—</span><span id="frames"></span></div><progress max="100" value="0"></progress>
+<main>
+<header><b><i>Z</i> ZeRoFrames <small>Render dashboard</small></b><span role="status" id="online">Connecting</span></header>
+<div hidden id="retry" role="alert">Updates paused. Reconnecting automatically. If the server stopped, run <code>npm run monitor</code> and open the address it prints.</div>
+<section>
+<figure><small id="empty">Waiting for a frame</small><img hidden alt="Latest saved Blender frame"><figcaption id="caption">Live preview</figcaption></figure>
+<article>
+<div class="row"><span id="engine">Local queue</span><span id="state">Idle</span></div>
+<h1 id="project">Ready to render</h1><div id="stage">Run npm run demo to start a test.</div>
+<div class="row" id="readout"><span id="number">—</span><span id="frames"></span></div>
+<div class="track" role="progressbar" aria-label="Render progress"><div id="fill"></div></div>
 <dl><div><dt>Elapsed</dt><dd id="elapsed">—</dd></div><div><dt>Remaining</dt><dd id="eta">—</dd></div><div><dt>Last update</dt><dd id="update">—</dd></div></dl>
-<div id="log"></div><div id="detail"></div></article></section>
-<div class="row"><h2>Render history</h2><label id="auto"><input type="checkbox" checked> Follow latest</label></div><div id="history"></div>
-<footer><span>Local only · Updates every second</span><span>Blender / Remotion</span></footer></main>
+<div id="log"></div><div id="detail"></div>
+</article></section>
+<div class="row"><h2>Render history</h2><label><input type="checkbox" checked> Follow latest</label></div>
+<div class="list"><div class="head"><span>Project</span><span>Engine & stage</span><span>Status</span><span>Progress</span></div><div id="history"></div></div>
+<footer><span>Local only · Refreshes every second</span><span>Blender / Remotion</span></footer></main>
 <script>
 const $=s=>document.querySelector(s),put=(s,v)=>$('#'+s).textContent=v
 const duration=n=>{if(n==null||!Number.isFinite(n))return '—';n=Math.max(0,Math.round(n));return [Math.floor(n/3600),Math.floor(n/60)%60,n%60].map(x=>String(x).padStart(2,'0')).join(':')}
-const tone=s=>({error:'#ff8781',stalled:'#ffbd75',completed:'#a1efca',running:'#9dd8ff'})[s]||'#c0c4ce'
+const tone=s=>({error:'#ff8781',stalled:'#ffbd75',completed:'#ffd458',running:'#ff9d38'})[s]||'#c0c4ce'
 let chosen='',last='',snapshot=[],oldList=''
 function display(jobs){
  snapshot=jobs
@@ -27,17 +76,20 @@ function display(jobs){
  chosen=job.id
  const j=job,pct=Math.min(100,Number(j.percent)||0),finished=j.state==='completed'
  put('engine',j.engine);put('project',j.project.replaceAll('_',' '));put('stage',j.stage);put('state',j.state);$('#state').style.color=tone(j.state)
- put('number',j.total?pct.toFixed(1)+'%':'—');$('progress').value=pct
+ put('number',j.total?pct.toFixed(1)+'%':'—');$('#fill').style.width=pct+'%'
+ $('#fill').classList.toggle('running',j.state==='running')
+ if(j.total)$('.track').setAttribute('aria-valuenow',pct)
+ else $('.track').removeAttribute('aria-valuenow')
  put('frames',j.total?j.frame.toLocaleString()+' / '+j.total.toLocaleString()+' frames':'Preparing render')
  put('update',new Date(j.updated).toLocaleTimeString());put('eta',finished?'Done':duration(j.eta));put('elapsed',duration(((finished||j.state==='error'?Date.parse(j.updated):Date.now())-Date.parse(j.started))/1000))
  put('log',j.log);put('detail',j.detail||'')
  const still=j.preview?j:jobs.find(x=>x.project===j.project&&x.preview&&x.started<=j.started)
  let url=still?still.preview+'?t='+encodeURIComponent(still.updated):''
- if(url!==last){last=url;if(url){const p=new Image();p.onload=()=>{if(last===url){$('img').src=url;$('img').hidden=false}};p.onerror=()=>{last=''};p.src=url}else $('img').hidden=true}
- put('empty',j.engine==='Remotion'?'Remotion composition · progress only':'Waiting for a frame');put('caption',j.preview?'Saved frame '+j.frame:still?'Earlier Blender frame · '+still.stage:'Job status')
+ if(url!==last){if(!url||url.split('?')[0]!==last.split('?')[0])$('img').hidden=true;last=url;if(url){const p=new Image();p.onload=()=>{if(last===url){$('img').src=url;$('img').hidden=false}};p.onerror=()=>{if(last===url){last='';$('#empty').hidden=false}};p.src=url}else $('img').hidden=true}
+ $('#empty').hidden=!!url;put('empty',j.engine==='Remotion'?'Remotion composition · progress only':'Waiting for a frame');put('caption',j.preview?'Saved frame '+j.frame:still?'Earlier Blender frame · '+still.stage:'Job status')
  const key=chosen+JSON.stringify(jobs.map(x=>[x.id,x.state,x.frame,x.stage]))
  if(key===oldList)return;oldList=key
- $('#history').replaceChildren(...jobs.map(x=>{const el=document.createElement('button');if(x.id===chosen)el.className='sel'
+ $('#history').replaceChildren(...jobs.map(x=>{const el=document.createElement('button');if(x.id===chosen)el.className='sel';el.setAttribute('aria-pressed',String(x.id===chosen))
  for(const value of [x.project,x.engine+' · '+x.stage,x.state,x.total?x.percent+'%':'—']){let v=document.createElement('span');v.textContent=value;if(value===x.state)v.style.color=tone(value);el.append(v)}
  el.onclick=()=>{chosen=x.id;$('input').checked=false;display(snapshot)};return el}))
 }
@@ -49,6 +101,6 @@ async function update(){try{
   if(!res.ok)throw Error('Status unavailable')
   display((await res.json()).jobs)
  }finally{clearTimeout(timer)}
- $('#retry').hidden=true;put('online','●  Live');$('#online').style.color='#a1efca'
-}catch{$('#retry').hidden=false;put('online','●  Reconnecting');$('#online').style.color='#ff8781'}finally{setTimeout(update,1000)}}update()
+ $('#retry').hidden=true;put('online','Live');$('#online').style.color='#ffd458'
+}catch{$('#retry').hidden=false;put('online','Reconnecting');$('#online').style.color='#ff8781'}finally{setTimeout(update,1000)}}update()
 </script></html>

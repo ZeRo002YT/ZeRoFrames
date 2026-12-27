@@ -16,13 +16,22 @@ writeFileSync('REVIEW.html',`<!doctype html><html lang="en"><meta charset="utf-8
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' file: data:; style-src 'unsafe-inline'">
 <title>ZeRoFrames · Repository review</title>
 <style>
-*{box-sizing:border-box}body{background:#0b1018;color:#d6deeb;margin:0 auto;padding:28px 5%;max-width:1080px;font:16px/1.62 system-ui}
-header{display:flex;justify-content:space-between;align-items:center;color:#79f5cc;letter-spacing:2px;font: bold 13px monospace;margin-bottom:24px}
-h1,h2,h3{color:#fff;line-height:1.22;letter-spacing:-.03em}h2,section{border-top:1px solid #2a3949;padding-top:28px;margin-top:38px}
-a{color:#77e8cc;text-underline-offset:4px}img{max-width:100%;border-radius:12px}img[align=right]{margin:0 0 26px 30px}
-pre,code{background:#152131;border-radius:6px;font-size:.94em}pre{padding:18px;overflow:auto}code{padding:3px 5px}
-table{width:100%;border-collapse:collapse}td,th{padding:12px 16px;border:1px solid #283747;text-align:left;overflow-wrap:anywhere}th{color:white;background:#14212f}
-td:first-child{min-width:130px}li{margin:.5em 0}section{clear:both}summary{cursor:pointer;color:#79f5cc}
-@media(max-width:650px){img[align=right]{display:block;float:none;margin:auto}body{font-size:14px}td,th{padding:8px}table{display:block;overflow:auto}}
-</style><body id="top"><header><span>ZeRo002YT / ZEROFRAMES</span><span>LOCAL REVIEW</span></header>${main.replace('<br clear="right">','<br clear="right">'+player)}${sections}</body></html>`)
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px;color-scheme:dark}
+body{margin:0 auto;padding:0 4% 72px;max-width:1130px;background:radial-gradient(ellipse at top,#382210,transparent 840px) no-repeat,#110f0e;color:#e5ded3;font:16px/1.68 "Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere}
+body>p:first-child{margin:0 -3% 30px}body>p:first-child img{border-radius:0 0 24px 24px;display:block;box-shadow:0 24px 64px #0005}
+h1,h2,h3{color:#fff6e2;line-height:1.17;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(37px,5vw,54px);margin:0 0 12px}h2,section{border-top:1px solid #ffca6829;padding-top:32px;margin-top:46px}
+h2{font-size:clamp(27px,3.5vw,35px)}h2:before{content:'';display:inline-block;width:7px;height:.81em;background:linear-gradient(#ffde53,#ff7928);border-radius:6px;margin-right:14px}
+h3{font-size:22px;margin:30px 0 12px;color:#ffd070}strong{color:#fff4d9}a{color:#ffbf50;text-decoration-color:#ffb23570;text-underline-offset:4px;transition:color .2s}a:hover{color:#fff2bc}
+img,video{max-width:100%;border-radius:16px}img[align=right]{margin:0 0 26px 34px}video{display:block;margin:14px auto}
+blockquote,pre,details{margin:20px 0;padding:16px 24px;background:linear-gradient(105deg,#302315,#201c18);border:1px solid #ffbf482b;border-radius:14px}
+blockquote{border-left:4px solid #ffa833;color:#ffefd3}blockquote p:first-child{margin-top:0}blockquote p:last-child{margin-bottom:0}
+pre,code{background:#24201b;border-radius:7px;font:14px/1.65 Consolas,monospace;color:#ffda81}pre{overflow:auto;border-radius:12px}code{padding:3px 5px}pre code{padding:0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#1b1815;border-radius:14px;border:1px solid #ffcd7720;overflow:hidden}
+td,th{padding:13px 17px;text-align:left;vertical-align:top}td{border-top:1px solid #ffffff10}th{color:#ffd66a;background:#302415}
+td:first-child{min-width:134px}li{margin:.58em 0}li::marker{color:#ffa534}section{clear:both}summary{cursor:pointer;font-weight:600;color:#ffcf54}
+@media(max-width:650px){img[align=right]{display:block;float:none;margin:0 auto 24px}body{font-size:15px}td,th{padding:10px}table{display:block;overflow:auto}blockquote,pre{padding:14px}td:first-child{min-width:94px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style><body id="top">${main.replace('<br clear="right">','<br clear="right">'+player)}${sections}</body></html>`)
 console.log('Open REVIEW.html locally.')

@@ -1,0 +1,5385 @@
+============================================================
+GENERAL VIDEO INFORMATION
+============================================================
+
+VIDEO TITLE:
+
+The Flight That Could Celebrate New Year's Twice
+
+ALTERNATIVE TITLES:
+
+- The People Who Tried to Celebrate 2024 Twice
+- The Flight That Landed in the Wrong Year
+- These Passengers Tried to Travel Back in Time
+- The Most Unfortunate Flight Delay Ever
+- Imagine Celebrating 2027 Twice
+
+PROJECT NAME:
+
+ZeRoFrames_The_New_Year_Flight
+
+TOPIC:
+
+The real story of United Airlines Flight UA200, which was
+scheduled to depart Guam in 2024 and arrive in Hawaii
+during the final evening of 2023.
+
+The flight was promoted as an opportunity for passengers
+to experience two New Year's celebrations.
+
+Unfortunately, a substantial delay caused them to arrive
+34 minutes after midnight.
+
+MAIN FACT:
+
+Because Guam and Hawaii are separated by the International
+Date Line and operate in different time zones, passengers
+can travel eastward from Guam to Hawaii and arrive on the
+previous calendar date.
+
+On January 1, 2024, United Airlines Flight UA200 was
+scheduled to leave Guam at 7:35 AM and arrive in Honolulu
+at 6:50 PM on December 31, 2023.
+
+This would have allowed passengers to celebrate the arrival
+of 2024 twice.
+
+However, the flight departed several hours late.
+
+It eventually arrived in Honolulu at 12:34 AM on
+January 1, 2024.
+
+The passengers missed their second midnight celebration
+by just 34 minutes.
+
+WHAT THE VIEWER SHOULD LEARN:
+
+- How someone can celebrate New Year's Eve twice.
+- Why passengers can arrive on an earlier calendar date
+  than their departure date.
+- Where Guam and Hawaii are located.
+- How the International Date Line works.
+- Why this particular flight was promoted.
+- What happened to United Airlines Flight UA200.
+- How a flight delay ruined the unusual opportunity.
+
+STYLE:
+
+Z — PREMIUM CINEMATIC REALISM
+
+Use the established ZeRoFrames Style Z storytelling,
+editing, branding, subtitles, and Zero reactions.
+
+For this particular video, significantly prioritize
+hyperrealistic environmental modeling, aircraft modeling,
+lighting, reflections, and cinematic rendering.
+
+The final visual quality should resemble a premium
+cinematic aviation commercial combined with an entertaining
+animated documentary.
+
+This video needs to be among the most visually impressive
+productions on the channel.
+
+VISUAL PRIORITIES:
+
+1. Highly detailed Boeing 777-300ER.
+2. Physically believable volumetric clouds.
+3. Realistic atmospheric scattering.
+4. Cinematic sunrise and sunset lighting.
+5. Physically based reflections.
+6. Detailed airport architecture.
+7. High-quality character models.
+8. Natural facial expressions.
+9. Realistic cinematic fireworks.
+10. Detailed aircraft cabin.
+11. Accurate movement and flight physics.
+12. High-quality ambient occlusion and contact shadows.
+13. Dramatic camera movement.
+14. Beautiful Christmas and New Year decorations.
+15. Strong visual storytelling.
+
+VIDEO DURATION:
+
+Target duration: 65 seconds.
+
+Acceptable range: 60–75 seconds.
+
+Allow enough time for beautiful environmental shots,
+the geographical explanation, suspense, and the final joke.
+
+LANGUAGE:
+
+English.
+
+Natural contemporary American English.
+
+TARGET AUDIENCE:
+
+- Ages 14–30.
+- Primarily American viewers.
+- Secondary Middle Eastern and European audiences.
+- International English-speaking viewers.
+- People interested in travel.
+- People interested in aviation.
+- People who enjoy unexpected true stories.
+- People celebrating Christmas and New Year.
+- Viewers interested in time travel and unusual facts.
+
+TARGET PLATFORMS:
+
+- Instagram Reels.
+- YouTube Shorts.
+- TikTok.
+
+TONE:
+
+Beginning:
+
+- Cinematic.
+- Beautiful.
+- Magical.
+- Extremely intriguing.
+- Exciting.
+- Aspirational.
+
+Middle:
+
+- Educational.
+- Curious.
+- Entertaining.
+- Slightly humorous.
+- Easy to understand.
+
+Delay sequence:
+
+- Increasingly unfortunate.
+- Suspenseful.
+- Relatable.
+- Comedic frustration.
+
+Final approach:
+
+- Dramatic.
+- Tense.
+- Emotionally anticipatory.
+
+Ending:
+
+- Unexpected.
+- Funny.
+- Painfully unfortunate.
+- Satisfying.
+
+The audience should feel like they are watching an
+incredible luxury New Year's travel experience that
+gradually turns into the worst possible timing failure.
+
+REFERENCE VIDEO LINKS:
+
+Historical flight information:
+
+https://onemileatatime.com/news/united-airlines-time-travel-flight-lands-wrong-year/
+
+News coverage:
+
+https://www.the-independent.com/travel/united-airlines-new-years-eve-flight-b2472775.html
+
+Local reporting:
+
+https://mbjguam.com/flight-delay-cancels-double-new-year-celebration
+
+Additional reporting:
+
+https://www.livenowfox.com/news/united-celebrate-nye-twice-time-traveling-flight-hawaii-guam-wrong-year
+
+REFERENCE VIDEOS FROM THE REF FOLDER:
+
+Inspect the existing REF folder.
+
+Prioritize:
+
+- Previous ZeRoFrames Style Z videos.
+- Reindeer Z.
+- Eiffel Tower.
+- Premium environmental animation references.
+- Cinematic camera movement examples.
+- Established ZeRoFrames narrator references.
+- Approved Zero reaction assets.
+- Established subtitle animations.
+
+Additionally inspect accessible visual references for:
+
+- Boeing 777-300ER exterior.
+- United Airlines aircraft livery.
+- Aircraft cabin interiors.
+- Antonio B. Won Pat International Airport.
+- Daniel K. Inouye International Airport.
+- Guam beachfront celebrations.
+- Honolulu during New Year's Eve.
+- Tropical airport architecture.
+- Aircraft flying through volumetric clouds.
+- Pacific Ocean sunset photography.
+
+Use references for factual and artistic guidance.
+
+Create original animated scenes using authorized assets.
+
+FACT SOURCES / ARTICLES:
+
+VERIFIED HISTORICAL INFORMATION:
+
+Airline:
+United Airlines.
+
+Flight number:
+UA200.
+
+Aircraft:
+Boeing 777-300ER.
+
+Reported aircraft registration:
+N2747U.
+
+Departure airport:
+Antonio B. Won Pat International Airport.
+
+Airport code:
+GUM.
+
+Departure location:
+Guam.
+
+Arrival airport:
+Daniel K. Inouye International Airport.
+
+Airport code:
+HNL.
+
+Arrival location:
+Honolulu, Hawaii.
+
+Guam time zone:
+UTC+10.
+
+Hawaii time zone:
+UTC-10.
+
+Time difference:
+20 hours.
+
+Historical scheduled departure:
+
+January 1, 2024.
+7:35 AM Guam local time.
+
+Historical scheduled arrival:
+
+December 31, 2023.
+6:50 PM Hawaii local time.
+
+Historical actual departure:
+
+January 1, 2024.
+1:49 PM Guam local time.
+
+Historical actual arrival:
+
+January 1, 2024.
+12:34 AM Hawaii local time.
+
+Missed second New Year:
+
+34 minutes.
+
+Scheduled opportunity before midnight:
+
+5 hours and 10 minutes.
+
+Do not invent a specific mechanical fault or assign
+responsibility to an individual employee.
+
+Do not invent statements from actual passengers.
+
+Do not claim passengers physically travelled backward
+through time.
+
+The date change is explained by local time zones and
+the International Date Line.
+
+SPECIAL INSTRUCTIONS:
+
+This project requires unusually high visual quality.
+
+Do not generate a low-poly airplane.
+
+Do not use generic flat clouds.
+
+Do not use a static aircraft image moving across
+a background.
+
+Do not create a slideshow disguised as animation.
+
+Use actual three-dimensional environments, characters,
+aircraft geometry, cameras, lighting, and atmospheric
+volumes.
+
+Use high-quality Blender rendering.
+
+The opening must immediately begin with camera movement
+and narration.
+
+The narrator's FIRST SPOKEN WORD must be:
+
+"IMAGINE"
+
+No logo.
+
+No introduction.
+
+No black screen.
+
+No silent establishing shot before the hook.
+
+The first frame must already be visually impressive.
+
+============================================================
+MANDATORY CINEMATIC OPENING
+============================================================
+
+The opening is one of the most important elements of
+the entire video.
+
+Create an approximately six-second continuous cinematic
+opening designed to capture attention immediately.
+
+OPENING CONCEPT:
+
+A NEW YEAR ABOVE THE CLOUDS
+
+Start with a breathtaking nighttime aerial view above
+a tropical coastal city during New Year's Eve.
+
+Below the camera:
+
+- Thousands of warm city lights.
+- Illuminated skyscrapers.
+- A curved tropical coastline.
+- Luxury beachfront hotels.
+- Bright Christmas decorations.
+- Distant palm trees.
+- Golden fireworks.
+- Colorful reflections across the Pacific Ocean.
+- Atmospheric haze.
+- Volumetric clouds.
+
+A highly detailed Boeing 777-300ER passes through the
+foreground above the city.
+
+The aircraft should be safely separated from all fireworks.
+
+The camera is already moving toward the aircraft from
+the first frame.
+
+NARRATION BEGINS IMMEDIATELY:
+
+"Imagine celebrating twenty twenty-seven…"
+
+CAMERA SEQUENCE:
+
+00:00–00:01.5
+
+Begin wide above the illuminated tropical coastline.
+
+A large golden firework blooms in the distance.
+
+Its light reflects across the ocean.
+
+The aircraft crosses through the upper portion of the frame.
+
+The camera rapidly pushes toward it.
+
+00:01.5–00:03
+
+The camera travels alongside the aircraft.
+
+Show:
+
+- Detailed fuselage.
+- Illuminated passenger windows.
+- Wing surface.
+- Navigation lights.
+- Engine nacelle reflections.
+- White strobe light.
+- Red anti-collision beacon.
+- Moving volumetric cloud layers beneath the aircraft.
+
+Narrator continues:
+
+"Getting on a plane…"
+
+00:03–00:04.5
+
+Camera approaches a single illuminated passenger window.
+
+Show realistic window reflections.
+
+The moving city lights appear across the curved glass.
+
+Use a seamless matched camera transition into the cabin.
+
+Inside the aircraft, reveal a young traveler looking
+at his smartphone.
+
+His phone displays:
+
+JANUARY 1, 2027
+
+00:04.5–00:06
+
+The camera continues zooming directly into his phone.
+
+The calendar interface begins changing.
+
+JANUARY 1, 2027
+
+Transforms into:
+
+DECEMBER 31, 2026
+
+Narrator finishes:
+
+"And landing back in twenty twenty-six."
+
+Add a sharp but elegant digital date-transition sound.
+
+End the opening with the previous year clearly visible.
+
+IMPORTANT:
+
+This opening is a hypothetical visual illustration.
+
+It does not represent the historical aircraft's actual
+departure time or route conditions.
+
+Display a subtle WHAT IF? label during the hypothetical
+opening if needed for clarity.
+
+The historical recreation begins immediately afterward.
+
+The opening should feel like one continuous impossible
+camera movement.
+
+Use separately rendered matched shots and invisible
+transitions where necessary.
+
+Do not force literal camera movement through solid
+aircraft geometry if it causes clipping or visual defects.
+
+Prioritize visual continuity and believable perspective.
+
+============================================================
+01 — NARRATION AND VOICES
+============================================================
+
+MAIN NARRATOR:
+
+Voice name:
+
+Blake from Envato if available and previously approved.
+
+Otherwise use the established approved ZeRoFrames narrator.
+
+Gender:
+
+Male.
+
+Age range:
+
+22–32 years old in sound.
+
+Accent:
+
+Natural American English.
+
+Voice personality:
+
+- Charismatic.
+- Curious.
+- Energetic.
+- Relatable.
+- Naturally funny.
+- Confident.
+- Slightly sarcastic.
+- Capable of cinematic storytelling.
+
+Speaking speed:
+
+Approximately 155–175 words per minute.
+
+Use faster delivery during short explanations.
+
+Slow down during the opening hook and final revelation.
+
+Emotional delivery:
+
+Opening:
+
+Magical and genuinely excited.
+
+The first word "Imagine" must sound inviting and
+immediately capture attention.
+
+Geographic explanation:
+
+Confident, simple, and easily understandable.
+
+Flight delay:
+
+Increasing frustration with light sarcasm.
+
+Final approach:
+
+Dramatic sports-commentator-style anticipation.
+
+Landing reveal:
+
+Extremely serious delivery followed by deadpan comedy.
+
+Pronunciation of difficult words:
+
+Guam:
+GWAHM
+
+Honolulu:
+Hah-nuh-LOO-loo
+
+Hawaii:
+Huh-WHY-ee
+
+International Date Line:
+In-ter-NASH-uh-nuhl DATE LINE
+
+UA200:
+United Flight Two Hundred
+
+Boeing:
+BOH-ing
+
+Use the same voice as a previous video:
+
+YES.
+
+Maintain the established ZeRoFrames narration identity.
+
+------------------------------------------------------------
+
+ADDITIONAL CHARACTER VOICES:
+
+CHARACTER 01:
+
+Name:
+Ethan.
+
+Role:
+Fictional representative passenger.
+
+Voice name:
+Select an approved original young male voice.
+
+Gender:
+Male.
+
+Age:
+23.
+
+Accent:
+American English.
+
+Personality:
+
+- Excited.
+- Playful.
+- Optimistic.
+- Slightly overconfident.
+- Gradually disappointed.
+
+Speaking style:
+
+Natural modern casual conversation.
+
+Dialogue:
+
+"Bro, we're getting two New Years!"
+
+"We can still make it."
+
+"You're kidding."
+
+------------------------------------------------------------
+
+CHARACTER 02:
+
+Name:
+Daniel.
+
+Role:
+Ethan's fictional travel companion.
+
+Voice name:
+Select a distinct young male voice.
+
+Gender:
+Male.
+
+Age:
+24.
+
+Accent:
+American English.
+
+Personality:
+
+- Calm.
+- Sarcastic.
+- Slightly skeptical.
+- Dry humor.
+
+Speaking style:
+
+Understated and casual.
+
+Dialogue:
+
+"Happy New Year… again."
+
+Use this as the final comedic line.
+
+------------------------------------------------------------
+
+CHARACTER 03:
+
+Name:
+Airport announcement.
+
+Voice name:
+Select an original professional female announcement voice.
+
+Gender:
+Female.
+
+Age:
+Adult.
+
+Accent:
+Neutral American English.
+
+Personality:
+
+- Professional.
+- Calm.
+- Polite.
+- Emotionless.
+
+Speaking style:
+
+Natural airport public-address delivery.
+
+Dialogue:
+
+"Attention passengers. United Flight Two Hundred
+has been delayed."
+
+This is dramatized dialogue.
+
+Do not present it as a direct recording of the actual event.
+
+------------------------------------------------------------
+
+CHARACTER 04:
+
+Name:
+Crowd.
+
+Voice:
+
+Use authorized group ambience and celebration audio.
+
+Dialogue:
+
+"THREE!"
+
+"TWO!"
+
+"ONE!"
+
+"HAPPY NEW YEAR!"
+
+------------------------------------------------------------
+
+Voice generation:
+
+Envato MCP.
+
+Use separate approved voice identities.
+
+Lip synchronization required:
+
+YES.
+
+Required for foreground speaking characters.
+
+The narrator and airport announcement remain off-screen.
+
+All dialogue tracks must be generated separately.
+
+Do not use the main narrator for every character.
+
+============================================================
+02 — COMPLETE SCRIPT
+============================================================
+
+NARRATOR:
+
+"Imagine celebrating twenty twenty-seven…"
+
+"Getting on a plane…"
+
+"And landing back in twenty twenty-six."
+
+"Sounds impossible, right?"
+
+"Well, in twenty twenty-four,
+United Airlines actually offered something like this."
+
+"It was called Flight Two Hundred."
+
+"And the plan was genius."
+
+CROWD:
+
+"THREE! TWO! ONE!"
+
+"HAPPY NEW YEAR!"
+
+NARRATOR:
+
+"First, you'd celebrate New Year's in Guam."
+
+"Then, at seven thirty-five the next morning,
+you'd board a flight to Hawaii."
+
+"Now here's where things get weird."
+
+"Guam is twenty hours ahead of Hawaii."
+
+"So even after flying across the Pacific for seven hours…"
+
+"You'd arrive at six fifty in the evening…"
+
+"On December thirty-first."
+
+"Of the previous year."
+
+ETHAN:
+
+"Bro, we're getting two New Years!"
+
+NARRATOR:
+
+"Passengers would have over five hours
+to celebrate all over again."
+
+"But there was one tiny problem."
+
+AIRPORT ANNOUNCEMENT:
+
+"Attention passengers. United Flight Two Hundred
+has been delayed."
+
+NARRATOR:
+
+"Instead of leaving at seven thirty-five…"
+
+"They didn't take off until almost two in the afternoon."
+
+ETHAN:
+
+"We can still make it."
+
+NARRATOR:
+
+"As the plane approached Hawaii,
+midnight was getting dangerously close."
+
+"Then the fireworks started."
+
+"While they were still in the air."
+
+"The plane finally arrived at…"
+
+"Twelve thirty-four in the morning."
+
+"They missed their second New Year by thirty-four minutes."
+
+DANIEL:
+
+"Happy New Year… again."
+
+NARRATOR:
+
+"Imagine figuring out time travel…"
+
+"And still being late."
+
+END.
+
+------------------------------------------------------------
+
+IMPORTANT NARRATIVE ACCURACY:
+
+The 2027-to-2026 introduction is hypothetical.
+
+The historical event occurred in 2024.
+
+The fictional passengers are representative reenactment
+characters.
+
+Their conversations are invented for entertainment.
+
+The fireworks visible from the aircraft are an illustrative
+reenactment.
+
+Do not claim specific passengers photographed or witnessed
+the exact depicted fireworks.
+
+The airport announcement is fictionalized.
+
+The geographical explanation and flight times must
+remain factually accurate.
+
+If needed, simplify the scheduled duration to
+"over seven hours."
+
+The opening and ending should remain unchanged.
+
+Can the script be modified?
+
+MINOR IMPROVEMENTS ALLOWED.
+
+Preserve:
+
+- Opening word "Imagine."
+- 2027 and 2026 hypothetical example.
+- Historical 2024 incident.
+- Two celebrations premise.
+- Twenty-hour time difference.
+- Scheduled flight details.
+- Actual delay.
+- 12:34 AM revelation.
+- Thirty-four-minute disappointment.
+- Final time-travel joke.
+
+============================================================
+03 — CHARACTERS
+============================================================
+
+CHARACTER 01:
+
+Name:
+
+Ethan.
+
+Role in the story:
+
+Fictional representative passenger who is extremely
+excited about celebrating New Year's twice.
+
+Age:
+
+23.
+
+Gender:
+
+Male.
+
+Physical appearance:
+
+- Attractive but relatable young adult.
+- Natural facial proportions.
+- Warm medium skin tone.
+- Detailed skin.
+- Visible subtle skin texture.
+- Natural eyebrows.
+- Brown eyes.
+- Realistic eyelashes.
+- Slightly tired appearance after the flight.
+
+Hair:
+
+- Dark brown.
+- Slightly messy.
+- Medium-short hairstyle.
+- Individual hair strands.
+- Natural hairline.
+- Realistic hair material.
+
+Face:
+
+- Expressive eyes.
+- Slight smile lines.
+- Natural lip texture.
+- Subtle facial asymmetry.
+- Realistic teeth.
+- Believable blinking.
+
+Body type:
+
+- Average athletic build.
+- Approximately 178 centimeters tall.
+- Realistic adult anatomy.
+
+Clothing:
+
+- Cream-colored lightweight hoodie.
+- Dark blue jeans.
+- Clean white sneakers.
+- Lightweight dark travel backpack.
+- Small silver-colored wristwatch.
+
+Accessories:
+
+- Smartphone.
+- Carry-on suitcase.
+- Two gold-colored New Year's party hats.
+- Small sealed party blower.
+- Digital boarding pass.
+
+Personality:
+
+- Excited.
+- Optimistic.
+- Relatable.
+- Interested in unusual travel experiences.
+- Easily frustrated by delays.
+- Desperate to experience the second celebration.
+
+Movement style:
+
+- Natural walking.
+- Realistic luggage handling.
+- Enthusiastic gestures.
+- Checks phone frequently.
+- Nervous leg movement during delay.
+- Repeatedly checks wristwatch.
+- Leans toward aircraft window during approach.
+
+Facial expressions:
+
+- Excitement.
+- Wonder.
+- Confidence.
+- Confusion.
+- Nervous smile.
+- Growing concern.
+- Hope.
+- Complete disappointment.
+- Final deadpan stare.
+
+Reference image or model link:
+
+Use an original authorized high-quality human character.
+
+Special requirements:
+
+Keep the character visually consistent.
+
+Maintain the same facial identity, hairstyle,
+skin tone, clothing, and accessories.
+
+The two party hats are an important running visual joke.
+
+------------------------------------------------------------
+
+CHARACTER 02:
+
+Name:
+
+Daniel.
+
+Role in the story:
+
+Ethan's travel companion.
+
+Age:
+
+24.
+
+Gender:
+
+Male.
+
+Physical appearance:
+
+- Slightly taller than Ethan.
+- Dark curly hair.
+- Light beard.
+- Brown eyes.
+- Natural facial proportions.
+- Detailed realistic skin.
+
+Hair:
+
+Short textured dark hair.
+
+Face:
+
+- Thick eyebrows.
+- Expressive eyes.
+- Subtle amused smile.
+- Natural beard detail.
+
+Body type:
+
+Average adult male build.
+
+Clothing:
+
+- Dark green overshirt.
+- White T-shirt.
+- Black trousers.
+- Dark sneakers.
+- Small shoulder bag.
+
+Accessories:
+
+- Smartphone.
+- Noise-cancelling headphones.
+- Carry-on backpack.
+- Gold party hat.
+
+Personality:
+
+- Calm.
+- Observant.
+- Sarcastic.
+- Less optimistic than Ethan.
+- Quietly entertained by the unfolding disaster.
+
+Movement style:
+
+- Relaxed walking.
+- Natural sitting poses.
+- Occasional shrugging.
+- Sleeping in the airport.
+- Dry comedic reactions.
+
+Facial expressions:
+
+- Slight amusement.
+- Skepticism.
+- Impatience.
+- Deadpan disappointment.
+
+Special requirements:
+
+Daniel provides the final verbal joke before the
+narrator's closing punchline.
+
+------------------------------------------------------------
+
+CHARACTER 03:
+
+Name:
+
+Airport employee.
+
+Role:
+
+Background airport service representative.
+
+Age:
+
+Approximately 30–40.
+
+Gender:
+
+Female.
+
+Physical appearance:
+
+Professional and realistic.
+
+Hair:
+
+Neatly arranged hairstyle.
+
+Clothing:
+
+Authorized or original airport service uniform.
+
+Accessories:
+
+- Computer terminal.
+- Generic identification badge.
+- Desk microphone.
+
+Personality:
+
+Professional and polite.
+
+Movement:
+
+Typing.
+
+Checking flight details.
+
+Managing the boarding process.
+
+Special requirements:
+
+Do not depict the employee as responsible for the delay.
+
+------------------------------------------------------------
+
+CHARACTER 04:
+
+Name:
+
+ZERO.
+
+Role:
+
+Established silent ZeRoFrames reaction character.
+
+Use the approved existing Zero assets.
+
+Appearance:
+
+Preserve existing appearance.
+
+Personality:
+
+- Curious.
+- Overly excited.
+- Confused by time zones.
+- Impatient.
+- Dramatically disappointed.
+
+Accessories:
+
+- Golden New Year's party hat.
+- Small suitcase.
+- Passport-shaped prop.
+- Party blower.
+- Wristwatch.
+
+Use accessories only if compatible with the established
+approved character assets.
+
+Special requirements:
+
+Zero should remain an editorial reaction character.
+
+He may exist as a two-dimensional overlay within
+the hyperrealistic environment.
+
+Do not convert his design into an unrelated realistic
+human or animal.
+
+------------------------------------------------------------
+
+BACKGROUND CHARACTERS:
+
+Create diverse groups of believable adult travelers.
+
+Include:
+
+- Couples.
+- Families.
+- Solo travelers.
+- Tourists.
+- Airport employees.
+- Airline cabin crew.
+- People taking selfies.
+- People carrying luggage.
+- Tired passengers.
+- People celebrating New Year's Eve.
+- Ground crew where appropriate.
+
+Maintain realistic clothing variation.
+
+Avoid repeating identical character faces in nearby seats.
+
+Avoid synchronized background crowd movements.
+
+ANIMALS / CREATURES:
+
+NONE REQUIRED.
+
+============================================================
+04 — ENVIRONMENTS AND PROPS
+============================================================
+
+ENVIRONMENT 01 — NEW YEAR ABOVE THE CLOUDS
+
+Location:
+
+Tropical Pacific coastal city.
+
+Country / Region:
+
+Hypothetical Guam-inspired coastal environment.
+
+Time of day:
+
+Midnight.
+
+Weather:
+
+Clear tropical night with scattered volumetric clouds.
+
+Season:
+
+Christmas and New Year's holiday season.
+
+Architecture:
+
+- Beachfront hotels.
+- Modern tropical resorts.
+- Illuminated residential buildings.
+- Coastal roads.
+- Harbor lights.
+- Palm trees.
+- City skyline.
+
+Ground and surrounding details:
+
+- Pacific Ocean.
+- Detailed coastline.
+- Ocean waves.
+- White shoreline foam.
+- Reflected city lights.
+- Reflected fireworks.
+- Illuminated swimming pools.
+- Distant vehicles.
+- Holiday decorations.
+
+Background activity:
+
+- City traffic.
+- Distant celebrations.
+- Fireworks.
+- Moving aircraft navigation lights.
+- Slowly developing firework smoke.
+- Cloud movement.
+
+Lighting:
+
+- Deep navy-blue moonlit sky.
+- Warm gold and white fireworks.
+- Bright red and blue fireworks.
+- Amber street lights.
+- Cool atmospheric moonlight.
+- Reflections across aircraft surfaces.
+- Illuminated passenger windows.
+
+Atmosphere:
+
+Spectacular.
+
+Magical.
+
+Dreamlike.
+
+Premium cinematic travel experience.
+
+Important objects:
+
+- Boeing 777-300ER.
+- Volumetric clouds.
+- Tropical coastline.
+- Fireworks.
+- Pacific Ocean.
+
+------------------------------------------------------------
+
+ENVIRONMENT 02 — GUAM NEW YEAR CELEBRATION
+
+Location:
+
+Beachfront resort in Guam.
+
+Historical period:
+
+December 31, 2023 into January 1, 2024.
+
+Time of day:
+
+11:59 PM to midnight.
+
+Weather:
+
+Warm tropical night.
+
+Architecture:
+
+Modern beachfront hotel and surrounding entertainment plaza.
+
+Ground and surrounding details:
+
+- Polished stone flooring.
+- Reflective glass.
+- Palm trees.
+- Illuminated Christmas trees.
+- Large golden decorative ornaments.
+- String lights.
+- Holiday wreaths.
+- Tropical resort architecture.
+- Outdoor seating.
+- New Year's countdown screen.
+- Illuminated 2024 sign.
+- Decorative gift boxes.
+- Metallic ribbons.
+- Ocean visible behind the celebration.
+
+Background activity:
+
+- People taking photos.
+- Couples celebrating.
+- People recording fireworks.
+- Confetti falling.
+- People wearing party hats.
+- Staff working around the resort.
+
+Lighting:
+
+- Warm golden Christmas lights.
+- Bright screen illumination.
+- Dynamic firework lighting.
+- Natural skin reflections.
+- Reflected colors across the pavement.
+
+Atmosphere:
+
+Beautiful holiday celebration.
+
+Energetic and warm.
+
+IMPORTANT:
+
+Guam has a tropical climate.
+
+Do not add snow-covered streets, frozen water,
+winter coats, or unrealistic winter weather.
+
+Christmas atmosphere should come from decorations,
+lighting, ornaments, and celebrations.
+
+------------------------------------------------------------
+
+ENVIRONMENT 03 — GUAM INTERNATIONAL AIRPORT
+
+Location:
+
+Antonio B. Won Pat International Airport.
+
+Airport code:
+
+GUM.
+
+Historical period:
+
+January 1, 2024.
+
+Time of day:
+
+Morning progressing into afternoon.
+
+Architecture:
+
+- Modern airport terminal.
+- Floor-to-ceiling windows.
+- Structural steel beams.
+- Boarding counters.
+- Gate signs.
+- Departure information displays.
+- Rows of airport seats.
+- Boarding bridge.
+- Aircraft apron.
+
+Ground and surrounding details:
+
+- Polished airport tiles.
+- Accurate roughness variations.
+- Floor reflections.
+- Luggage carts.
+- Charging stations.
+- Small coffee shop.
+- Waste bins.
+- Holiday decorations.
+- Signs.
+- Suitcases.
+- Travel advertisements.
+
+Exterior airport details:
+
+- Parked aircraft.
+- Passenger boarding bridges.
+- Ground service vehicles.
+- Baggage tractors.
+- Taxiways.
+- Painted airport markings.
+- Tropical vegetation.
+- Atmospheric heat distortion above pavement.
+
+Background activity:
+
+- Walking passengers.
+- Gate agents.
+- Travelers checking phones.
+- People sleeping in chairs.
+- Airport vehicles moving naturally.
+- Changing departure information.
+
+Lighting:
+
+Morning:
+
+Low-angle warm sunrise lighting.
+
+Golden light entering the terminal.
+
+Long natural shadows.
+
+Soft volumetric beams.
+
+Afternoon:
+
+Brighter overhead sunlight.
+
+Shorter shadows.
+
+Stronger exterior reflections.
+
+Atmosphere:
+
+Initially exciting.
+
+Gradually frustrating.
+
+------------------------------------------------------------
+
+ENVIRONMENT 04 — AIRCRAFT CABIN
+
+Aircraft:
+
+Boeing 777-300ER.
+
+Cabin:
+
+Detailed representative United Airlines wide-body interior.
+
+Required details:
+
+- Accurate aircraft window shapes.
+- Curved aircraft walls.
+- Multiple seating sections.
+- Realistic overhead luggage compartments.
+- Overhead lights.
+- Passenger service units.
+- Cabin ceiling.
+- Seatbelt signs.
+- Individual seat textures.
+- Seatbelt buckles.
+- Tray tables.
+- Seatback screens.
+- Window shades.
+- Carpet flooring.
+- Reading lights.
+- Armrests.
+- Air vents.
+- Passenger bags stored appropriately.
+
+Materials:
+
+- Woven seat fabric.
+- Leather or synthetic headrest material.
+- Matte plastic.
+- Brushed metal.
+- Glass screens.
+- Textured flooring.
+
+Window detail:
+
+Use physically convincing aircraft window geometry.
+
+Include multiple visible layers where appropriate.
+
+Create subtle curved reflections.
+
+Avoid unrealistic mirror-like transparency.
+
+Lighting:
+
+- Soft overhead cabin lights.
+- Warm individual reading lights.
+- Blue ambient cabin illumination.
+- Dynamic daylight entering windows.
+- Sunlight falling across passengers' faces.
+- Sunset reflections.
+- Nighttime city glow.
+
+Atmosphere:
+
+Comfortable and cinematic.
+
+Gradually becomes suspenseful during final approach.
+
+------------------------------------------------------------
+
+ENVIRONMENT 05 — PACIFIC OCEAN FLIGHT
+
+Location:
+
+Pacific Ocean between Guam and Hawaii.
+
+Time of day:
+
+Daylight transitioning into sunset and darkness
+as appropriate for the actual travel timeline.
+
+Required visual details:
+
+- Detailed volumetric cloud formations.
+- Towering distant cumulus clouds.
+- Thin high-altitude clouds.
+- Long atmospheric visibility.
+- Deep blue ocean.
+- Physically plausible horizon.
+- Sunlight scattering.
+- Golden cloud edges.
+- Aircraft shadows on cloud layers where appropriate.
+- Atmospheric perspective.
+- Distant weather systems.
+- Soft cloud shadows on the ocean.
+
+Atmosphere:
+
+Spectacular cinematic aviation photography.
+
+Camera opportunities:
+
+- Wing-mounted perspective.
+- Rear aircraft tracking.
+- High-altitude wide shot.
+- Low three-quarter engine shot.
+- Passenger-window shot.
+- Distant telephoto silhouette.
+
+IMPORTANT:
+
+Do not use flat cloud planes as the primary cloud system.
+
+Create volumetric clouds with genuine depth and parallax
+for close camera movements.
+
+Distant cloud layers may use optimized techniques.
+
+------------------------------------------------------------
+
+ENVIRONMENT 06 — INTERNATIONAL DATE LINE VISUALIZATION
+
+Location:
+
+Three-dimensional Earth viewed from space.
+
+Required geographical accuracy:
+
+- Pacific Ocean centered in frame.
+- Guam correctly positioned.
+- Hawaii correctly positioned.
+- Eastward flight direction.
+- Accurate continental locations.
+- Correct International Date Line representation.
+- Appropriate time-zone labels.
+
+Visual style:
+
+Premium photorealistic Earth visualization.
+
+Details:
+
+- High-resolution Earth surface.
+- Ocean shading.
+- Cloud layers.
+- Atmospheric rim.
+- Accurate night-side city lighting where visible.
+- Sunlit Earth.
+- Subtle stars.
+- Animated route arc.
+- Small aircraft icon.
+- Time-zone indicators.
+- Two readable digital clocks.
+
+Lighting:
+
+Physically believable solar illumination.
+
+Atmosphere:
+
+Scientific, elegant, and easy to understand.
+
+The International Date Line must appear as an educational
+graphic overlay.
+
+Do not depict a physical glowing wall in the actual ocean.
+
+------------------------------------------------------------
+
+ENVIRONMENT 07 — HONOLULU NEW YEAR'S EVE
+
+Location:
+
+Honolulu, Hawaii.
+
+Time:
+
+December 31, 2023.
+
+11:59 PM transitioning into January 1, 2024.
+
+Architecture:
+
+- Waikiki-inspired skyline.
+- High-rise beach hotels.
+- Illuminated windows.
+- Tropical streets.
+- Distant mountain silhouettes.
+- Palm trees.
+- Beachfront celebrations.
+- Oceanfront buildings.
+
+Ground and surrounding details:
+
+- Detailed Pacific Ocean.
+- Breaking waves.
+- Beach umbrellas.
+- Crowds on the waterfront.
+- New Year's decorations.
+- Countdown screens.
+- Boats and harbor lighting where appropriate.
+
+Lighting:
+
+- Dynamic firework flashes.
+- Reflections along the coastline.
+- Colorful glow on building windows.
+- Soft smoke illuminated from within.
+- Natural night shadows.
+- Moonlight on water.
+
+Fireworks:
+
+- Golden palm-shaped fireworks.
+- Red spherical bursts.
+- Blue and green stars.
+- White glitter.
+- Delayed secondary explosions.
+- Falling golden trails.
+- Expanding smoke.
+- Realistic gravity and drag.
+
+Do not create identical repeated fireworks.
+
+Vary size, shape, color, distance, and timing.
+
+------------------------------------------------------------
+
+ENVIRONMENT 08 — HONOLULU AIRPORT ARRIVAL
+
+Location:
+
+Daniel K. Inouye International Airport.
+
+Airport code:
+
+HNL.
+
+Time:
+
+January 1, 2024.
+
+12:34 AM.
+
+Architecture:
+
+- Airport runway.
+- Taxiway.
+- Illuminated terminal windows.
+- Airfield lights.
+- Passenger gates.
+- Nighttime airport infrastructure.
+
+Ground and surrounding details:
+
+- Detailed runway asphalt.
+- Rubber touchdown marks.
+- Painted runway markings.
+- Runway centerline lights.
+- Airport edge lighting.
+- Aircraft reflections.
+- Airport vehicles.
+- Distant illuminated buildings.
+
+Lighting:
+
+- Dark blue night sky.
+- Cool runway illumination.
+- Powerful landing lights.
+- Aircraft cabin windows.
+- Atmospheric airport haze.
+
+Atmosphere:
+
+Quiet and slightly disappointing.
+
+The New Year's celebration has already finished.
+
+Use the contrast between the extraordinary opening
+and the quiet late arrival for comedy.
+
+============================================================
+IMPORTANT PROPS
+============================================================
+
+PROP 01 — BOEING 777-300ER
+
+This is the most important three-dimensional asset
+in the entire video.
+
+Source or construct a high-quality, accurate,
+production-ready Boeing 777-300ER.
+
+Use an authorized model matching the real aircraft.
+
+Do not substitute a Boeing 737, Airbus A320,
+Airbus A380, or generic passenger airplane.
+
+Required dimensions for scale checking:
+
+Approximate length:
+73.9 meters.
+
+Approximate wingspan:
+64.8 meters.
+
+Required exterior details:
+
+- Correct fuselage proportions.
+- Accurate cockpit windshield.
+- Correct nose.
+- Correct vertical stabilizer.
+- Raked wingtips.
+- Correct wide-body proportions.
+- Accurate passenger window distribution.
+- Detailed wing geometry.
+- Flaps.
+- Slats.
+- Spoilers.
+- Ailerons.
+- Elevators.
+- Rudder.
+- Engine pylons.
+- Landing gear doors.
+- Landing gear struts.
+- Tires.
+- Wheel hubs.
+- Aircraft panel seams.
+- Access doors.
+- Antennas.
+- Navigation lights.
+- Strobe lights.
+- Red anti-collision beacons.
+- Landing lights.
+- Taxi lights.
+
+Engines:
+
+Two General Electric GE90-115B-style turbofan engines.
+
+Required engine detail:
+
+- Large realistic inlet.
+- Curved fan blade geometry.
+- Accurate spinner.
+- Dark reflective fan blades.
+- Detailed nacelle.
+- Metallic inlet lip.
+- Exhaust nozzle.
+- Subtle operating heat distortion.
+- Appropriate fan rotation and motion blur.
+
+Livery:
+
+Use an authorized representation of the United Airlines
+aircraft livery appropriate to the historical flight.
+
+Verify historical livery references where available.
+
+Do not invent airline markings that appear to be an
+official historical reproduction.
+
+Materials:
+
+- Painted metal fuselage.
+- Controlled clear-coat reflections.
+- Slight panel roughness variation.
+- Subtle surface wear.
+- Metallic component detail.
+- Realistic aircraft window materials.
+- Rubber tires.
+- Hydraulic metal parts.
+
+Avoid an excessively dirty or damaged aircraft.
+
+The airplane must look like a maintained commercial aircraft.
+
+------------------------------------------------------------
+
+PROP 02 — SMARTPHONE
+
+Modern black smartphone.
+
+Detailed glass.
+
+Metallic edges.
+
+Subtle reflections.
+
+Functional editable screen.
+
+Important displayed information:
+
+JANUARY 1, 2027
+
+DECEMBER 31, 2026
+
+JANUARY 1, 2024
+
+DECEMBER 31, 2023
+
+12:34 AM
+
+Use accurate local dates for the relevant scenes.
+
+------------------------------------------------------------
+
+PROP 03 — BOARDING PASS
+
+Create a fictionalized boarding pass representing:
+
+UNITED AIRLINES
+
+UA200
+
+GUM → HNL
+
+JAN 01 2024
+
+07:35 AM
+
+Use fictional passenger information.
+
+Do not include functional personal travel credentials
+or usable boarding codes.
+
+------------------------------------------------------------
+
+PROP 04 — AIRPORT DEPARTURE BOARD
+
+Display:
+
+FLIGHT: UA200
+
+DESTINATION: HONOLULU
+
+SCHEDULED: 07:35 AM
+
+INITIAL STATUS: ON TIME
+
+DRAMATIZED INTERFACE CHANGE:
+
+STATUS: DELAYED
+
+Use an editable animated interface.
+
+Do not invent undocumented intermediate departure times.
+
+------------------------------------------------------------
+
+PROP 05 — NEW YEAR'S PARTY HATS
+
+Two identical gold-colored paper party hats.
+
+One labeled:
+
+NEW YEAR #1
+
+One labeled:
+
+NEW YEAR #2
+
+The first hat is used at the Guam celebration.
+
+The second hat remains unused until the final scene.
+
+This is a recurring visual joke.
+
+------------------------------------------------------------
+
+PROP 06 — DIGITAL CLOCKS
+
+Create two synchronized timezone clocks:
+
+GUAM
+
+HONOLULU
+
+The clocks must preserve the twenty-hour local time
+difference.
+
+All date changes must be mathematically consistent.
+
+------------------------------------------------------------
+
+PROP 07 — FIREWORKS
+
+Create original procedural three-dimensional fireworks
+using suitable Blender particle or geometry systems.
+
+Include:
+
+- Initial ascending trails.
+- Secondary bursts.
+- Radial expansion.
+- Gravity.
+- Air resistance.
+- Particle fading.
+- Smoke generation.
+- Realistic lighting contribution.
+- Ocean reflections.
+- Illumination of nearby clouds.
+
+Keep all fireworks geographically distant from the aircraft.
+
+============================================================
+05 — DETAILED VIDEO TIMELINE
+============================================================
+
+The following timeline targets approximately 65 seconds.
+
+Adjust scene timing after measuring the approved narration.
+
+Preserve the opening zoom and final timing reveal.
+
+============================================================
+SCENE 01 — 00:00–00:06
+SCENE TITLE: IMAGINE TRAVELING BACK TO LAST YEAR
+============================================================
+
+Purpose:
+
+Create an immediate, visually breathtaking hook.
+
+Narration:
+
+"Imagine celebrating twenty twenty-seven…"
+
+"Getting on a plane…"
+
+"And landing back in twenty twenty-six."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+A spectacular New Year's celebration over a tropical
+coastal city.
+
+An enormous Boeing 777-300ER flies above illuminated
+volumetric cloud layers.
+
+Fireworks bloom far beneath and behind the aircraft.
+
+The camera rapidly zooms toward the aircraft,
+approaches the fuselage, and transitions through
+a passenger window.
+
+Inside, Ethan is watching the city below.
+
+The camera continues toward his phone.
+
+The date changes from 2027 to 2026.
+
+Opening frame:
+
+No black screen.
+
+No static logo.
+
+A golden firework is already expanding.
+
+The airplane is already moving.
+
+The camera is already pushing forward.
+
+The narrator immediately says:
+
+"Imagine…"
+
+Character action:
+
+Ethan looks down at the city.
+
+He raises his smartphone.
+
+The changing date reflects in his eyes.
+
+Facial expression:
+
+Excitement followed by disbelief.
+
+Physical interaction:
+
+Aircraft responds naturally to flight conditions.
+
+The phone moves with Ethan's hand.
+
+Window reflections change correctly with camera movement.
+
+Camera:
+
+- Starting position: Wide aerial view above tropical coastline.
+- Shot type: Extreme wide to extreme close-up.
+- Camera angle: Rear three-quarter aircraft angle.
+- Camera movement: Continuous rapid cinematic push-in.
+- Ending position: Extreme close-up of phone screen.
+- Focus subject: Aircraft, passenger, changing date.
+
+Environment:
+
+Tropical city, Pacific Ocean, clouds, aircraft cabin.
+
+Lighting:
+
+- Volumetric moonlight.
+- Dynamic fireworks.
+- Detailed fuselage reflections.
+- Illuminated aircraft windows.
+- City lights.
+- Phone-screen illumination.
+
+Special effects:
+
+- Procedural fireworks.
+- Volumetric clouds.
+- Atmospheric scattering.
+- Smoke.
+- Ocean reflections.
+- Light atmospheric particles.
+- Carefully controlled motion blur.
+- Calendar transition.
+
+Speed / Slow motion:
+
+Cinematic accelerated camera movement.
+
+Natural aircraft motion.
+
+Brief slowed emphasis during the date reversal.
+
+Sound effects:
+
+- Powerful but controlled aircraft flyby.
+- Distant fireworks.
+- Cabin ambience.
+- Elegant digital reversal.
+- Short low-frequency cinematic impact.
+
+Music:
+
+Premium cinematic New Year's opening.
+
+Warm, magical, expansive.
+
+Subtitles:
+
+IMAGINE
+
+CELEBRATING 2027
+
+LANDING BACK IN 2026
+
+Highlight 2027 in gold.
+
+Highlight 2026 in cyan.
+
+On-screen graphics:
+
+Small WHAT IF? label.
+
+Zero:
+
+NO.
+
+The opening must remain visually clean and cinematic.
+
+Transition:
+
+The calendar scrolls backward to 2024.
+
+============================================================
+SCENE 02 — 00:06–00:11
+SCENE TITLE: THIS WAS ACTUALLY POSSIBLE
+============================================================
+
+Purpose:
+
+Introduce the historical event.
+
+Narration:
+
+"Sounds impossible, right?"
+
+"Well, in twenty twenty-four,
+United Airlines actually offered something like this."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+The phone calendar becomes a three-dimensional calendar.
+
+It stops on January 1, 2024.
+
+Transition to a beautifully rendered Boeing 777-300ER
+parked at Guam airport during sunrise.
+
+Reveal the airline and flight information.
+
+Character action:
+
+Passengers walk through the airport terminal.
+
+Ethan and Daniel examine their boarding passes.
+
+Facial expression:
+
+Excited smiles.
+
+Physical interaction:
+
+Suitcase wheels roll across polished floor tiles.
+
+Boarding passes move naturally.
+
+Camera:
+
+- Starting position: Calendar close-up.
+- Shot type: Calendar-to-aircraft match cut.
+- Camera angle: Low three-quarter aircraft view.
+- Camera movement: Slow cinematic orbit.
+- Ending position: Gate window facing the airplane.
+- Focus subject: Aircraft and flight identification.
+
+Environment:
+
+Guam airport.
+
+Lighting:
+
+Golden sunrise.
+
+Volumetric beams through terminal windows.
+
+Soft polished floor reflections.
+
+Special effects:
+
+- Animated calendar.
+- Soft exterior atmospheric heat.
+- Subtle sunlight bloom.
+- Glass reflections.
+
+Speed / Slow motion:
+
+Normal speed.
+
+Sound effects:
+
+- Airport ambience.
+- Distant engines.
+- Suitcase wheels.
+- Boarding notification.
+
+Music:
+
+Transition into upbeat investigative instrumental.
+
+Subtitles:
+
+THIS WAS ACTUALLY POSSIBLE
+
+2024
+
+On-screen graphics:
+
+BASED ON A TRUE STORY
+
+UNITED AIRLINES
+
+FLIGHT UA200
+
+Zero:
+
+YES.
+
+- Action: Examines a tiny boarding pass.
+- Expression: Curious.
+- Gesture: Raises eyebrow.
+- Position: Lower-left corner.
+- Appearance duration: 0.7 seconds.
+- Meme sound effect: Small ticket confirmation.
+
+Transition:
+
+Camera moves toward the boarding pass.
+
+============================================================
+SCENE 03 — 00:11–00:16
+SCENE TITLE: CELEBRATION NUMBER ONE
+============================================================
+
+Purpose:
+
+Establish the first New Year's celebration.
+
+Narration:
+
+"It was called Flight Two Hundred."
+
+"And the plan was genius."
+
+Crowd:
+
+"THREE! TWO! ONE!"
+
+"HAPPY NEW YEAR!"
+
+Narration:
+
+"First, you'd celebrate New Year's in Guam."
+
+Character dialogue:
+
+Crowd countdown and celebration.
+
+Visual:
+
+Beautiful tropical beachfront celebration.
+
+Golden Christmas lights hang between palm trees.
+
+An enormous countdown screen reaches zero.
+
+Fireworks illuminate the ocean.
+
+Golden confetti falls around Ethan and Daniel.
+
+Character action:
+
+Ethan wears the first golden party hat.
+
+Daniel records the fireworks.
+
+They celebrate and take a selfie.
+
+Ethan briefly reveals his second unused party hat.
+
+Facial expression:
+
+Genuine excitement and happiness.
+
+Physical interaction:
+
+Confetti lands on clothing.
+
+The characters high-five.
+
+The party hat tilts naturally.
+
+Camera:
+
+- Starting position: Behind the celebrating crowd.
+- Shot type: Wide environment to close character shot.
+- Camera angle: Slight upward angle.
+- Camera movement: Smooth forward movement into celebration.
+- Ending position: Close-up of the two friends.
+- Focus subject: First midnight celebration.
+
+Environment:
+
+Guam beachfront resort.
+
+Lighting:
+
+Dynamic fireworks.
+
+Christmas lights.
+
+Warm decorative reflections.
+
+Ocean illumination.
+
+Special effects:
+
+- Gold confetti.
+- Firework smoke.
+- Water reflections.
+- Realistic ocean movement.
+- Atmospheric haze.
+
+Speed / Slow motion:
+
+Normal countdown.
+
+Brief slow motion during celebration.
+
+Sound effects:
+
+- Countdown.
+- Fireworks.
+- Cheering.
+- Camera shutter.
+- Party blowers.
+
+Music:
+
+Energetic holiday celebration.
+
+Subtitles:
+
+CELEBRATION #1
+
+GUAM
+
+On-screen graphics:
+
+JANUARY 1, 2024
+
+12:00 AM
+
+Zero:
+
+YES.
+
+- Action: Celebrates wearing a party hat.
+- Expression: Extremely excited.
+- Gesture: Blows party blower.
+- Position: Lower-right.
+- Appearance duration: 0.8 seconds.
+- Meme sound effect: Party blower.
+
+Transition:
+
+A white firework fills the screen and transitions
+into the morning sun.
+
+============================================================
+SCENE 04 — 00:16–00:21
+SCENE TITLE: THE MORNING FLIGHT
+============================================================
+
+Purpose:
+
+Establish the scheduled departure.
+
+Narration:
+
+"Then, at seven thirty-five the next morning,
+you'd board a flight to Hawaii."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+Morning sunlight enters the airport terminal.
+
+A giant digital clock displays 7:35 AM.
+
+The camera moves past the boarding gate toward the plane.
+
+Show a detailed close-up of the enormous aircraft engine.
+
+Fan blades begin rotating during an illustrative
+scheduled-flight sequence.
+
+Character action:
+
+Ethan and Daniel walk toward the gate in an illustrated
+version of their original plan.
+
+Facial expression:
+
+Excited anticipation.
+
+Physical interaction:
+
+Suitcase wheels move across the polished airport floor.
+
+Camera:
+
+- Starting position: Extreme close-up of airport clock.
+- Shot type: Tracking and aircraft detail shot.
+- Camera angle: Eye level transitioning to low angle.
+- Camera movement: Smooth forward tracking.
+- Ending position: GE90 engine close-up.
+- Focus subject: Flight schedule and aircraft scale.
+
+Environment:
+
+Guam international airport.
+
+Lighting:
+
+Bright tropical morning.
+
+Reflective airport floor.
+
+Golden backlighting.
+
+Special effects:
+
+- Subtle dust in interior sunlight.
+- Engine reflections.
+- Window reflections.
+- Ground-level heat distortion.
+
+Speed / Slow motion:
+
+Normal speed.
+
+Sound effects:
+
+- Airport ambience.
+- Engine startup illustration.
+- Luggage movement.
+- Boarding chime.
+
+Music:
+
+Upbeat curiosity.
+
+Subtitles:
+
+7:35 AM
+
+FLIGHT TO HAWAII
+
+On-screen graphics:
+
+THE PLAN
+
+SCHEDULED DEPARTURE
+
+JAN 1, 2024
+
+7:35 AM
+
+Zero:
+
+NO.
+
+Transition:
+
+Match cut from the circular engine intake to Earth.
+
+============================================================
+SCENE 05 — 00:21–00:27
+SCENE TITLE: THE TWENTY-HOUR DIFFERENCE
+============================================================
+
+Purpose:
+
+Explain the geography simply and beautifully.
+
+Narration:
+
+"Now here's where things get weird."
+
+"Guam is twenty hours ahead of Hawaii."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+A realistic Earth appears from space.
+
+Camera moves toward the Pacific Ocean.
+
+Highlight Guam and Hawaii.
+
+Reveal the International Date Line.
+
+Two clocks appear simultaneously.
+
+GUAM:
+
+JANUARY 1
+7:35 AM
+
+HAWAII:
+
+DECEMBER 31
+11:35 AM
+
+Character action:
+
+A small aircraft icon sits above Guam.
+
+Facial expression:
+
+Not applicable.
+
+Physical interaction:
+
+Earth slowly rotates.
+
+Cloud layers move independently.
+
+Camera:
+
+- Starting position: Wide Earth from space.
+- Shot type: Planetary visualization.
+- Camera angle: Pacific-centered.
+- Camera movement: Smooth orbital push-in.
+- Ending position: Both islands and clocks visible.
+- Focus subject: Twenty-hour difference.
+
+Environment:
+
+Space and photorealistic Earth.
+
+Lighting:
+
+Realistic sunlight.
+
+Atmospheric rim glow.
+
+Detailed cloud shadows.
+
+Special effects:
+
+- Animated route points.
+- Time-zone clock graphics.
+- Geographic labels.
+- Date Line overlay.
+- Glowing route indicator.
+
+Speed / Slow motion:
+
+Controlled movement.
+
+Sound effects:
+
+- Cinematic geographic transition.
+- Clock ticks.
+- Location marker confirmations.
+
+Music:
+
+Minimal technological curiosity.
+
+Subtitles:
+
+20 HOURS AHEAD
+
+On-screen graphics:
+
+GUAM — UTC+10
+
+HAWAII — UTC-10
+
+20-HOUR DIFFERENCE
+
+INTERNATIONAL DATE LINE
+
+Zero:
+
+YES.
+
+- Action: Looks between two watches.
+- Expression: Confused.
+- Gesture: Checks both wrists repeatedly.
+- Position: Lower center without blocking map.
+- Appearance duration: 1 second.
+- Meme sound effect: Short questioning effect.
+
+Transition:
+
+Camera follows animated aircraft route eastward.
+
+============================================================
+SCENE 06 — 00:27–00:33
+SCENE TITLE: BACK TO THE PREVIOUS YEAR
+============================================================
+
+Purpose:
+
+Deliver the time-travel explanation.
+
+Narration:
+
+"So even after flying across the Pacific for seven hours…"
+
+"You'd arrive at six fifty in the evening…"
+
+"On December thirty-first."
+
+"Of the previous year."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+Follow the aircraft across the globe.
+
+Transition from the route graphic into a photorealistic
+aircraft flying above spectacular clouds.
+
+Show a scheduled sunset arrival illustration.
+
+The calendar changes from January 1 back to December 31.
+
+Character action:
+
+Ethan looks out the window.
+
+Daniel checks the local Hawaii time.
+
+Facial expression:
+
+Excitement and disbelief.
+
+Physical interaction:
+
+Natural cabin movement.
+
+Phone screen responds to changing local time.
+
+Camera:
+
+- Starting position: Animated flight route.
+- Shot type: Earth-to-aircraft cinematic transition.
+- Camera angle: Above and behind airplane.
+- Camera movement: Fast approach followed by side tracking.
+- Ending position: Window seat and phone clock.
+- Focus subject: Earlier local arrival date.
+
+Environment:
+
+Pacific Ocean.
+
+Volumetric clouds.
+
+Aircraft cabin.
+
+Lighting:
+
+Golden sunset.
+
+Warm orange light around cloud edges.
+
+Realistic aircraft reflections.
+
+Special effects:
+
+- Volumetric sunlight.
+- Soft cloud shadow.
+- Animated time comparison.
+- City lights appearing below.
+
+Speed / Slow motion:
+
+Smooth cinematic movement.
+
+Sound effects:
+
+- Aircraft engines.
+- Cabin ambience.
+- Calendar reversal.
+- Digital time confirmation.
+
+Music:
+
+Magical and uplifting.
+
+Subtitles:
+
+6:50 PM
+
+DECEMBER 31
+
+THE PREVIOUS YEAR
+
+On-screen graphics:
+
+SCHEDULED ARRIVAL
+
+HONOLULU
+
+DEC 31, 2023
+
+6:50 PM
+
+Zero:
+
+NO.
+
+Transition:
+
+Calendar graphic transforms into two celebration icons.
+
+============================================================
+SCENE 07 — 00:33–00:38
+SCENE TITLE: TWO NEW YEARS
+============================================================
+
+Purpose:
+
+Make viewers understand the passengers' excitement.
+
+Narration:
+
+"Passengers would have over five hours
+to celebrate all over again."
+
+Character dialogue:
+
+Ethan:
+
+"Bro, we're getting two New Years!"
+
+Visual:
+
+Show a funny imagined split-screen.
+
+Left:
+
+Ethan celebrating New Year in Guam.
+
+Right:
+
+Ethan celebrating again in Honolulu.
+
+Same expression.
+
+Same pose.
+
+Different party hats.
+
+Character action:
+
+Ethan holds two hats.
+
+He proudly shows Daniel his second hat.
+
+Daniel gives him a skeptical look.
+
+Facial expression:
+
+Ethan is extremely excited.
+
+Daniel looks cautiously optimistic.
+
+Physical interaction:
+
+The two party hats touch.
+
+One makes a small paper crumpling sound.
+
+Camera:
+
+- Starting position: Close-up of the two hats.
+- Shot type: Medium passenger reaction.
+- Camera angle: Eye level.
+- Camera movement: Small comedic zoom.
+- Ending position: Daniel's skeptical expression.
+- Focus subject: The planned second celebration.
+
+Environment:
+
+Illustrative celebration montage and airport gate.
+
+Lighting:
+
+Warm colorful celebration lighting.
+
+Special effects:
+
+Calendar icons.
+
+Golden confetti.
+
+Two checkboxes.
+
+Speed / Slow motion:
+
+Quick comedic pacing.
+
+Sound effects:
+
+- Party blower.
+- Celebration cheers.
+- Camera flash.
+- Confirmation chime.
+
+Music:
+
+Happy, playful, optimistic.
+
+Subtitles:
+
+TWO NEW YEARS!
+
+On-screen graphics:
+
+NEW YEAR #1 — COMPLETE
+
+NEW YEAR #2 — PLANNED
+
+5 HOURS 10 MINUTES TO SPARE
+
+Zero:
+
+YES.
+
+- Action: Holds two party hats.
+- Expression: Proud.
+- Gesture: Gives thumbs-up.
+- Position: Lower-left.
+- Appearance duration: 0.8 seconds.
+- Meme sound effect: Victory chime.
+
+Transition:
+
+Sudden airport announcement interrupts the music.
+
+============================================================
+SCENE 08 — 00:38–00:43
+SCENE TITLE: ONE TINY PROBLEM
+============================================================
+
+Purpose:
+
+Reverse the audience's expectations.
+
+Narration:
+
+"But there was one tiny problem."
+
+Character dialogue:
+
+Airport announcement:
+
+"Attention passengers. United Flight Two Hundred
+has been delayed."
+
+Visual:
+
+The airport departure board changes.
+
+ON TIME
+
+Becomes:
+
+DELAYED
+
+The orange text illuminates Ethan's face.
+
+His smile disappears.
+
+Daniel slowly closes his eyes.
+
+Character action:
+
+Ethan lowers his party hats.
+
+Looks at the departure board.
+
+Looks at Daniel.
+
+Checks his phone.
+
+Checks the departure board again.
+
+Facial expression:
+
+Absolute disbelief.
+
+Comedic disappointment.
+
+Physical interaction:
+
+The party hat slowly collapses in Ethan's hand.
+
+Camera:
+
+- Starting position: Happy passenger close-up.
+- Shot type: Fast reaction composition.
+- Camera angle: Eye level.
+- Camera movement: Whip-pan to departure board.
+- Ending position: Extreme close-up of DELAYED.
+- Focus subject: Flight status.
+
+Environment:
+
+Guam airport departure gate.
+
+Lighting:
+
+Bright realistic airport lighting.
+
+Sharp reflections across polished floor.
+
+Special effects:
+
+- Digital board update.
+- Reflections in passenger eyes.
+- Slight comedic freeze-frame.
+
+Speed / Slow motion:
+
+Normal speed.
+
+Short slow-motion party hat collapse.
+
+Sound effects:
+
+- Abrupt music cutoff.
+- Airport announcement chime.
+- Public-address announcement.
+- Paper crumple.
+- Distant luggage wheels.
+
+Music:
+
+NONE during the announcement.
+
+Subtitles:
+
+ONE TINY PROBLEM
+
+DELAYED
+
+On-screen graphics:
+
+UA200
+
+HONOLULU
+
+DELAYED
+
+Zero:
+
+YES.
+
+- Action: Slowly removes party hat.
+- Expression: Deadpan disappointment.
+- Gesture: Looks directly at viewer.
+- Position: Lower-right.
+- Appearance duration: 1 second.
+- Meme sound effect: Short approved disappointment effect.
+
+Transition:
+
+Clock begins moving rapidly.
+
+============================================================
+SCENE 09 — 00:43–00:49
+SCENE TITLE: SIX HOURS OF WAITING
+============================================================
+
+Purpose:
+
+Show how the delay threatened the entire plan.
+
+Narration:
+
+"Instead of leaving at seven thirty-five…"
+
+"They didn't take off until almost two in the afternoon."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+Cinematic airport time-lapse.
+
+Morning sunlight changes position.
+
+Crowds move through the terminal.
+
+Ethan remains sitting in the same chair.
+
+Daniel falls asleep.
+
+Coffee cups accumulate.
+
+Ethan repeatedly checks the time.
+
+Aircraft eventually prepares for departure.
+
+Character action:
+
+Ethan changes sitting positions.
+
+Crosses his arms.
+
+Lies across his suitcase.
+
+Stands up suddenly when boarding begins.
+
+Facial expression:
+
+Impatience.
+
+Exhaustion.
+
+Brief renewed hope.
+
+Physical interaction:
+
+A paper coffee cup moves onto the armrest.
+
+Daniel's head slowly falls onto Ethan's shoulder.
+
+Camera:
+
+- Starting position: Locked wide airport shot.
+- Shot type: Time-lapse.
+- Camera angle: Eye level.
+- Camera movement: Very slow forward dolly.
+- Ending position: Aircraft beginning departure.
+- Focus subject: Passage of time.
+
+Environment:
+
+Airport terminal and aircraft exterior.
+
+Lighting:
+
+Accurate progression from morning to afternoon.
+
+Moving window shadows.
+
+Changing floor reflections.
+
+Special effects:
+
+- Animated clock.
+- Time-lapse crowds.
+- Exterior sunlight progression.
+- Airport vehicle movement.
+
+Speed / Slow motion:
+
+Accelerated time-lapse.
+
+Return to real time at departure.
+
+Sound effects:
+
+- Accelerating clock.
+- Coffee cup placement.
+- Quiet snoring.
+- Boarding chime.
+- Aircraft engine buildup.
+
+Music:
+
+Comedic waiting instrumental.
+
+Subtitles:
+
+7:35 AM
+
+1:49 PM
+
+On-screen graphics:
+
+SCHEDULED: 7:35 AM
+
+ACTUAL: 1:49 PM
+
+6 HOURS 14 MINUTES LATE
+
+Zero:
+
+YES.
+
+- Action: Falls asleep holding suitcase.
+- Expression: Exhausted.
+- Gesture: Head slowly drops forward.
+- Position: Lower-left.
+- Appearance duration: 0.9 seconds.
+- Meme sound effect: Quiet snoring.
+
+Transition:
+
+Engine sound carries into the takeoff sequence.
+
+============================================================
+SCENE 10 — 00:49–00:54
+SCENE TITLE: THE LAST CHANCE
+============================================================
+
+Purpose:
+
+Rebuild hope and create suspense.
+
+Narration:
+
+NONE during the first takeoff moment.
+
+Character dialogue:
+
+Ethan:
+
+"We can still make it."
+
+Visual:
+
+The Boeing 777 accelerates along the tropical runway.
+
+Detailed landing gear rotates.
+
+Engines produce visible atmospheric distortion.
+
+The nose rises.
+
+Main landing gear lifts from the runway.
+
+Transition into the aircraft climbing above a breathtaking
+volumetric cloud formation.
+
+Character action:
+
+Ethan sits properly with his seat belt fastened.
+
+He checks his watch.
+
+Looks toward Daniel.
+
+Daniel gives a doubtful expression.
+
+Facial expression:
+
+Ethan is hopeful but worried.
+
+Daniel is skeptical.
+
+Physical interaction:
+
+Aircraft landing gear retracts appropriately.
+
+Cabin passengers react subtly to acceleration.
+
+Camera:
+
+- Starting position: Beside runway, near ground level.
+- Shot type: Telephoto aircraft tracking.
+- Camera angle: Low three-quarter side.
+- Camera movement: Smooth high-speed tracking.
+- Ending position: Aircraft climbing above clouds.
+- Focus subject: Boeing 777 takeoff.
+
+Environment:
+
+Guam airport and Pacific Ocean.
+
+Lighting:
+
+Bright tropical afternoon.
+
+Dramatic sunlight above clouds.
+
+Reflective engine surfaces.
+
+Special effects:
+
+- Heat haze.
+- Motion blur.
+- Natural cloud movement.
+- Detailed aircraft shadows.
+- Atmospheric perspective.
+
+Speed / Slow motion:
+
+Normal aircraft physics.
+
+Use cinematic editorial speed ramps if necessary.
+
+Sound effects:
+
+- GE90-style engine acceleration.
+- Runway tire movement.
+- Cabin vibration.
+- Landing gear retraction.
+- Seat belt notification where appropriate.
+
+Music:
+
+Dramatic hopeful buildup.
+
+Subtitles:
+
+WE CAN STILL MAKE IT.
+
+On-screen graphics:
+
+NONE.
+
+Zero:
+
+NO.
+
+Transition:
+
+Aircraft passes behind a cloud, revealing nighttime
+Honolulu on the other side.
+
+============================================================
+SCENE 11 — 00:54–01:00
+SCENE TITLE: THE FIREWORKS STARTED
+============================================================
+
+Purpose:
+
+Create the emotional and visual climax.
+
+Narration:
+
+"As the plane approached Hawaii,
+midnight was getting dangerously close."
+
+"Then the fireworks started."
+
+"While they were still in the air."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+The aircraft cruises toward Honolulu at night.
+
+Ethan looks through the window.
+
+Colorful distant fireworks begin illuminating the coastline.
+
+The fireworks reflect realistically across the aircraft
+window and Ethan's eyes.
+
+The entire city appears to be celebrating.
+
+Ethan is still sitting inside the airplane.
+
+Character action:
+
+Ethan slowly raises his unused party hat.
+
+He looks toward the fireworks.
+
+His smile disappears.
+
+Daniel looks toward the window.
+
+Both remain silent.
+
+Facial expression:
+
+Disbelief.
+
+Quiet disappointment.
+
+Painful realization.
+
+Physical interaction:
+
+Ethan rests his forehead gently against the window.
+
+The unused party hat remains in his lap.
+
+Camera:
+
+- Starting position: Outside aircraft above distant coastline.
+- Shot type: Premium cinematic aviation shot.
+- Camera angle: Behind wing and slightly above fuselage.
+- Camera movement: Slow approach toward passenger window.
+- Ending position: Extreme close-up of Ethan's eye.
+- Focus subject: Fireworks reflected in his eye.
+
+Environment:
+
+Honolulu coastline.
+
+Aircraft cabin.
+
+Pacific night sky.
+
+Lighting:
+
+Dynamic distant fireworks.
+
+Red, blue, white, and gold changing highlights.
+
+Realistic window reflections.
+
+Subtle cabin illumination.
+
+Special effects:
+
+- Physically believable volumetric firework smoke.
+- Ocean reflections.
+- Aircraft window glass.
+- City atmospheric haze.
+- Cinematic depth of field.
+
+Speed / Slow motion:
+
+Slow dramatic movement.
+
+Sound effects:
+
+- Cabin ambience.
+- Low engine sound.
+- Muffled distant celebration as editorial sound design.
+- Quiet fabric movement.
+
+Do not portray clearly audible outdoor fireworks inside
+a sealed high-altitude cabin as an authentic recording.
+
+Music:
+
+Emotional buildup that suddenly fades.
+
+Subtitles:
+
+THE FIREWORKS STARTED
+
+STILL IN THE AIR
+
+On-screen graphics:
+
+HONOLULU
+
+12:00 AM
+
+Small label:
+
+ILLUSTRATIVE REENACTMENT
+
+Zero:
+
+NO.
+
+Allow the emotional visual to carry the scene.
+
+Transition:
+
+Firework flash becomes an aircraft landing light.
+
+============================================================
+SCENE 12 — 01:00–01:05
+SCENE TITLE: THIRTY-FOUR MINUTES
+============================================================
+
+Purpose:
+
+Deliver the true historical payoff.
+
+Narration:
+
+"The plane finally arrived at…"
+
+"Twelve thirty-four in the morning."
+
+"They missed their second New Year by thirty-four minutes."
+
+Character dialogue:
+
+NONE.
+
+Visual:
+
+Boeing 777 approaches the illuminated runway.
+
+Main landing gear contacts the runway first.
+
+Brief tire smoke appears.
+
+Spoilers deploy.
+
+Aircraft decelerates.
+
+Cut to a phone displaying:
+
+JANUARY 1, 2024
+
+12:34 AM
+
+The time becomes the dominant visual.
+
+Character action:
+
+Ethan checks his phone.
+
+He slowly places the second unopened celebration hat
+on his head.
+
+Daniel stares silently.
+
+Facial expression:
+
+Complete disappointment.
+
+Exhausted deadpan expression.
+
+Physical interaction:
+
+Landing gear compresses naturally.
+
+The party hat tilts to one side.
+
+Camera:
+
+- Starting position: Low runway-side camera.
+- Shot type: Detailed aircraft landing.
+- Camera angle: Three-quarter telephoto.
+- Camera movement: Tracks touchdown.
+- Ending position: Extreme close-up of phone time.
+- Focus subject: Exact arrival time.
+
+Environment:
+
+Honolulu airport.
+
+Lighting:
+
+Nighttime runway illumination.
+
+Aircraft landing lights.
+
+Soft airport haze.
+
+Special effects:
+
+- Tire smoke.
+- Runway reflections where appropriate.
+- Heat distortion.
+- Landing gear suspension compression.
+- Digital time typography.
+
+Speed / Slow motion:
+
+Brief touchdown slow motion.
+
+Hold the phone time for readability.
+
+Sound effects:
+
+- Landing gear contact.
+- Cabin vibration.
+- Aircraft deceleration.
+- Reverse thrust.
+- Quiet phone confirmation sound.
+- Sudden silence.
+
+Music:
+
+NONE during the time reveal.
+
+Subtitles:
+
+12:34 AM
+
+34 MINUTES LATE
+
+On-screen graphics:
+
+PLANNED:
+
+DEC 31, 2023 — 6:50 PM
+
+ACTUAL:
+
+JAN 1, 2024 — 12:34 AM
+
+MISSED MIDNIGHT BY:
+
+34 MINUTES
+
+Zero:
+
+YES.
+
+- Action: Checks his watch.
+- Expression: Completely defeated.
+- Gesture: Slowly lowers head.
+- Position: Lower-left.
+- Appearance duration: 0.8 seconds.
+- Meme sound effect: Extremely subtle failure cue.
+
+Transition:
+
+Cut to the quiet airport arrival terminal.
+
+============================================================
+FINAL SCENE — 01:05–01:10
+SCENE TITLE: TIME TRAVELERS WHO WERE LATE
+============================================================
+
+Narration:
+
+"Imagine figuring out time travel…"
+
+"And still being late."
+
+Character dialogue:
+
+Daniel:
+
+"Happy New Year… again."
+
+Final revelation:
+
+Despite the twenty-hour time difference and the carefully
+planned flight, the travelers arrived thirty-four minutes
+after midnight.
+
+Visual:
+
+Ethan and Daniel stand inside a nearly empty airport
+arrival area.
+
+Both look exhausted.
+
+Ethan wears his unused second party hat.
+
+A large illuminated decoration reads:
+
+HAPPY NEW YEAR 2024
+
+Daniel slowly takes out a party blower.
+
+He blows it once.
+
+It unfolds weakly and immediately collapses.
+
+There is no crowd.
+
+No exciting celebration.
+
+Only a nearby airport cleaner or traveler briefly
+looking toward them.
+
+Character reaction:
+
+Daniel gives a tired smile.
+
+Ethan looks directly toward the camera.
+
+Completely expressionless.
+
+Camera movement:
+
+Begin in a wide composition emphasizing the empty terminal.
+
+Slow dramatic push toward Ethan's disappointed face.
+
+End with a close-up of a reflective golden Christmas
+ornament.
+
+Inside the ornament, a tiny reflected firework expands.
+
+Use a match cut back to the first firework of the opening.
+
+Final physical result:
+
+The second party hat finally gets used.
+
+The second celebration lasts approximately one second.
+
+Sound effects:
+
+- Quiet terminal ambience.
+- Distant suitcase wheels.
+- Single weak party blower.
+- Short comedic silence.
+- Subtle transition into the opening fireworks.
+
+Music:
+
+No music during the punchline.
+
+Optional tiny original comedic ending accent.
+
+Zero reaction:
+
+- Action: Appears wearing a crooked party hat.
+- Expression: Exhausted disappointment.
+- Gesture: Holds a small sign reading 34 MINUTES.
+- Position: Lower-right corner.
+- Appearance duration: 1 second.
+- Meme sound effect: Weak party blower.
+
+Final subtitle:
+
+"AND STILL BEING LATE."
+
+Ending frame:
+
+Golden ornament reflection transitioning into opening
+fireworks.
+
+Ending type:
+
+COMEDIC ENDING + SEAMLESS LOOP.
+
+Call to action:
+
+NONE.
+
+No long end card.
+
+No spoken subscription request.
+
+No unnecessary black screen.
+
+============================================================
+06 — VISUAL DIRECTION
+============================================================
+
+Visual quality reference:
+
+Premium photorealistic architectural visualization,
+high-budget aviation advertising, cinematic travel films,
+and realistic animated documentaries.
+
+The video should look visually expensive from its
+first frame.
+
+REALISM LEVEL:
+
+Aircraft:
+Extremely high realism.
+
+Airport environments:
+Extremely high realism.
+
+Ocean:
+Extremely high realism.
+
+Clouds:
+Extremely high realism.
+
+Fireworks:
+Extremely high realism.
+
+Human characters:
+High-quality realistic cinematic 3D humans.
+
+Zero:
+Established original channel appearance.
+
+Do not force every element into a cartoon style.
+
+------------------------------------------------------------
+
+MATERIAL QUALITY
+
+Use physically based rendering materials.
+
+Every important material must respond appropriately
+to lighting.
+
+Aircraft:
+
+- Metallic surfaces.
+- Painted metal.
+- Clear-coat response.
+- Subtle roughness variation.
+- Accurate panel lines.
+- Controlled environmental reflections.
+
+Airport:
+
+- Glass.
+- Polished tile.
+- Brushed aluminum.
+- Concrete.
+- Painted steel.
+- Plastic.
+- Fabric seating.
+- Rubber luggage wheels.
+
+Characters:
+
+- Realistic skin shading.
+- Appropriate subsurface scattering.
+- Micro-normal skin texture.
+- Natural hair appearance.
+- Detailed eyebrows.
+- Realistic eyes.
+- Tear-line reflections.
+- Cloth weave.
+- Seam details.
+- Proper fabric roughness.
+
+Environment:
+
+- Ocean displacement.
+- Natural wave direction.
+- Wet and dry surface variation.
+- Window reflections.
+- Fine architectural detail.
+- Surface imperfections.
+- Correct real-world material scale.
+
+Avoid materials with uniformly flat roughness.
+
+------------------------------------------------------------
+
+VOLUMETRIC LIGHTING
+
+MANDATORY.
+
+Include:
+
+- Volumetric cloud layers.
+- Sunlight scattering through clouds.
+- Atmospheric aerial perspective.
+- Soft distant haze.
+- Light shafts through airport windows where appropriate.
+- Firework smoke illuminated by colored light.
+- Nighttime coastal atmospheric depth.
+- Subtle interior atmospheric particles.
+
+Use physically plausible density values.
+
+Avoid filling every environment with excessive fog.
+
+Volumetric lighting should enhance depth and realism
+without reducing subject readability.
+
+------------------------------------------------------------
+
+AMBIENT OCCLUSION AND CONTACT SHADOWS
+
+MANDATORY.
+
+Ensure believable occlusion around:
+
+- Aircraft panel intersections.
+- Engine components.
+- Landing gear.
+- Seat cushions.
+- Overhead compartments.
+- Character shoes.
+- Luggage wheels.
+- Clothing folds.
+- Airport furniture.
+- Architectural corners.
+- Smartphone contact with hands.
+
+Use physically based indirect lighting as the foundation.
+
+Use additional ambient occlusion selectively.
+
+Avoid excessive dark outlines and dirty artificial shadows.
+
+Objects must feel physically grounded.
+
+------------------------------------------------------------
+
+REFLECTIONS
+
+MANDATORY.
+
+Prioritize:
+
+- Aircraft fuselage reflections.
+- Engine inlet reflections.
+- Aircraft window reflections.
+- Airport terminal glass.
+- Polished airport floors.
+- Smartphone glass.
+- Passenger eye reflections.
+- Christmas ornaments.
+- Fireworks reflected across the Pacific Ocean.
+- Fireworks reflected on the aircraft window.
+
+Use actual ray-traced reflections for hero shots where
+physically appropriate.
+
+Ensure reflections move consistently with camera movement
+and surrounding lighting.
+
+Avoid fake repeated reflection textures.
+
+Avoid making every material look like a mirror.
+
+------------------------------------------------------------
+
+GLOBAL ILLUMINATION
+
+Use physically based global illumination.
+
+Ensure:
+
+- Natural bounced light.
+- Soft indirect color bleeding.
+- Correct daylight intensity relationships.
+- Natural shadow direction.
+- Interior-exterior exposure balance.
+- Warm practical light sources.
+- Appropriate secondary illumination.
+
+------------------------------------------------------------
+
+CAMERA DIRECTION
+
+Camera movement intensity:
+
+High during the opening.
+
+Medium during aviation footage.
+
+Low during emotional close-ups.
+
+Fast and comedic during the delay montage.
+
+Suggested focal lengths:
+
+16–24 mm equivalent:
+
+- Establishing shots.
+- Large aircraft scale.
+- Airport interiors.
+- Opening fly-through.
+
+35–50 mm equivalent:
+
+- Passenger interactions.
+- Natural character framing.
+- Boarding sequences.
+
+70–135 mm equivalent:
+
+- Aircraft tracking.
+- Emotional close-ups.
+- Landing shots.
+- Distant airport compositions.
+
+Macro:
+
+- Smartphone.
+- Wristwatch.
+- Aircraft details.
+- Eye reflections.
+- Christmas ornament.
+
+Use real camera movement through 3D space.
+
+Avoid simple digital zooming of static frames.
+
+Use smooth acceleration and deceleration.
+
+Maintain appropriate motion parallax.
+
+------------------------------------------------------------
+
+MOTION BLUR
+
+Intensity:
+
+Low to moderate.
+
+Use physically credible motion blur.
+
+Apply selectively to:
+
+- Engine fan rotation.
+- Runway movement.
+- Vehicles.
+- Fast camera transitions.
+- Firework particles.
+- Confetti.
+- Character movement.
+
+Keep important faces, aircraft details, and typography sharp.
+
+------------------------------------------------------------
+
+DEPTH OF FIELD
+
+Use cinematic depth of field.
+
+Strong foreground-background separation in close-ups.
+
+Subtle depth of field in large aircraft compositions.
+
+Avoid excessive blur hiding expensive environmental detail.
+
+------------------------------------------------------------
+
+COLOR PALETTE
+
+Opening:
+
+Deep midnight blue.
+Rich gold.
+Warm white.
+Crimson.
+Electric blue.
+
+Guam celebration:
+
+Warm gold.
+Tropical turquoise.
+Festive red.
+Deep green.
+Soft orange.
+
+Airport:
+
+Natural daylight.
+Warm sunlight.
+Clean neutral architecture.
+Blue airline accents.
+
+Flight:
+
+Deep blue.
+Bright white clouds.
+Golden sunset.
+Warm orange horizon.
+
+Ending:
+
+Cool blue.
+Neutral white.
+Muted gold.
+Quiet atmospheric lighting.
+
+Use a consistent cinematic color-management workflow.
+
+Prefer AgX or an appropriate color-managed equivalent.
+
+Preserve highlight detail.
+
+Avoid excessive saturation.
+
+Avoid crushed blacks.
+
+Avoid exaggerated bloom.
+
+------------------------------------------------------------
+
+Internal anatomical views:
+
+NO.
+
+Mechanical cross-sections:
+
+Optional.
+
+Only include brief aircraft mechanism details if necessary
+for visual interest.
+
+Realistic physics:
+
+YES.
+
+Required for:
+
+- Flight.
+- Takeoff.
+- Landing.
+- Engine rotation.
+- Aircraft banking.
+- Landing gear.
+- Wing flex.
+- Ocean waves.
+- Fireworks.
+- Confetti.
+- Clothing.
+- Character movement.
+- Luggage interaction.
+
+Slow-motion demonstrations:
+
+YES.
+
+Use for:
+
+- Firework opening.
+- Major visual transitions.
+- Aircraft detail shots.
+- Emotional reactions.
+- Landing gear touchdown.
+
+Time-lapse effects:
+
+YES.
+
+Required for:
+
+- Flight delay.
+- Airport lighting progression.
+- Calendar transition.
+- Optional travel sequence.
+
+Physical scale comparisons:
+
+YES.
+
+Show the scale of:
+
+- Passenger beside aircraft.
+- Engine beside airport vehicles.
+- Airplane above cloud layers.
+- Guam and Hawaii on the globe.
+
+Anything to avoid:
+
+- Low-poly aircraft.
+- Generic incorrect airplane.
+- Incorrect engine count.
+- Unrealistic wing placement.
+- Incorrect landing gear.
+- Missing airplane components.
+- Floating wheels.
+- Unrealistic aircraft banking.
+- Impossible takeoff angles.
+- Flat cloud textures near the camera.
+- Static ocean.
+- Repeated firework animations.
+- Low-resolution environment textures.
+- Excessive film grain.
+- Excessive fog.
+- Artificial black ambient occlusion.
+- Extremely glossy skin.
+- Plastic clothing.
+- Generic mannequin passengers.
+- Missing reflections.
+- Unrealistic window geometry.
+- Broken fingers.
+- Unnatural eye movement.
+- Incorrect local dates.
+- Incorrect timezone calculations.
+- Misleading historical statements.
+- Shaky camera without purpose.
+- Static image slideshows.
+- AI-generated text embedded inside images.
+- Film watermarks.
+- Unapproved placeholder assets.
+
+============================================================
+07 — SOUND DESIGN
+============================================================
+
+Background music:
+
+Envato MCP.
+
+Use authorized cinematic instrumental music.
+
+Deliver a separate no-music version.
+
+Music genre:
+
+- Cinematic travel.
+- Original festive instrumental.
+- Light orchestral.
+- Magical holiday atmosphere.
+- Subtle cinematic suspense.
+- Minimal comedy.
+
+Music mood:
+
+Opening:
+Magical, expansive, exciting.
+
+Celebration:
+Energetic, joyful, festive.
+
+Explanation:
+Curious, modern, accessible.
+
+Delay:
+Playful frustration.
+
+Final approach:
+Dramatic anticipation.
+
+Ending:
+Silence followed by subtle comedy.
+
+Music intensity:
+
+Low to medium.
+
+Keep narrator and character dialogue dominant.
+
+Do not reproduce recognizable protected Christmas songs.
+
+Use original or appropriately authorized production audio.
+
+Realistic environmental ambience:
+
+YES.
+
+Include:
+
+- Pacific Ocean waves.
+- Tropical beachfront ambience.
+- Distant city sounds.
+- Airport terminal.
+- Rolling suitcases.
+- Air conditioning.
+- Public-address announcements.
+- Aircraft cabin ambience.
+- Distant engines.
+- Passenger conversation.
+- Airfield vehicle movement.
+- Holiday celebrations.
+
+Realistic physical Foley:
+
+YES.
+
+Include:
+
+- Clothing movement.
+- Smartphone handling.
+- Boarding pass movement.
+- Luggage wheels.
+- Airport footsteps.
+- Seatbelt buckle.
+- Seat movement.
+- Party hats.
+- Champagne-style celebration effects without requiring
+  alcohol-related visuals.
+- Confetti.
+- Paper party blower.
+
+Cinematic impact sounds:
+
+YES.
+
+Use selectively.
+
+MyInstants meme SFX:
+
+ONLY WHEN APPROPRIATE.
+
+Use approved authorized sounds.
+
+Use recommended 2026 meme SFX list:
+
+YES, if available.
+
+Limit meme effects to the airport delay and final punchline.
+
+Specific requested sound effects:
+
+01. Cinematic aircraft flyby.
+
+02. Detailed turbofan engine ambience.
+
+03. Firework launches and explosions.
+
+04. Coastal wave movement.
+
+05. Digital date reversal.
+
+06. Calendar page movement.
+
+07. Airport announcement chime.
+
+08. Realistic airport public-address reverb.
+
+09. Clock ticking.
+
+10. Boarding pass confirmation.
+
+11. Suitcase wheels.
+
+12. Paper hat crumpling.
+
+13. Engine acceleration.
+
+14. Runway tire movement.
+
+15. Landing gear retraction.
+
+16. Aircraft cabin ambience.
+
+17. Muffled distant fireworks.
+
+18. Landing gear touchdown.
+
+19. Reverse thrust.
+
+20. Final weak party blower.
+
+Moments requiring silence:
+
+- Immediately before the flight delay announcement.
+- When the passengers realize fireworks have started.
+- Before 12:34 AM is revealed.
+- Immediately before the final joke.
+
+Special audio instructions:
+
+Maintain realistic interior and exterior sound perspective.
+
+Exterior aircraft scenes should not sound identical
+to interior cabin scenes.
+
+Apply appropriate sound attenuation through aircraft windows.
+
+Do not allow aircraft engines to overpower narration.
+
+Use environmental sound transitions to create immersive
+camera movements.
+
+Keep all audio tracks editable.
+
+Target approximately -14 LUFS integrated.
+
+True peak no higher than -1 dBTP.
+
+============================================================
+08 — ZERO CHARACTER
+============================================================
+
+Include Zero:
+
+YES.
+
+Frequency:
+
+OCCASIONAL.
+
+Purpose:
+
+- Reaction.
+- Explanation.
+- Comedy.
+- Final punchline.
+
+Do not add Zero during the opening cinematic sequence.
+
+Preserve the visual quality of the important aircraft shots.
+
+Specific appearances and timestamps:
+
+00:08–00:09
+
+Action:
+Examines boarding pass.
+
+Expression:
+Curious.
+
+Gesture:
+Raises eyebrow.
+
+------------------------------------------------------------
+
+00:14–00:15
+
+Action:
+Celebrates first New Year.
+
+Expression:
+Extremely excited.
+
+Gesture:
+Blows party blower.
+
+------------------------------------------------------------
+
+00:24–00:26
+
+Action:
+Checks two watches representing different time zones.
+
+Expression:
+Confused.
+
+Gesture:
+Looks repeatedly between wrists.
+
+------------------------------------------------------------
+
+00:35–00:36
+
+Action:
+Holds two New Year's party hats.
+
+Expression:
+Proud and excited.
+
+Gesture:
+Thumbs-up.
+
+------------------------------------------------------------
+
+00:41–00:42
+
+Action:
+Removes party hat after hearing the delay announcement.
+
+Expression:
+Disappointed.
+
+Gesture:
+Looks directly toward the audience.
+
+------------------------------------------------------------
+
+00:46–00:47
+
+Action:
+Falls asleep on a suitcase.
+
+Expression:
+Exhausted.
+
+Gesture:
+Head drops forward.
+
+------------------------------------------------------------
+
+01:03–01:04
+
+Action:
+Checks his watch.
+
+Expression:
+Completely defeated.
+
+Gesture:
+Lowers his head.
+
+------------------------------------------------------------
+
+01:08–01:10
+
+Action:
+Holds a small sign reading:
+
+34 MINUTES
+
+Expression:
+Deadpan disappointment.
+
+Gesture:
+Weakly blows a party blower.
+
+Requested existing PNG files:
+
+Inspect the approved Zero reaction library.
+
+Select the closest available existing assets.
+
+Maintain:
+
+- Original transparency.
+- Original proportions.
+- Original visual identity.
+- Original colors.
+- Approved facial design.
+
+Additional instructions:
+
+- Never block the aircraft.
+- Never cover important flight times.
+- Never cover timezone clocks.
+- Never obscure fireworks during hero shots.
+- Never interrupt emotional close-ups.
+- Do not overload the video with reactions.
+- Keep appearances brief and carefully timed.
+
+============================================================
+09 — SUBTITLES AND BRANDING
+============================================================
+
+Subtitle style:
+
+Established ZeRoFrames subtitle style.
+
+Prefer the approved Reindeer Z or Eiffel Tower presentation.
+
+Subtitle language:
+
+English.
+
+Subtitle size:
+
+Approximately 75–95 pixels at 1080 × 1920.
+
+Use the approved channel font.
+
+Fallback:
+
+Montserrat ExtraBold or Poppins ExtraBold.
+
+Primary color:
+
+White.
+
+Outline:
+
+Thick dark outline.
+
+Shadow:
+
+Subtle black shadow.
+
+Position:
+
+Lower-middle region.
+
+Keep text inside mobile-safe boundaries.
+
+Avoid covering the center of important cinematic shots.
+
+Highlight important words:
+
+YES.
+
+Keyword colors:
+
+IMAGINE:
+Golden yellow.
+
+2027:
+Gold.
+
+2026:
+Cyan.
+
+2024:
+White with blue highlight.
+
+GUAM:
+Yellow.
+
+HAWAII:
+Cyan.
+
+20 HOURS:
+Bright cyan.
+
+PREVIOUS YEAR:
+Gold.
+
+TWO NEW YEARS:
+Bright green.
+
+DELAYED:
+Orange-red.
+
+12:34 AM:
+Red.
+
+34 MINUTES:
+Yellow.
+
+STILL BEING LATE:
+Gold.
+
+Subtitle animation:
+
+- One to four words per displayed group.
+- Precise speech synchronization.
+- Smooth controlled scale animation.
+- Small emphasis on important numbers.
+- Clean visual hierarchy.
+- Appropriate placement.
+- Maintain readability during bright fireworks.
+
+Permanent headline:
+
+NO.
+
+Headline text:
+
+Do not use a large headline during the opening.
+
+Let the cinematic aircraft shot and narration act as
+the hook.
+
+Channel name:
+
+ZeRoFrames.
+
+In-world branding:
+
+YES.
+
+Preferred branding placement:
+
+- Small suitcase sticker.
+- Small logo on Ethan's backpack.
+- Subtle travel accessory.
+- Discreet terminal advertisement.
+- Small printed mark on the party hat.
+
+Do not place ZeRoFrames branding on the historical
+aircraft livery or official airport signage.
+
+Watermark:
+
+Approved small ZeRoFrames watermark.
+
+Additional graphics:
+
+- Animated digital calendar.
+- Photorealistic Earth route graphic.
+- International Date Line.
+- Dual timezone clocks.
+- Airport departure interface.
+- Flight information card.
+- Planned versus actual arrival comparison.
+- 34-minute final difference.
+- Small animated travel indicators.
+
+All typography must be editable.
+
+Use Remotion or accurately generated Blender text.
+
+Do not rely on generated-image lettering.
+
+============================================================
+10 — PRODUCTION SETTINGS
+============================================================
+
+3D production:
+
+Blender.
+
+Editing and assembly:
+
+Remotion.
+
+Asset sourcing:
+
+- Existing approved local assets.
+- Authorized online 3D models.
+- Premium available Envato assets.
+- Original Blender modeling.
+- Licensed physically based material libraries.
+- Authorized HDRI environments.
+- Genuine procedural volumetric clouds.
+
+Narration and production audio:
+
+Envato MCP.
+
+Preview:
+
+540 × 960.
+
+Final resolution:
+
+1080 × 1920 minimum.
+
+Optional high-quality master:
+
+2160 × 3840 if hardware, storage, render duration,
+and production resources permit.
+
+Frame rate:
+
+30 FPS.
+
+Aspect ratio:
+
+9:16.
+
+Final rendering:
+
+Blender Cycles GPU OptiX.
+
+Verify actual GPU support before committing to the
+rendering workflow.
+
+If unavailable, identify the best compatible alternative
+and disclose it before final production.
+
+------------------------------------------------------------
+
+CYCLES QUALITY SETTINGS
+
+Use physically based path tracing.
+
+Suggested preview settings:
+
+- 16–32 samples.
+- Adaptive sampling.
+- Denoising.
+- Reduced volumetric resolution.
+- Simplified distant geometry.
+- 540 × 960 resolution.
+
+Suggested final settings:
+
+- 128–256 maximum adaptive samples as a starting point.
+- Increase toward 512 for difficult hero shots when needed.
+- Adaptive noise threshold approximately 0.005–0.01,
+  adjusted after test renders.
+- Appropriate diffuse and glossy bounce counts.
+- Sufficient transmission depth for aircraft windows.
+- Sufficient volume bounces for cloud illumination.
+- High-quality denoising.
+- Motion blur where appropriate.
+- Color-managed output.
+- Full-resolution geometry for foreground assets.
+
+Avoid blindly increasing samples.
+
+Inspect test frames and optimize according to actual noise,
+lighting, reflections, temporal stability, hardware,
+and render performance.
+
+Use appropriate image sequence formats.
+
+Prefer high-quality lossless frames or half-float EXR
+for challenging lighting and compositing sequences.
+
+Maintain consistent exposure across the video.
+
+------------------------------------------------------------
+
+TEXTURE AND MODEL QUALITY
+
+Aircraft hero model:
+
+Use sufficiently detailed geometry.
+
+Use high-resolution authorized texture maps.
+
+Recommended:
+
+4K texture maps for important airframe surfaces.
+
+Higher-resolution maps only when justified by close-ups
+and supported by available memory.
+
+Foreground human characters:
+
+Detailed skin and clothing materials.
+
+Use appropriate high-resolution maps.
+
+Aircraft cabin:
+
+Detailed textures on seats, plastic, glass,
+overhead compartments, and metal components.
+
+Background objects:
+
+Use optimized texture sizes and instancing.
+
+Avoid unnecessary memory consumption.
+
+------------------------------------------------------------
+
+VOLUMETRIC CLOUD PRODUCTION
+
+Create layered, three-dimensional atmospheric environments.
+
+Near clouds:
+
+Detailed volumetric density fields.
+
+Natural variation.
+
+Realistic edge breakup.
+
+Multiple scattering approximation where appropriate.
+
+Medium-distance clouds:
+
+Optimized volume assets.
+
+Distant clouds:
+
+Efficient atmospheric layers with accurate depth.
+
+Ensure the aircraft interacts visually with cloud shadows,
+light shafts, and surrounding atmospheric color.
+
+Prevent excessive volumetric noise.
+
+Check temporal stability across consecutive frames.
+
+------------------------------------------------------------
+
+REFLECTION AND LIGHTING QUALITY TESTS
+
+Before final rendering, create close-up test renders of:
+
+1. Aircraft fuselage at night.
+
+2. Engine inlet at sunrise.
+
+3. Aircraft window with reflected fireworks.
+
+4. Polished airport floor.
+
+5. Character skin under cabin lighting.
+
+6. Ocean reflecting distant fireworks.
+
+7. Volumetric cloud edges during sunset.
+
+8. Aircraft landing lights in atmospheric haze.
+
+9. Smartphone glass.
+
+10. Golden Christmas ornament.
+
+Inspect for:
+
+- Fireflies.
+- Flickering highlights.
+- Denoising artifacts.
+- Overexposure.
+- Unrealistic roughness.
+- Excessive bloom.
+- Incorrect reflections.
+- Unnatural skin.
+- Volumetric noise.
+- Flat lighting.
+
+Correct visible defects before producing the full sequence.
+
+============================================================
+MANDATORY PRE-PRODUCTION APPROVAL STAGES
+============================================================
+
+APPROVAL STAGE 01 — VISUAL CONCEPTS
+
+Before full production, generate three different proposed
+cinematic opening treatments.
+
+CONCEPT A — FIREWORKS ABOVE THE OCEAN
+
+A wide-body passenger aircraft flying above glowing
+clouds and a tropical New Year's celebration.
+
+Strong gold and midnight-blue color palette.
+
+CONCEPT B — THE AIRCRAFT WINDOW
+
+Begin inside a highly detailed aircraft cabin,
+with fireworks reflected in a passenger's eye.
+
+The camera moves through the window and reveals
+the enormous aircraft above the city.
+
+CONCEPT C — THE CHRISTMAS ORNAMENT
+
+Begin with a reflective golden Christmas ornament
+inside a tropical beachfront celebration.
+
+The camera pushes into its reflection and transitions
+to an enormous aircraft above a city filled with fireworks.
+
+All three concepts must begin with the narrator saying:
+
+"Imagine…"
+
+RECOMMENDED CONCEPT:
+
+CONCEPT A.
+
+It provides the strongest immediate scale, aviation detail,
+volumetric lighting, and memorable visual hook.
+
+Present all three treatments for visual selection.
+
+Label concept images as concepts.
+
+Do not misrepresent generated concept artwork as final
+Blender renders.
+
+WAIT FOR MY EXPLICIT VISUAL APPROVAL.
+
+------------------------------------------------------------
+
+APPROVAL STAGE 02 — MODEL AND ENVIRONMENT QUALITY
+
+Present actual Blender renders of:
+
+- Boeing 777-300ER front three-quarter view.
+- Aircraft side profile.
+- Aircraft engine close-up.
+- Aircraft exterior at night.
+- Aircraft during sunrise.
+- Aircraft interior.
+- Ethan character.
+- Daniel character.
+- Guam airport.
+- Guam New Year celebration.
+- Volumetric clouds.
+- Honolulu fireworks.
+- Earth and International Date Line visualization.
+
+Provide detailed previews showing material quality,
+reflections, atmospheric depth, and lighting.
+
+Ask:
+
+"Are you satisfied with the realism, airplane model,
+characters, lighting, reflections, volumetric clouds,
+and environmental quality?"
+
+WAIT FOR MY APPROVAL.
+
+If I request adjustments, improve the assets and provide
+new renders before advancing.
+
+------------------------------------------------------------
+
+APPROVAL STAGE 03 — VOICE AND AUDIO
+
+Generate approved narrator voice tests containing:
+
+"Imagine celebrating twenty twenty-seven,
+getting on a plane, and landing back in twenty twenty-six."
+
+"Guam is twenty hours ahead of Hawaii."
+
+"They missed their second New Year by thirty-four minutes."
+
+"Imagine figuring out time travel…
+and still being late."
+
+Generate separate Ethan, Daniel, and airport
+announcement voice tests.
+
+Present the actual audio files.
+
+Request approval.
+
+Preserve the selected voice identities.
+
+------------------------------------------------------------
+
+APPROVAL STAGE 04 — FULL OPENING ANIMATION
+
+Before creating the remaining video, produce the complete
+first six seconds.
+
+The preview must demonstrate:
+
+- Actual camera movement.
+- Actual three-dimensional aircraft.
+- Genuine volumetric cloud depth.
+- Fireworks.
+- Aircraft reflections.
+- City lighting.
+- Window transition.
+- Passenger appearance.
+- Phone date reversal.
+- Approved narration.
+- Sound effects.
+- Subtitle placement.
+- Cinematic color grading.
+
+Render the opening preview at:
+
+540 × 960
+
+Then provide selected full-resolution quality-check frames.
+
+Export:
+
+Opening_Cinematic_Preview.mp4
+
+Present the actual rendered preview.
+
+Ask:
+
+"Does this opening have the visual quality and impact
+you want?
+
+1. Approve and proceed.
+2. Improve airplane detail.
+3. Improve volumetric clouds.
+4. Improve reflections and atmosphere.
+5. Improve fireworks.
+6. Improve character realism.
+7. Adjust camera speed and movement.
+8. Adjust voice delivery.
+9. Adjust cinematic color grading.
+10. Custom feedback."
+
+WAIT FOR MY EXPLICIT APPROVAL.
+
+Do not spend hours rendering the remaining video
+before the opening quality is approved.
+
+------------------------------------------------------------
+
+APPROVAL STAGE 05 — COMPLETE PRODUCTION
+
+After the previous approvals:
+
+Complete the remaining scenes.
+
+Preserve approved visuals and voice settings.
+
+Render individual scene previews.
+
+Inspect the results.
+
+Correct defects.
+
+Complete the full assembly.
+
+Do not request additional approval for every routine
+technical decision.
+
+============================================================
+PERFORMANCE AND HARDWARE MANAGEMENT
+============================================================
+
+The production computer may have limited RAM and GPU memory.
+
+Prioritize stability.
+
+Before heavy operations:
+
+- Inspect available system RAM.
+- Inspect available GPU memory where supported.
+- Inspect available storage.
+- Check active high-memory applications.
+- Check existing rendering jobs.
+- Confirm Blender GPU compatibility.
+
+During production:
+
+- Serialize heavy rendering tasks.
+- Render one demanding scene at a time.
+- Avoid simultaneous large simulations.
+- Use collection-based scene organization.
+- Use linked or instanced assets.
+- Use level-of-detail systems.
+- Use optimized texture sizes.
+- Use render layers.
+- Cache approved expensive effects where appropriate.
+- Save recoverable frame sequences.
+- Avoid unnecessary restart cycles.
+
+For demanding scenes, separate:
+
+- Aircraft render layer.
+- Cloud volume layer.
+- City background.
+- Ocean layer.
+- Fireworks.
+- Atmospheric effects.
+- Foreground characters.
+- Typography and graphics.
+
+Composite these layers with appropriate depth,
+color, occlusion, and reflection interaction.
+
+Never secretly lower final quality.
+
+If hardware limitations prevent the intended result,
+present the measured limitation and the best available
+quality-preserving solution.
+
+============================================================
+THUMBNAIL REQUIREMENTS
+============================================================
+
+Create two premium-quality vertical thumbnails.
+
+THUMBNAIL A:
+
+A highly realistic Boeing 777-300ER flying through
+volumetric golden clouds.
+
+Spectacular nighttime fireworks below.
+
+Left side:
+
+2027
+
+Right side:
+
+2026
+
+A bright curved arrow suggests backward calendar travel.
+
+Main text:
+
+BACK TO 2026?!
+
+THUMBNAIL B:
+
+An excited traveler holding two golden party hats.
+
+A massive passenger airplane visible through the
+airport glass behind him.
+
+Half of the background shows New Year's fireworks.
+
+The other half shows a beautiful tropical sunset.
+
+Main text:
+
+NEW YEAR TWICE?!
+
+Do not reveal the flight delay.
+
+Do not reveal the final 34-minute difference.
+
+Maintain readable typography.
+
+Prioritize cinematic lighting, aircraft reflections,
+and visual clarity.
+
+============================================================
+FINAL DELIVERABLES
+============================================================
+
+01_Opening_Concept_A.png
+
+02_Opening_Concept_B.png
+
+03_Opening_Concept_C.png
+
+04_Aircraft_Model_Preview.png
+
+05_Environment_Quality_Previews/
+
+06_Character_Approval_Sheet.png
+
+07_Voice_Auditions/
+
+08_Opening_Cinematic_Preview.mp4
+
+09_Complete_Preview.mp4
+
+540 × 960.
+
+10_Final_Video.mp4
+
+1080 × 1920.
+
+11_Final_No_Music.mp4
+
+Complete version with narration and sound effects.
+
+12_Final_Clean.mp4
+
+Complete version without burned-in subtitles.
+
+13_Optional_4K_Master.mp4
+
+Only if practical and verified.
+
+14_Complete_Blender_Project/
+
+15_Aircraft_Assets/
+
+16_Character_Assets/
+
+17_Environment_Assets/
+
+18_Volumetric_Cloud_Assets/
+
+19_Firework_Systems/
+
+20_Remotion_Project/
+
+21_Narration.wav
+
+22_Character_Dialogue/
+
+23_Sound_Effects/
+
+24_Music/
+
+25_Subtitles.srt
+
+26_Word_Timings.json
+
+27_Thumbnail_A.png
+
+28_Thumbnail_B.png
+
+29_Asset_Licenses.md
+
+30_Historical_Sources.md
+
+31_Production_Report.md
+
+32_Approvals.md
+
+33_Progress.md
+
+Preserve all editable production assets.
+
+============================================================
+FINAL QUALITY ASSURANCE
+============================================================
+
+HISTORICAL ACCURACY:
+
+[ ] The opening is clearly hypothetical.
+
+[ ] The historical incident is correctly identified as 2024.
+
+[ ] Flight number is UA200.
+
+[ ] Aircraft is a Boeing 777-300ER.
+
+[ ] Departure location is Guam.
+
+[ ] Destination is Honolulu.
+
+[ ] Direction of travel is correct.
+
+[ ] Time difference is twenty hours.
+
+[ ] Scheduled departure is 7:35 AM.
+
+[ ] Scheduled arrival is 6:50 PM on December 31, 2023.
+
+[ ] Actual departure is approximately 1:49 PM.
+
+[ ] Historical arrival is 12:34 AM on January 1, 2024.
+
+[ ] The missed celebration is thirty-four minutes.
+
+[ ] All displayed clocks and dates are consistent.
+
+[ ] Representative passenger dialogue is dramatized.
+
+[ ] No invented technical failure is presented as fact.
+
+------------------------------------------------------------
+
+CINEMATIC VISUAL QUALITY:
+
+[ ] Narration starts with "Imagine."
+
+[ ] Camera movement begins on the first frame.
+
+[ ] Opening immediately establishes scale.
+
+[ ] Aircraft geometry is accurate.
+
+[ ] Aircraft engine details are convincing.
+
+[ ] Volumetric clouds have visible depth.
+
+[ ] Fireworks illuminate surrounding smoke.
+
+[ ] Ocean reflections are physically believable.
+
+[ ] Airport floor reflections are consistent.
+
+[ ] Aircraft windows have accurate glass reflections.
+
+[ ] All subjects have believable contact shadows.
+
+[ ] Ambient occlusion is natural.
+
+[ ] Human characters have realistic skin.
+
+[ ] Facial expressions communicate the story.
+
+[ ] Clothing materials are detailed.
+
+[ ] Aircraft takeoff looks physically convincing.
+
+[ ] Aircraft landing looks physically convincing.
+
+[ ] Camera movement has appropriate acceleration.
+
+[ ] No unwanted intersections or clipping.
+
+[ ] No temporal flickering.
+
+[ ] No distracting volumetric noise.
+
+[ ] No overexposed cloud edges.
+
+[ ] No excessive bloom.
+
+[ ] No missing textures.
+
+[ ] No placeholder models remain.
+
+[ ] No static slideshows disguised as animation.
+
+------------------------------------------------------------
+
+AUDIO QUALITY:
+
+[ ] Narrator is consistent.
+
+[ ] Character voices are distinct.
+
+[ ] Opening narration starts immediately.
+
+[ ] Aircraft engines sound appropriate.
+
+[ ] Cabin and exterior acoustics are different.
+
+[ ] Fireworks are synchronized.
+
+[ ] Airport ambience is convincing.
+
+[ ] Dialogue remains intelligible.
+
+[ ] Music supports the story.
+
+[ ] Final comedic silence is preserved.
+
+[ ] Party blower timing is correct.
+
+[ ] No clipping.
+
+[ ] Separate music-free version exists.
+
+------------------------------------------------------------
+
+TECHNICAL QUALITY:
+
+[ ] Preview opens successfully.
+
+[ ] Final video opens successfully.
+
+[ ] Resolution is 1080 × 1920 or higher.
+
+[ ] Frame rate is 30 FPS.
+
+[ ] Aspect ratio is 9:16.
+
+[ ] Runtime remains approximately 60–75 seconds.
+
+[ ] Subtitle timing is accurate.
+
+[ ] Important information is readable on mobile.
+
+[ ] No missing frames.
+
+[ ] Complete exported video has been inspected.
+
+[ ] Editable Blender project is preserved.
+
+[ ] Editable Remotion project is preserved.
+
+[ ] Asset attribution and license records exist.
+
+[ ] All required approvals are recorded.
+
+============================================================
+FINAL EXECUTION INSTRUCTIONS
+============================================================
+
+Read the entire production brief.
+
+Inspect available hardware, approved plugins, existing
+assets, reference folders, and production capabilities.
+
+This project places exceptionally high importance on
+visual quality.
+
+The airplane, airport, clouds, city, fireworks, character
+models, reflections, atmospheric lighting, and camera
+movement must work together as one cinematic production.
+
+The opening must be visually impressive enough that
+someone scrolling immediately wants to keep watching.
+
+Do not settle for the first technically functional render.
+
+Inspect the actual result.
+
+Identify visual weaknesses.
+
+Improve the rendering, materials, lighting, animation,
+and composition where necessary.
+
+Preserve completed work and editable source files.
+
+Never claim a visual test has passed without inspecting
+the actual output.
+
+Do not fabricate production progress.
+
+Do not substitute the requested high-quality 3D production
+with static images.
+
+Begin with the three opening visual concepts.
+
+Present the concepts for approval before full production.
+
+The recommended opening remains:
+
+A spectacular photorealistic airplane flying above
+a tropical New Year's celebration, surrounded by
+illuminated volumetric clouds, while the camera
+continuously zooms toward a passenger window.
+
+The first spoken word must be:
+
+"Imagine…"
+
+The final spoken words must be:
+
+"And still being late."
+
+============================================================
+END OF PRODUCTION BRIEF
+============================================================

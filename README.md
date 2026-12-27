@@ -1,16 +1,34 @@
-![ZeRoFrames 3D Video Engine](assets/banner.png)
+![Zero Engine by ZeRoFrames • Codex, Blender and Remotion • 18 skills • 1080 × 1920 • 30 fps](assets/banner.png)
 
 # ZeRoFrames
 
 [![Tests](https://github.com/ZeRo002YT/ZeRoFrames/actions/workflows/test.yml/badge.svg)](https://github.com/ZeRo002YT/ZeRoFrames/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/ZeRo002YT/ZeRoFrames)](https://github.com/ZeRo002YT/ZeRoFrames/releases)
-[![MIT](https://img.shields.io/badge/license-MIT-68f9c8)](LICENSE)
-![Blender](https://img.shields.io/badge/Blender-5-orange)
-![TypeScript](https://img.shields.io/badge/TypeScript-React-3178c6)
+[![Release](https://img.shields.io/github/v/release/ZeRo002YT/ZeRoFrames?color=ff9629)](https://github.com/ZeRo002YT/ZeRoFrames/releases)
+[![MIT](https://img.shields.io/badge/license-MIT-ffd34e)](LICENSE)
+![Blender](https://img.shields.io/badge/Blender-5-ff862c)
+![TypeScript](https://img.shields.io/badge/TypeScript-React-ffbe35)
 
-Turn a timed JSON story and your Blender scenes into a vertical video. Blender animates the shots, FFmpeg mixes audio and Remotion assembles the edit with captions. Run the pipeline from a terminal or a Codex project.
+**Direct a 3D short in Codex, from the first line of dialogue to the final frame.** ZeRoFrames gives Codex 18 project skills and a local production pipeline. Blender builds the shot, Remotion cuts it together and FFmpeg mixes the sound.
 
-[First render](#first-render) · [Live dashboard](#live-render-dashboard) · [Tools and 3D models](docs/resources.md) · [18 Codex skills](docs/skills.md)
+[Get started](#first-render) · [Make a story](#make-a-story) · [Features](#engine-features) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
+
+## Try this prompt in Codex
+
+Open ZeRoFrames in Codex and paste this into a new chat. The [complete production brief](examples/new-year-flight.txt) is already in the project.
+
+> Make a 65-second vertical video called **The Flight That Could Celebrate New Year's Twice**. Read `examples/new-year-flight.txt` and follow Style Z. Open with a Boeing 777-300ER above tropical fireworks and illuminated clouds. Push through a passenger window toward Ethan’s phone. Start with “Imagine…” and end with “And still being late.”
+>
+> Use the 2027-to-2026 scene as a hypothetical hook, then explain the actual UA200 flight. Check the sources, map the cast, narration, locations and sound cues to a shot timeline, and flag anything I need to supply. Show me three opening concepts for approval before full production.
+
+**The first six seconds** in the supplied brief give Codex both the words and the camera direction.
+
+> “Imagine celebrating twenty twenty-seven…”
+>
+> “Getting on a plane…”
+>
+> “And landing back in twenty twenty-six.”
+
+The full example describes a particular production. Its voice references, character artwork and sound library are separate. Ask Codex to propose replacements for anything missing. [New to Codex? Start here.](#first-render)
 
 ## Made with ZeRoFrames
 
@@ -32,27 +50,86 @@ The showcase footage is separate from the MIT-licensed engine. The installation 
 
 ## First render
 
-Install [Node.js 24 LTS](https://nodejs.org/), [Git](https://git-scm.com/) and [Blender](https://www.blender.org/download/) with a working graphics driver. Development used Blender 5.2 on Windows. From a fresh terminal run
+### 1. Open the engine in Codex
+
+Install [Codex](https://developers.openai.com/codex/), [Node.js 24 LTS](https://nodejs.org/), [Git](https://git-scm.com/) and [Blender](https://www.blender.org/download/). Use Blender 5 with a working graphics driver. The Windows demo was tested in Blender 5.2.
+
+**Starting from a ZIP?** Extract the entire ZIP, including hidden folders. In Codex, open the folder containing `AGENTS.md`, `package.json` and `.agents/`. Start a new local chat in that project. If you see another ZeRoFrames folder inside the one you opened, go one level deeper.
+
+**Starting from GitHub?** With repository access, run the commands below in a terminal, then open the resulting ZeRoFrames folder in Codex.
 
 ```sh
 git clone https://github.com/ZeRo002YT/ZeRoFrames.git
 cd ZeRoFrames
+```
+
+### 2. Ask Codex to set it up
+
+> Read AGENTS.md and README.md. Check my Node, Git and Blender installations. Run npm run setup, verify the 18 skills, then run npm run demo. Show me the MP4, the QA report and the live dashboard address. Explain any missing requirement in plain English.
+
+Prefer to run it yourself? Open a terminal in the project folder and enter each command on its own line.
+
+```sh
 npm run setup
 npm run demo
 ```
 
-For a ZIP download, extract it with hidden folders intact and start at `npm run setup` in the extracted root. On Windows use `npm.cmd` if PowerShell blocks npm scripts.
+Setup installs dependencies, fetches 16 skills alongside the two bundled skills and checks the engine. Reopen the project if the skills menu needs refreshing. The first render downloads a headless browser. If PowerShell blocks npm, use `npm.cmd` instead.
 
-Setup installs locked npm dependencies, fetches 16 pinned skills from GitHub and runs the engine checks. For the engine alone run `npm ci` and `npm run doctor`. The first render downloads a headless browser. The demo generates its own scene and test tone. [Preview the generated test](assets/demo.gif). Find the 36-frame MP4 and QA report in `out/`. No account, voice model or private assets are needed for the demo.
+### 3. Confirm the result
 
-<br clear="right">
+Open `out/` and play the newest `bounce-test-preview-*.mp4`. You should see a [bouncing ball](assets/demo.gif) with a short test tone. The demo generates the scene and sound locally. If Blender is missing, set `BLENDER_PATH` in a copy of `.env.example` named `.env`, then run `npm run doctor`.
+
+**Ready for your own video?** [Make a story](#make-a-story) or [try the flight brief](#try-this-prompt-in-codex).
 
 ## Engine features
 
-- **Direct the camera.** Animate orbits, whip moves, focus targets, speed ramps, motion blur and rigid bodies in Blender.
-- **Review the staging.** Track rendering on the [local dashboard](#live-render-dashboard) and review projected subject bounds in `public/productions/<job>/staging.json`.
-- **Mix the soundtrack.** Add your own narration, ambience, timed effects and music with automatic ducking. Supply word timings or opt into local speech recognition.
-- **Export at 30 fps.** Preview at 540 × 960 with Eevee or render at 1080 × 1920 with Cycles. Finals try OptiX and fall back to CPU. QA checks frame count, dimensions, audio levels and decoding.
+### Build a world around your lead
+
+**From character sheet to editable 3D model.** Give Codex a sketch, several reference views or a starting mesh. The [Blender Reference Match skill](.agents/skills/blender-reference-match/SKILL.md) guides proportion checks, close-ups and turnarounds. Its landmark calculator measures how far corresponding points drift between reference and render. Ask for approval views before rigging and call out any angles the artist never supplied.
+
+**Realistic environments and materials.** Codex can write Blender Python to generate geometry, place lights, shape volumetric clouds and build sets. Connect [MifBlender](https://github.com/mifsopo1/MifBlender) to work inside a running Blender session. The renderer supports base color, roughness, normal and height maps. Cycles handles reflections, light transport and shadows for final shots.
+
+**Cast your own main character.** Start with a rigged Blender character or build one from approved art. Keep the same model, materials and voice across every scene. For a flat presenter or reaction, the overlay system can place your own transparent PNG over the 3D footage. [Walk through the character setup](docs/stories.md).
+
+### Direct the action one beat at a time
+
+- **Plan the shot.** The [Shot Director skill](.agents/skills/shot-director/SKILL.md) breaks a sentence into framing, lens choice, screen direction, camera movement and a cut point.
+- **Animate the performance.** Pose and keyframe the rig in Blender. Use timed events for object transforms, rigid bodies for gravity and collisions, and speed ramps for slow motion. The engine samples Blender time separately from the narration clock so a slow-motion reveal can land on a specific word.
+- **Move the camera.** Orbit a subject, whip toward a reveal or curve through a waypoint while tracking a moving target. Dial motion blur in per shot.
+- **Cut the sequence.** Remotion plays the rendered shots in order, adding captions, highlighted words, labels, diagrams and optional character overlays. Time captions by line or use word-level speech timings.
+
+### Control speed and motion blur
+
+**Slow motion** stretches the moment of impact. **Fast motion** compresses a long approach. **Speed ramps** connect the two smoothly. Add **motion blur** for a fast pan or a swinging prop, then reduce it when you want a crisp freeze-like moment.
+
+For a three-second shot, try this direction in Codex.
+
+> Start at normal speed. Slow to quarter speed at one second so we see the catch. Accelerate to double speed at two seconds, then ease back to normal by 2.8 seconds. Use subtle motion blur and keep the dialogue on time.
+
+The shot settings for that request are `"speed": [[0,1],[1,0.25],[2,2],[2.8,1]]` and `"blur": 0.25`. Each pair gives the second within the shot and the playback rate. Blur ranges from 0 to 1 per shot. For different blur settings, split the action into shots.
+
+### Give each character a voice
+
+Use [VoiceStudio](https://voicestudio.sh/) to design a narrator or clone a voice you own or have permission to use. In VoiceStudio, select a compatible model such as OmniVoice, import a clean reference with its transcript, audition a short line and save the chosen voice. Generate each character’s dialogue separately so you can direct pauses, laughs and emphasis. Check the selected model’s license before commercial use.
+
+Export the approved takes as audio files. Assemble the spoken lines into one timed dialogue track for `voice`. Add reactions and effects at exact shot times. The engine mixes ambience and music, lowers the music under speech and checks peak levels. Local **faster-whisper** can extract word times. Phoneme-based mouth cues give animators timing for a character rig. Voice generation runs in VoiceStudio, and facial animation still needs a prepared rig.
+
+### One script, three directions
+
+| Style | Direction | The same plane-window shot |
+| --- | --- | --- |
+| **A · Cinematic education** | Clear physical demonstrations, measured camera moves and restrained graphics | Follow the route across the globe, then hold on the two local clocks. |
+| **B · Illustrated 3D comedy** | Bold shapes, exaggerated poses, expressive timing and a prominent title | The passenger cheers, checks the time and freezes mid-celebration. |
+| **Z · Cinematic realism** | Believable sets, detailed materials, natural acting and selective stylized reactions | Track over the wing through fireworks and push into the cabin toward a glowing phone. |
+
+Codex uses the style to plan the art and acting. At render time, the selected letter chooses the matching shot `variants` for scenes, cameras, materials, movement and events. Shared shots keep their existing settings. The script and output timing stay fixed. Prepare the alternate scenes or settings before switching styles.
+
+### Check the cut before you commit to a final
+
+- **Fast previews, full-resolution finals.** Preview at 540 × 960 with Eevee. Render natively at 1080 × 1920 and 30 fps with Cycles, adaptive sampling, denoising and OptiX where available. CPU fallback handles other systems.
+- **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `public/productions/<job>/staging.json`.
+- **Export checks.** Review frame counts, dimensions, audio levels, decoding errors and warnings for black, frozen or silent sections. Every render gets a timestamped output and a QA report.
 
 ## Live render dashboard
 
@@ -64,26 +141,83 @@ Every second the dashboard updates the active stage, frame count, percentage, el
 
 ## Make a story
 
+Start with the [Codex setup and test render](#first-render). Then open a new chat in the same folder. You can start with a single idea.
+
+### 1. Turn your idea into a brief
+
+> I want a 15-second short about a little robot catching a falling star. Ask me for anything essential that is missing, then propose the cast, locations, shot list, exact dialogue, camera moves and sound cues. Use Style B. Show me a timeline and list the files you need before you render.
+
+Give Codex what you already have. Ask it to propose the rest.
+
+| Decision | What to send |
+| --- | --- |
+| Story | A one-line idea, a script, or the [example brief](examples/new-year-flight.txt). Include the opening hook, ending and any facts to verify. |
+| Cast | Who leads, who speaks, reference artwork or a model, clothes, expressions and what must stay consistent. |
+| Scenes | Place, time of day, lighting, props and what physically happens on screen. |
+| Timeline | Total seconds, exact lines, key moments, where to cut and which actions need slow motion. |
+| Sound | Narrator, voices you can use, pronunciation, pauses, music and effects. |
+| Look | Choose [A, B or Z](#engine-features). Say whether you want captions and which words to emphasize. |
+
+### 2. Choose the shots
+
+Here is a complete 15-second outline. Give Codex the changes in everyday language, such as “Hold on the robot’s face for one more second.”
+
+| Time | Picture and motion | Sound |
+| --- | --- | --- |
+| 0–3 s | Start close on the robot’s eye. A falling star appears in the reflection. | “Did you see that?” |
+| 3–10 s | Track the sprint, speed up the run and slow down just before the catch. | Metallic footsteps, then a rising whistle. |
+| 10–15 s | The star lands. Hold on the robot’s stunned expression. | A soft chime, then “It’s warm!” |
+
+### 3. Build the lead and scene
+
+> Use my attached character sheet as the main character. Use $blender-reference-match to compare the model with the artwork and show me front, side and three-quarter views. Keep the original untouched. Ask me before rigging. Then animate the approved character in Blender and use $shot-director for the camera plan.
+
+If you already have a model, point Codex to it. If you need one, start with the [asset directory](docs/resources.md). Put editable scenes under `library/` and audio under `assets/`. Tell Codex which assets are yours and where they live.
+
+### 4. Create and fill the story file
+
+Ask Codex to create the file, **or** run one of these commands once. Type the style letter when prompted and press Enter.
+
 ```sh
-npm run story -- orbit "Follow the ball as it falls"
+npm run story -- star "A little robot catches a falling star"
 ```
 
-Choose A for cinematic, B for illustrated comedy or Z for a realistic demonstration. This creates a shot template. Supply the scene, camera, action and audio before rendering. See [the story guide](docs/stories.md) and the [working example](stories/bounce-test.json).
+For the longer example, use the supplied brief and choose **Z**.
 
 ```sh
-npm run check -- orbit
-npm run preview -- orbit
-npm run final -- orbit
+npm run story -- flight examples/new-year-flight.txt
 ```
 
-Use `npm run assets` to catalog local media and `npm run qa -- out/your-file.mp4` to inspect an export. Copy `.env.example` to `.env` if Blender, Python, FFmpeg or FFprobe need explicit executable paths. Environment variables take precedence.
+The command saves a template. For the robot story, paste the next instruction in Codex.
+
+> Fill stories/star.json from the approved timeline. Use the actual .blend paths, named cameras and audio files. Make the shots touch end to start, with no gaps. Keep my exact lines. List any missing file before trying to render. Run npm run check -- star and fix validation errors.
+
+Use a timed voice or dialogue track. For a scene with no spoken lines, supply an audio mix and set `transcribe` to `false`. For automatic word timing, follow [Python setup](docs/skills.md). The [shot guide](docs/stories.md) explains individual fields.
+
+### 5. Preview, revise and export
+
+Run each command in order. Replace `star` with `flight` if you chose the flight example.
+
+```sh
+npm run check -- star
+npm run preview -- star
+```
+
+Follow the [dashboard](#live-render-dashboard) address printed by the terminal. Play the preview in `out/`. Ask Codex for specific changes, such as “At 8 seconds, slow the catch down and keep both hands in frame.” Review again before exporting.
+
+```sh
+npm run final -- star
+```
+
+Find the final MP4 and QA report in `out/`. Keep your story, audio and Blender files for later edits. Use `npm run assets` to index media or `npm run qa -- out/your-file.mp4` to inspect an existing video.
 
 ## Software and asset sources
 
 | Workflow | Original links |
 | --- | --- |
 | Render and edit | [Blender](https://www.blender.org/), [Remotion](https://www.remotion.dev/), [FFmpeg](https://ffmpeg.org/), [React](https://react.dev/) |
-| Optional AI tools | [Codex](https://developers.openai.com/codex/), [MifBlender](https://github.com/mifsopo1/MifBlender), [Envato MCP](https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server), [VoiceStudio](https://voicestudio.sh/) |
+| AI direction | [Codex](https://developers.openai.com/codex/) and the [18 project skills](docs/skills.md) |
+| Additional connections | [MifBlender](https://github.com/mifsopo1/MifBlender), [Envato MCP](https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server), [VoiceStudio](https://voicestudio.sh/) |
 | 3D models and materials | [Poly Haven](https://polyhaven.com/), [BlenderKit](https://www.blenderkit.com/), [Sketchfab](https://sketchfab.com/3d-models), [Fab](https://www.fab.com/), [MakeHuman](https://github.com/makehumancommunity/makehuman), [ambientCG](https://ambientcg.com/) |
 
 See the [full software, MCP and 3D resource directory](docs/resources.md) for setup links, additional model libraries and licensing notes. The core demo runs without MCP connections.
@@ -105,6 +239,6 @@ Open the repository root in Codex. After setup, reopen the project if needed and
 
 Created by [ZeRo002YT](https://github.com/ZeRo002YT). Built with Blender, Remotion, React, FFmpeg, Montserrat, the CMU Pronouncing Dictionary and optional faster-whisper. See [skill credits](docs/skills.md).
 
-Original engine code is [MIT licensed](LICENSE). Third-party software, skills and media retain their own terms. Review [Remotion licensing](https://www.remotion.dev/docs/license) for your use case. Supply media you have permission to use.
+The banner artwork, sample production brief and video excerpts are separate from the code license. Original engine code is [MIT licensed](LICENSE). Third-party software, skills and media retain their own terms. Review [Remotion licensing](https://www.remotion.dev/docs/license) for your use case. Supply media you have permission to use.
 
 [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)

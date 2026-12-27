@@ -6,6 +6,7 @@
 
 | Component | How ZeRoFrames uses it |
 | --- | --- |
+| [Codex](https://developers.openai.com/codex/) and [project skills](https://developers.openai.com/codex/skills/) | Plan shots and operate the engine from the project folder |
 | [Node.js](https://nodejs.org/) and [npm](https://www.npmjs.com/) | Run the CLI, installer, tests and local dashboard |
 | [Git](https://git-scm.com/) | Fetch the engine and pinned skill revisions |
 | [Blender](https://www.blender.org/download/) and [bpy](https://docs.blender.org/api/current/) | Open scenes, animate cameras, run physics and render each shot |
@@ -18,7 +19,6 @@
 
 | Source | When to use it |
 | --- | --- |
-| [Codex](https://developers.openai.com/codex/) and [project skills](https://developers.openai.com/codex/skills/) | Plan shots and operate the engine from the project folder |
 | [Python](https://www.python.org/downloads/), [NumPy](https://numpy.org/) and [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Generate word times locally from English narration |
 | [Three.js](https://threejs.org/), [React Three Fiber](https://r3f.docs.pmnd.rs/) and [postprocessing](https://github.com/pmndrs/postprocessing) | Supporting skills for interactive 3D, materials and shader experiments |
 | [Playwright](https://playwright.dev/python/), [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [rea-video](https://github.com/JuneYaooo/rea-video) | Test local pages or analyze authorized video references |

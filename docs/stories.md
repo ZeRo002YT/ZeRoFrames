@@ -1,5 +1,15 @@
 # Story guide
 
+## Set up a recurring lead
+
+1. Create a separate folder such as `library/cast/nova/`. Save the approved turnaround, model, materials and rig there. Keep the original files unchanged.
+2. For drawings, ask Codex to use the Blender Reference Match skill to compare silhouette, eye spacing, proportions and colors. Approve the model from several angles. For an existing rig, test a neutral pose and one gesture.
+3. Link or append the character collection into each Blender shot. Animate the rig and facial controls in Blender. Keep the material names, scale, clothing and voice consistent.
+4. Add the visible mesh names to the shot’s `subjects` array for framing checks. This list monitors objects already present in the scene. It does not import a model.
+5. Preview the speaking and action shots together. Check the gaze, foot contact, mouth timing and silhouette before final export.
+
+## Edit the timeline
+
 Run `npm run demo` once. Copy `stories/bounce-test.json` to `stories/orbit.json` to experiment with a working setup. The generated scene is in `library/demo.blend` and the test signal is in `out/demo.wav`. Replace them with your own files for a production.
 
 Each shot needs contiguous `in` and `out` times in seconds, an `action` description, a project-relative `blend` path and a named Blender `camera`. The description is a planning note. Animate your scene in Blender or specify moves, events and physics. An optional `variants` object keyed by A, B or Z overrides visual fields for the selected style. Use an unparented camera without constraints for generated moves.
