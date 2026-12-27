@@ -2,7 +2,6 @@ const $=s=>document.querySelector(s)
 const all=s=>[...document.querySelectorAll(s)]
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
 let motionOn=!motion.matches
-const motionButton=$('#motion')
 const ruler=$('.ruler')
 let elapsed=0, previous=null, frameRequest, visible=false
 function clock(now){
@@ -17,19 +16,14 @@ function clock(now){
 function syncClock(){
   cancelAnimationFrame(frameRequest)
   previous=null
-  if(visible && motionOn && !document.hidden)frameRequest=requestAnimationFrame(clock)
+  if(visible && !document.hidden)frameRequest=requestAnimationFrame(clock)
 }
 function setMotion(on){
   motionOn=on
   document.documentElement.dataset.motion=on?'on':'off'
-  const action=on?'Pause motion':'Play motion'
-  motionButton.title=action
-  motionButton.setAttribute('aria-label',action)
-  motionButton.querySelector('path').setAttribute('d',on?'M8 5v14M16 5v14':'M6 4v16l13-8Z')
   syncClock()
 }
 setMotion(motionOn)
-motionButton.onclick=()=>setMotion(!motionOn)
 motion.addEventListener('change',()=>setMotion(!motion.matches))
 new IntersectionObserver(([entry])=>{
   visible=entry.isIntersecting
