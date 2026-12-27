@@ -121,7 +121,10 @@ def review(scene,a,i):
         boxes[name]=rect
         if ob.hide_render or max(p.z for p in points)<=0 or min(xs)>1 or min(ys)>1 or max(xs)<0 or max(ys)<0:
             findings.append([a['start']+i,name,'subject outside camera'])
-        elif min(ys)<.27 and max(ys)>.18 and data.get('subtitles')!='off':
+        elif data.get('subtitles')!='off' and min(xs)<.78 and max(xs)>.10 and any(
+            beat['startFrame']<=a['start']+i<beat['endFrame'] and
+            (min(ys)<.73 and max(ys)>.58 if beat.get('zone')=='upper' else min(ys)<.52 and max(ys)>.35)
+            for beat in data.get('beats',[])):
             findings.append([a['start']+i,name,'review caption overlap'])
     for (n,r),(m,q) in combinations(boxes.items(),2):
         if min(r[2],q[2])>max(r[0],q[0]) and min(r[3],q[3])>max(r[1],q[1]):

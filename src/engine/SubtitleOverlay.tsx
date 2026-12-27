@@ -1,6 +1,9 @@
 import React from 'react';
 import { AbsoluteFill, getInputProps, useCurrentFrame } from 'remotion';
 
+import {SafeText} from './SafeText';
+import {captionBox} from './safeArea.mjs';
+
 export type SubtitleZone = 'safe' | 'lower' | 'upper' | 'bottom';
 
 export interface SubtitleBeat {
@@ -11,13 +14,6 @@ export interface SubtitleBeat {
   highlightColor?: string;
   zone?: SubtitleZone;
 }
-
-const ZONE_TOP: Record<SubtitleZone, string> = {
-  safe: '64%',
-  lower: '66%',
-  bottom: '76%',
-  upper: '16%',
-};
 
 function getPopInScale(localFrame: number): number {
   if (localFrame <= 0) return 0.84;
@@ -82,7 +78,6 @@ export const SubtitleOverlay: React.FC<{
   // Render Frame 0 poster cleanly at full scale (never mid-pop 0.84x on Frame 0).
   const popScale =
     activeBeat.startFrame === 0 ? 1.0 : getPopInScale(localFrame);
-  const topPosition = ZONE_TOP[activeBeat.zone ?? 'safe'];
 
   const resolvedFontSize = fontSize ?? (singleLine ? 44 : 68);
   const resolvedStroke = singleLine ? '8px #000000' : '11px #000000';
@@ -94,17 +89,11 @@ export const SubtitleOverlay: React.FC<{
         zIndex: 50,
       }}
     >
-      <div
-        style={{
-          position: 'absolute',
-          top: real ? '78%' : topPosition,
-          left: singleLine ? '6%' : '14%',
-          width: singleLine ? '88%' : '72%',
-          transform: `translateY(-50%) scale(${real ? 1 : popScale})`,
-          transformOrigin: 'center center',
+      <SafeText kind="caption" box={captionBox(activeBeat.zone ?? (real ? 'bottom' : 'safe'))}
+        size={real ? 44 : edu ? 48 : mode === 'zero' ? 60 : resolvedFontSize}
+        scale={real ? 1 : popScale} style={{
           textAlign: 'center',
           fontFamily: "'Montserrat', 'Arial Black', 'Segoe UI', sans-serif",
-          fontSize: real ? 44 : edu ? 48 : mode === 'zero' ? 60 : resolvedFontSize,
           fontWeight: real ? 600 : 900,
           background: edu ? '#071c30e6' : undefined, padding: edu ? 12 : 0,
           letterSpacing: '0.02em',
@@ -123,7 +112,7 @@ export const SubtitleOverlay: React.FC<{
           activeBeat.highlight,
           activeBeat.highlightColor
         )}
-      </div>
+      </SafeText>
     </AbsoluteFill>
   );
 };

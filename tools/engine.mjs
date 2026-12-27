@@ -123,7 +123,7 @@ async function main(){
   const words=s.words?read(s.words):s.transcribe===false?[]:speech(s.voice,dir+'/words.json')
   requireThat((s.transcribe===false||words.length)&&words.every(w=>w.word&&w.start>=0&&w.end>=w.start),'Invalid word timings')
   s.visemes=cues(words,s.offset)
-  const beats=s.captions?.map(c=>({startFrame:Math.round(c.in*30),endFrame:Math.round(c.out*30),text:c.text,highlight:c.highlight}))??s.shots.filter(a=>a.say).map(a=>({startFrame:a.start,endFrame:a.start+a.length,text:a.say,highlight:a.highlight}))
+  const beats=s.captions?.map(c=>({startFrame:Math.round(c.in*30),endFrame:Math.round(c.out*30),text:c.text,zone:c.zone,highlight:c.highlight}))??s.shots.filter(a=>a.say).map(a=>({startFrame:a.start,endFrame:a.start+a.length,text:a.say,zone:a.zone,highlight:a.highlight}))
   const timed=words.map(w=>({text:w.word,startFrame:Math.round(30*(w.start+(s.offset||0))),endFrame:Math.round(30*(w.end+(s.offset||0)))}))
   s.beats=s.autoCaptions||!beats.length?timed:beats
   for(const beat of s.beats)if(beat.text.length>52)console.warn('Consider shorter captions at frame',beat.startFrame)

@@ -10,7 +10,7 @@
 
 **Direct a 3D short in Codex, from the first line of dialogue to the final frame.** ZeRoFrames gives Codex 18 project skills and a local production pipeline. Blender builds the shot, Remotion cuts it together and FFmpeg mixes the sound.
 
-[Get started](#first-render) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Make a story](#make-a-story) · [Features](#engine-features) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
+[Get started](#first-render) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Make a story](#make-a-story) · [Features](#engine-features) · [Text safe area](#text-safe-area) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
 
 ## Try this prompt in Codex
 
@@ -147,6 +147,16 @@ Codex uses the style to plan the art and acting. At render time, the selected le
 - **Fast previews, full-resolution finals.** Preview at 540 × 960 with Eevee. Render natively at 1080 × 1920 and 30 fps with Cycles, adaptive sampling, denoising and OptiX where available. CPU fallback handles other systems.
 - **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `public/productions/<job>/staging.json`.
 - **Export checks.** Review frame counts, dimensions, audio levels, decoding errors and warnings for black, frozen or silent sections. Every render gets a timestamped output and a QA report.
+
+## Text safe area
+
+**Keep your punchline above the description and away from the like button.** ZeRoFrames automatically keeps titles, shot labels, diagram text and subtitles inside a shared safe area for **YouTube Shorts, Instagram Reels and TikTok**. No setup is required.
+
+![A rendered title, gravity label and caption inside a gold outline, with simulated app buttons to the right and the description below](assets/text-safe-area.png)
+
+The renderer reserves **15% at the top, 22% on the right, 35% at the bottom and 10% on the left**. It moves edge labels inward, wraps or shrinks long text and leaves room for animated captions. If a line still cannot fit at the minimum size, the render stops and asks for shorter text.
+
+These are conservative ZeRoFrames margins. App controls vary by device, caption length and viewing mode. Check the platform preview before posting. Text already baked into Blender footage or images needs to be positioned in the original scene. [See placement details](docs/stories.md).
 
 ## Live render dashboard
 

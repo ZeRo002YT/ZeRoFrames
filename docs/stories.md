@@ -23,3 +23,13 @@ Each shot needs contiguous `in` and `out` times in seconds, an `action` descript
 - Optional legacy `zeroPose` accepts your own transparent `zero_*.png` from `public/assets/zero/` with `zero` set to hook, reaction or punchline. Omit both fields for ordinary footage.
 
 Keep project paths relative to the repository and review all scripts and files before using third-party projects. Each render gets a timestamped output. The monitor is local to the machine on port 4317.
+
+
+## Text safe area
+
+All Remotion text overlays stay between 10% and 78% of frame width and between 15% and 65% of frame height. These layout bounds scale with preview and final resolution. The picture still fills the frame.
+
+- Style B uses the story title. A and Z use the shot label. Both sit in the upper band.
+- For manual captions or shot dialogue, set `zone` to `upper`, `safe`, `lower` or `bottom`. Even the bottom setting stops above the app description. The realistic preset defaults to that bottom band.
+- Editorial diagram coordinates are percentages. The renderer brings the entire label box inside the bounds. Review multiple labels together as clamping can place them on top of one another.
+- Use these same margins for text you draw into a Blender scene. The engine cannot move text that has become part of the footage.
