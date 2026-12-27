@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeRoFrames · Render monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101215;color:#f3f4f6;font:15px "Segoe UI",sans-serif;--mint:#a1efca;--dim:#adb4bc}main{width:min(1120px,94vw);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:26px 0;border-bottom:1px solid #383c41}header b{font-size:21px;letter-spacing:-1px}b i{color:var(--mint)}small,footer,dt,#log{color:var(--dim)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:9px}#online{font-size:13px;color:var(--mint)}h1{font-size:clamp(24px,3vw,38px);letter-spacing:-1.1px;line-height:1.16;margin:14px 0}h2{font-size:17px;margin:28px 0 12px}section{display:grid;grid-template-columns:43% 57%;margin:26px 0;background:#1a1d22;border:1px solid #30343b;border-radius:16px;overflow:hidden}figure{margin:0;height:clamp(415px,57vh,630px);background:#090b0e;position:relative;display:grid;place-items:center}img{width:100%;height:100%;object-fit:contain;position:absolute}figcaption{position:absolute;bottom:14px;left:15px;background:#101215cf;padding:6px 12px;border-radius:6px;font-size:12px}article{padding:clamp(18px,3vw,42px);display:flex;flex-direction:column;justify-content:center}#engine,dt{font-size:11px;letter-spacing:1.5px;font-weight:650;text-transform:uppercase}#stage{color:#d0d6de;font-size:18px}#state{border:1px solid currentColor;border-radius:18px;padding:5px 14px}#number{font-size:44px;letter-spacing:-2px;font-weight:600}#readout{margin:26px 0 6px;align-items:baseline}progress{appearance:none;width:100%;height:8px;border:0}progress::-webkit-progress-bar{background:#353940;border-radius:4px}progress::-webkit-progress-value{background:var(--mint);border-radius:4px}dl{display:flex;gap:28px;margin:32px 0}dd{margin:6px 0 0;font-variant-numeric:tabular-nums;font-size:18px}#log{font:12px Consolas,monospace;overflow-wrap:anywhere;line-height:1.6}button{border:0;color:inherit;background:none;display:grid;grid-template-columns:1.1fr 1.8fr 1fr .8fr;gap:10px;padding:15px 12px;text-align:left;width:100%;font:inherit;cursor:pointer;border-top:1px solid #383c41}button:hover,button.sel{background:#22272d}button span:last-child{text-align:right}footer{font-size:12px;margin:32px 0 20px}#history{max-height:335px;overflow:auto}#auto{color:var(--mint);font-size:14px;cursor:pointer}#detail{color:#f5b678;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:740px){section{grid-template-columns:1fr}figure{height:40vh}button{grid-template-columns:1fr 1fr;font-size:13px}dl{gap:20px}dd{font-size:15px}}
+</style>
+<main><header><b><i>◩</i> ZeRoFrames <small> / Render monitor</small></b><span id="online">Connecting…</span></header>
+<div hidden id="retry" role="alert" style="background:#382c21;padding:16px;margin-top:18px;border-radius:10px">Updates paused. Showing the last known frame. Reconnecting automatically. If the computer restarted, open <b>Render Monitor.cmd</b> in the editing engine folder.</div>
+<section><figure><small id="empty">Waiting for a frame</small><img hidden alt="Latest saved Blender frame"><figcaption id="caption">Live preview</figcaption></figure>
+<article><div class="row"><span id="engine">Local queue</span><span id="state">Idle</span></div>
+<h1 id="project">Waiting for a job</h1><div id="stage"></div><div id="readout" class="row"><span id="number">—</span><span id="frames"></span></div><progress max="100" value="0"></progress>
+<dl><div><dt>Elapsed</dt><dd id="elapsed">—</dd></div><div><dt>Remaining</dt><dd id="eta">—</dd></div><div><dt>Last update</dt><dd id="update">—</dd></div></dl>
+<div id="log"></div><div id="detail"></div></article></section>
+<div class="row"><h2>Render history</h2><label id="auto"><input type="checkbox" checked> Follow latest</label></div><div id="history"></div>
+<footer><span>Local only · Updates every second</span><span>Blender / Remotion</span></footer></main>
+<script>
+const $=s=>document.querySelector(s),put=(s,v)=>$('#'+s).textContent=v
+const duration=n=>{if(n==null||!Number.isFinite(n))return '—';n=Math.max(0,Math.round(n));return [Math.floor(n/3600),Math.floor(n/60)%60,n%60].map(x=>String(x).padStart(2,'0')).join(':')}
+const tone=s=>({error:'#ff8781',stalled:'#ffbd75',completed:'#a1efca',running:'#9dd8ff'})[s]||'#c0c4ce'
+let chosen='',last='',snapshot=[],oldList=''
+function display(jobs){
+ snapshot=jobs
+ let job=(!$('input').checked&&jobs.find(j=>j.id===chosen))||jobs.find(x=>x.state==='running')||jobs[0]
+ if(!job)return
+ chosen=job.id
+ const j=job,pct=Math.min(100,Number(j.percent)||0),finished=j.state==='completed'
+ put('engine',j.engine);put('project',j.project.replaceAll('_',' '));put('stage',j.stage);put('state',j.state);$('#state').style.color=tone(j.state)
+ put('number',j.total?pct.toFixed(1)+'%':'—');$('progress').value=pct
+ put('frames',j.total?j.frame.toLocaleString()+' / '+j.total.toLocaleString()+' frames':'Preparing render')
+ put('update',new Date(j.updated).toLocaleTimeString());put('eta',finished?'Done':duration(j.eta));put('elapsed',duration(((finished||j.state==='error'?Date.parse(j.updated):Date.now())-Date.parse(j.started))/1000))
+ put('log',j.log);put('detail',j.detail||'')
+ const still=j.preview?j:jobs.find(x=>x.project===j.project&&x.preview&&x.started<=j.started)
+ let url=still?still.preview+'?t='+encodeURIComponent(still.updated):''
+ if(url!==last){last=url;if(url){const p=new Image();p.onload=()=>{if(last===url){$('img').src=url;$('img').hidden=false}};p.onerror=()=>{last=''};p.src=url}else $('img').hidden=true}
+ put('empty',j.engine==='Remotion'?'Remotion composition · progress only':'Waiting for a frame');put('caption',j.preview?'Saved frame '+j.frame:still?'Earlier Blender frame · '+still.stage:'Job status')
+ const key=chosen+JSON.stringify(jobs.map(x=>[x.id,x.state,x.frame,x.stage]))
+ if(key===oldList)return;oldList=key
+ $('#history').replaceChildren(...jobs.map(x=>{const el=document.createElement('button');if(x.id===chosen)el.className='sel'
+ for(const value of [x.project,x.engine+' · '+x.stage,x.state,x.total?x.percent+'%':'—']){let v=document.createElement('span');v.textContent=value;if(value===x.state)v.style.color=tone(value);el.append(v)}
+ el.onclick=()=>{chosen=x.id;$('input').checked=false;display(snapshot)};return el}))
+}
+$('input').onchange=()=>display(snapshot)
+async function update(){try{
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),4500)
+ try{
+  const res=await fetch('/api/status',{cache:'no-store',signal:controller.signal})
+  if(!res.ok)throw Error('Status unavailable')
+  display((await res.json()).jobs)
+ }finally{clearTimeout(timer)}
+ $('#retry').hidden=true;put('online','●  Live');$('#online').style.color='#a1efca'
+}catch{$('#retry').hidden=false;put('online','●  Reconnecting');$('#online').style.color='#ff8781'}finally{setTimeout(update,1000)}}update()
+</script></html>

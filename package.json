@@ -1,0 +1,47 @@
+{
+  "name": "zeroframes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "monitor": "node tools/render-monitor.cjs start",
+    "dev": "remotion studio",
+    "render": "node tools/engine.mjs render",
+    "typecheck": "tsc --noEmit",
+    "doctor": "node tools/engine.mjs doctor",
+    "preview": "node tools/engine.mjs preview",
+    "final": "node tools/engine.mjs final",
+    "story": "node tools/engine.mjs story",
+    "qa": "node tools/engine.mjs qa",
+    "assets": "node tools/engine.mjs assets",
+    "speech": "node tools/engine.mjs speech",
+    "check": "node tools/engine.mjs check",
+    "test": "npm run typecheck && node tools/monitor.test.cjs && node --test tests/*.test.mjs",
+    "demo": "node tools/engine.mjs demo",
+    "skills": "node tools/skills.mjs",
+    "setup": "npm ci && npm run skills && npm run doctor"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@fontsource/montserrat": "^5.3.1",
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.19.1",
+    "@remotion/cli": "^4.0.220",
+    "@remotion/three": "^4.0.220",
+    "cmu-pronouncing-dictionary": "^3.0.0",
+    "postprocessing": "^6.39.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.220",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}

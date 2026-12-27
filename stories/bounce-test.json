@@ -1,0 +1,60 @@
+{
+  "title": "BOUNCE TEST",
+  "style": "B",
+  "source": "A quick check of the ball bouncing",
+  "subtitles": "off",
+  "voice": "out/demo.wav",
+  "music": "",
+  "shots": [
+    {
+      "in": 0,
+      "out": 1.2,
+      "action": "Test gravity, bounce and camera arc",
+      "camera": "Camera",
+      "blend": "library/demo.blend",
+      "subjects": [
+        "Ball"
+      ],
+      "physics": [
+        {
+          "object": "Floor",
+          "type": "PASSIVE",
+          "shape": "MESH",
+          "bounce": 0.95
+        },
+        {
+          "object": "Ball",
+          "shape": "SPHERE",
+          "bounce": 0.95
+        }
+      ],
+      "move": {
+        "kind": "orbit",
+        "from": [
+          0,
+          -8,
+          2.6
+        ],
+        "to": [
+          4,
+          -6,
+          2
+        ],
+        "target": [
+          0,
+          0,
+          1.2
+        ],
+        "degrees": 55
+      },
+      "blur": 0,
+      "materials": [
+        {
+          "name": "Rubber",
+          "sss": 0.01
+        }
+      ]
+    }
+  ],
+  "transcribe": false
+}
