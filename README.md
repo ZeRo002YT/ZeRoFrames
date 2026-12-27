@@ -10,7 +10,7 @@
 
 **Direct a 3D short in Codex, from the first line of dialogue to the final frame.** ZeRoFrames gives Codex 18 project skills and a local production pipeline. Blender builds the shot, Remotion cuts it together and FFmpeg mixes the sound.
 
-[Get started](#first-render) · [Make a story](#make-a-story) · [Features](#engine-features) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
+[Get started](#first-render) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Make a story](#make-a-story) · [Features](#engine-features) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
 
 ## Try this prompt in Codex
 
@@ -47,6 +47,23 @@ The silent loop is an eight-second excerpt from the finished production. Watch t
 The showcase footage is separate from the MIT-licensed engine. The installation test generates its own scene.
 
 <br clear="right">
+
+## From 2D art to a 3D character
+
+**The deadpan expression is the test.** Compare the split eyebrow, half-closed eyes and slight downturn of the mouth. The Blender model carries those details into 3D, along with the square jaw, ribbed tank top and knotted drawstring.
+
+<p class="character-pair">
+  <a href="assets/deadpan-turnaround.png"><img width="60%" src="assets/deadpan-turnaround.png" alt="Original 2D turnaround with front, back, side, three-quarter and face views"></a>
+  <a href="assets/deadpan-model.png"><img width="37%" src="assets/deadpan-model.png" alt="Blender recreation showing the deadpan face in close-up and the full-body 3D character"></a>
+</p>
+
+**01 · [Original 2D turnaround](assets/deadpan-turnaround.png)** &nbsp; / &nbsp; **02 · [3D model and face detail](assets/deadpan-model.png)**
+
+**How close is the match?** Our goal is 99% visual likeness. These stills show the visual comparison. A measured score would require matching camera angles and annotated landmarks.
+
+**From model to motion.** After approving the likeness, rig the body and face in Blender. Test a slow head turn, a blink and a raised eyebrow, then animate a walk to check shoulder movement, clothing and foot contact. Review the poses against the turnaround to see whether the character stays recognizable in motion.
+
+[Build your own lead character](docs/stories.md) · [Explore the reference-matching skill](.agents/skills/blender-reference-match/SKILL.md)
 
 ## First render
 
@@ -239,6 +256,6 @@ Open the repository root in Codex. After setup, reopen the project if needed and
 
 Created by [ZeRo002YT](https://github.com/ZeRo002YT). Built with Blender, Remotion, React, FFmpeg, Montserrat, the CMU Pronouncing Dictionary and optional faster-whisper. See [skill credits](docs/skills.md).
 
-The banner artwork, sample production brief and video excerpts are separate from the code license. Original engine code is [MIT licensed](LICENSE). Third-party software, skills and media retain their own terms. Review [Remotion licensing](https://www.remotion.dev/docs/license) for your use case. Supply media you have permission to use.
+The banner artwork, character turnaround, model screenshot, sample production brief and video excerpts are separate from the code license. Original engine code is [MIT licensed](LICENSE). Third-party software, skills and media retain their own terms. Review [Remotion licensing](https://www.remotion.dev/docs/license) for your use case. Supply media you have permission to use.
 
 [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
