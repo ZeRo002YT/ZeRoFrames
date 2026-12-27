@@ -40,7 +40,8 @@ document.addEventListener('visibilitychange',syncClock)
 // The contact glow starts at the pointer. Keyboard activation starts in the center.
 function feedback(event){
   const control=event.target.closest('button, a')
-  if(!control || !motionOn)return
+  if(!control)return
+  if(!motionOn){pulse(control);return}
   const rect=control.getBoundingClientRect()
   const x=event.type==='pointerdown'?event.clientX-rect.left:rect.width/2
   const y=event.type==='pointerdown'?event.clientY-rect.top:rect.height/2
@@ -113,13 +114,66 @@ const panels=[
 function select(selector,index){
   all(selector).forEach((el,i)=>el.setAttribute('aria-pressed',String(index===i)))
 }
-function panel(i){
-  const [name,src,alt]=panels[i]
-  $('#sample').src='assets/'+src;$('#sample').alt=alt;$('#panelTitle').textContent=name
-  $('#compare').hidden=i!==0&&i!==4
-  select('.choices button',i===4?0:i);select('#compare button',i===4?0:1)
-  animate($('#sample'))
+// Keep the previous image on screen until the requested one has decoded.
+let requestId=0
+let displayed=0
+function pulse(control){
+  control.getAnimations().filter(a=>a.id==='selection').forEach(a=>a.cancel())
+  const frames=motionOn ? [
+    {boxShadow:'inset 0 0 0 1px #ffbe3700',filter:'brightness(1)'},
+    {boxShadow:'inset 0 0 0 2px #ffc14e',filter:'brightness(1.34)',offset:.24},
+    {boxShadow:'inset 0 0 0 1px #ffbe3700',filter:'brightness(1)'}
+  ] : [{filter:'brightness(1.22)'},{filter:'brightness(1)'}]
+  control.animate(frames,{duration:motionOn?570:180,id:'selection'})
 }
+async function panel(i){
+  const ticket=++requestId
+  const [name,src,alt]=panels[i]
+  const row=i===4?0:i
+  const sample=$('#sample')
+  const next=new Image()
+  next.src='assets/'+src
+  $('#panelTitle').textContent=name
+  $('#compare').hidden=i!==0&&i!==4
+  select('.choices button',row)
+  select('#compare button',i===4?0:1)
+  const active=all('.choices button')[row]
+  pulse(active)
+  if(row===0)pulse(all('#compare button')[i===4?0:1])
+  if(motionOn){
+    active.querySelector('small').animate([
+      {transform:'translateX(-8px)',opacity:.2},
+      {transform:'translateX(5px)',offset:.6},
+      {transform:'translateX(0)',opacity:1}
+    ],{duration:480,easing:'ease-out'})
+  }
+  try{await next.decode()}catch{
+    if(ticket===requestId)$('#panelTitle').textContent='Preview unavailable'
+    return
+  }
+  if(ticket!==requestId)return
+  const direction=i>=displayed?1:-1
+  $('.outgoing')?.remove()
+  sample.getAnimations().forEach(a=>a.cancel())
+  if(i!==displayed){
+    const old=sample.cloneNode(false)
+    old.removeAttribute('id')
+    old.className='outgoing'
+    old.setAttribute('aria-hidden','true')
+    sample.after(old)
+    const exit=motionOn?[{opacity:1,transform:'none'},{opacity:0,transform:'translateX('+(-direction*48)+'px) scale(.97)'}]:[{opacity:1},{opacity:0}]
+    old.animate(exit,{duration:motionOn?380:180,easing:'ease-out',fill:'forwards'}).finished.then(()=>old.remove())
+  }
+  sample.src=next.src
+  sample.alt=alt
+  const enter=motionOn?[
+    {opacity:0,transform:'translateX('+(direction*60)+'px) scale(.95)'},
+    {opacity:1,transform:'translateX(0) scale(1)'}
+  ]:[{opacity:.25},{opacity:1}]
+  sample.animate(enter,{duration:motionOn?570:180,easing:'cubic-bezier(.2,.72,.24,1)'})
+  displayed=i
+}
+
 all('.choices button').forEach((button,i)=>button.onclick=()=>panel(i))
 all('#compare button').forEach((button,i)=>button.onclick=()=>panel(i?0:4))
 $('.expand').onclick=()=>{
@@ -136,6 +190,7 @@ function choose(i){
   select('.modes button',i)
   $('#styleLabel').textContent='STYLE '+style+' · OPENING SHOT'
   $('#prompt').textContent='Use Style '+style+' for the opening of a 9:16 short. '+takes[i]+' Show me the shot plan before rendering.'
+  pulse(all('.modes button')[i])
   animate($('#prompt'))
 }
 all('.modes button').forEach((button,i)=>button.onclick=()=>choose(i))
