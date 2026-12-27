@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeRoFrames — Direct 3D shorts in Codex</title>
+<meta name="description" content="Build characters, animate shots in Blender and cut vertical videos with Codex, Remotion and ZeRoFrames.">
+<meta name="theme-color" content="#100f0e">
+<meta property="og:image" content="https://zero002yt.github.io/ZeRoFrames/assets/banner.png">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
+</svg>
+<header><nav class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">ZeRoFrames</a>
+<div class="links" id="menu"><a href="#showcase">Showcase</a><a href="#engine">Engine</a><a href="#styles">Styles</a><a href="#install">Get started</a></div>
+<a class="repo" href="https://github.com/ZeRo002YT/ZeRoFrames">GitHub <svg class="out"><use href="#arrow"/></svg></a>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Navigation">☰</button></nav></header>
+<main>
+<section class="hero">
+<div class="art"><img src="hero.jpeg" alt="The grinning Zero mascot, arms raised against a glowing sunset"><div class="sparks" aria-hidden="true"></div></div>
+<div class="wrap heroCopy"><div class="eyebrow">3D video engine</div>
+<h1>Direct in Codex.<br><em>Render in 3D.</em></h1>
+<p>Turn a story into a vertical short. Build your cast, choreograph the camera and cut the final frame with Blender and Remotion.</p>
+<div class="actions"><a class="primary" href="#install">Get started <svg><use href="#arrow"/></svg></a><button class="watch"><svg><use href="#play"/></svg> Watch the short</button></div>
+</div>
+<div class="wrap ruler" aria-hidden="true"><span>01</span><i></i><span>30 FPS</span></div>
+</section>
+<div class="stats"><div class="wrap"><div><b>18</b> Codex skills</div><div><b>3</b> Art directions</div><div><b>9:16</b> Vertical format</div><div><b>1080 × 1920</b> Final frames</div></div></div>
+<section id="showcase" class="wrap split section reveal">
+<div class="poster"><button class="watch movie" aria-label="Play the shrimp short"><img class="loop" loading="lazy" src="assets/shrimp.gif" alt="Animated excerpt showing the pistol shrimp's claw"><span><svg><use href="#play"/></svg>Play film · 00:55</span></button></div>
+<div><div class="eyebrow">Made with ZeRoFrames</div><h2>A shockwave<br>in a <em>snap.</em></h2>
+<p>What happens when a pistol shrimp closes its claw? Follow the camera from the seafloor into a tiny collapsing bubble in <strong>The Shrimp That Shoots an 8,500°F Bubble</strong>.</p>
+<div class="actions"><button class="primary watch"><svg><use href="#play"/></svg> Watch the short</button><a class="link" href="https://youtube.com/@notzeroframes">More on YouTube <svg class="out"><use href="#arrow"/></svg></a></div>
+</div></section>
+<section id="engine" class="section band reveal"><div class="wrap">
+<div class="eyebrow">Inside the engine</div><h2>From first sketch to <em>final cut.</em></h2>
+<div class="workbench">
+<div class="choices">
+<button data-shot="0" aria-pressed="true"><small>01</small> Character design<span>Compare your 2D turnaround with the Blender model. Review the face, silhouette and costume before rigging.</span></button>
+<button data-shot="1" aria-pressed="false"><small>02</small> Motion & sound<span>Set keyframes, rigid bodies, camera orbits and speed ramps. Bring in approved VoiceStudio dialogue, then mix effects and music under it.</span></button>
+<button data-shot="2" aria-pressed="false"><small>03</small> Text safe areas<span>Keep captions and titles inside shared margins for Shorts, Reels and TikTok. Preview on your device before posting.</span></button>
+<button data-shot="3" aria-pressed="false"><small>04</small> Live render monitor<span>Follow Blender and Remotion frame by frame. Your local dashboard shows the latest image, progress, elapsed time and job history.</span></button>
+</div>
+<div class="screen"><div class="bar"><span id="panelTitle">Character study</span><div id="compare"><button aria-pressed="false">2D reference</button><button aria-pressed="true">3D result</button></div></div>
+<button class="expand" aria-label="Enlarge this example"><img id="sample" src="assets/deadpan-model.png" loading="lazy" alt="Blender character model"><span>⤢</span></button>
+</div></div></div></section>
+<section id="styles" class="section wrap reveal"><div class="eyebrow">A / B / Z</div><h2>One flight. <em>Three takes.</em></h2>
+<p>Choose the direction for the opening shot of a New Year’s flight. Codex uses your choice to plan the staging. The engine selects the matching shot settings you prepare.</p>
+<div class="modes"><button aria-pressed="false"><b>A</b>Cinematic education</button><button aria-pressed="false"><b>B</b>Illustrated comedy</button><button aria-pressed="true"><b>Z</b>Cinematic realism</button></div>
+<div class="script"><div><small id="styleLabel">STYLE Z · OPENING SHOT</small><p id="prompt"></p></div><button class="copy" data-copy="prompt"><svg><use href="#copy"/></svg><span>Copy prompt</span></button></div>
+<a class="link" href="examples/new-year-flight.txt">Read the complete production brief <svg class="out"><use href="#arrow"/></svg></a>
+</section>
+<section class="section band reveal" id="install"><div class="wrap setup"><div><div class="eyebrow">Get started</div><h2>Your first <em>render.</em></h2>
+<p>Start with a bouncing ball, a test tone and a 36-frame cut. The engine builds the scene locally.</p>
+<a class="primary" id="download" href="https://github.com/ZeRo002YT/ZeRoFrames/archive/refs/heads/main.zip"><svg><use href="#down"/></svg> Download ZIP</a></div>
+<ol><li><h3>Install the tools</h3><p>Get <a href="https://developers.openai.com/codex/">Codex</a>, <a href="https://nodejs.org/">Node.js 24</a>, <a href="https://git-scm.com/">Git</a> and <a href="https://www.blender.org/download/">Blender 5</a>.</p></li>
+<li><h3>Open the folder in Codex</h3><p>Extract the ZIP. Open the folder containing <code>AGENTS.md</code> and <code>package.json</code>. Start a local chat.</p></li>
+<li><h3>Run setup and the demo</h3><p>Ask Codex to run these commands from the project root. The terminal prints your live dashboard address. Look in <code>out/</code> for the finished MP4.</p>
+<div class="commands"><pre id="cmd">npm run setup
+npm run demo</pre><button class="copy" data-copy="cmd"><svg><use href="#copy"/></svg><span>Copy</span></button></div></li></ol>
+</div></section></main>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="">ZeRoFrames</a><a href="https://github.com/ZeRo002YT/ZeRoFrames#make-a-story">Story guide</a><a href="https://github.com/ZeRo002YT/ZeRoFrames/blob/main/docs/resources.md">Tools & models</a><a href="https://github.com/ZeRo002YT/ZeRoFrames/blob/main/LICENSE">MIT license</a><a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Media viewer"><button class="close" aria-label="Close viewer">×</button><div id="viewer"></div></dialog>
+</body></html>

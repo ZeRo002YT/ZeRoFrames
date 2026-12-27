@@ -3,7 +3,7 @@ import {marked} from 'marked'
 
 // Build a local reading copy from project documents. Never serve the project tree.
 const read = file => readFileSync(file,'utf8')
-const main = marked.parse(read('README.md')).replace(/<h2>([^<]+)<\/h2>/g,(_,t)=>'<h2 id="'+t.toLowerCase().replaceAll(' ','-')+'">'+t+'</h2>').replace(/<a href="https:\/\/github.com\/ZeRo002YT\/ZeRoFrames\/(actions|releases)[^"]*"><img[^>]*><\/a>/g,'')
+const main = marked.parse(read('README.md')).replace(/<a href="https:\/\/zero002yt.github.io\/ZeRoFrames\/"><img[^>]*><\/a>/,'<a href="pages-preview/index.html">Visit the website ↗</a>').replace(/<h2>([^<]+)<\/h2>/g,(_,t)=>'<h2 id="'+t.toLowerCase().replaceAll(' ','-')+'">'+t+'</h2>').replace(/<a href="https:\/\/github.com\/ZeRo002YT\/ZeRoFrames\/(actions|releases)[^"]*"><img[^>]*><\/a>/g,'')
   .replace(/<a href="LICENSE"><img[^>]*><\/a>|<img src="https:\/\/img.shields.io[^>]*>/g,'')
   .replace(/href="docs\/(skills|stories|resources).md"/g,'href="#$1"')
 const player=existsSync('out/showcase.mp4')?'<details><summary>Play the original video locally</summary><video controls preload="none" width="306" src="out/showcase.mp4"></video></details>':''

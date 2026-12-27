@@ -2,6 +2,8 @@
 
 # ZeRoFrames
 
+[![Visit official website](https://img.shields.io/badge/Visit_official_website-FFBA39?style=for-the-badge&logo=githubpages&logoColor=17130E)](https://zero002yt.github.io/ZeRoFrames/)
+
 [![Tests](https://github.com/ZeRo002YT/ZeRoFrames/actions/workflows/test.yml/badge.svg)](https://github.com/ZeRo002YT/ZeRoFrames/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/ZeRo002YT/ZeRoFrames?color=ff9629)](https://github.com/ZeRo002YT/ZeRoFrames/releases)
 [![MIT](https://img.shields.io/badge/license-MIT-ffd34e)](LICENSE)
@@ -261,6 +263,10 @@ Open the repository root in Codex. After setup, reopen the project if needed and
 | `assets/`, `library/`, `public/` | Documentation graphics and local production inputs or intermediates |
 | `.agents/skills/` | Project instructions and skill helpers |
 | `tests/`, `.github/workflows/` | Automated checks |
+
+## Preview the website locally
+
+After installation, run `npm run pages` and open `pages-preview/index.html`. The [site source](site/) uses relative asset paths for GitHub Pages. Run `npm run preview:github` in a Git checkout for an approximate dark-mode repository preview in `GITHUB.html`. Neither command deploys the site.
 
 ## Credits and licensing
 
