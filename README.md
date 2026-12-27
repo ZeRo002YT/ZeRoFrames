@@ -12,7 +12,74 @@
 
 **Direct a 3D short in Codex, from the first line of dialogue to the final frame.** ZeRoFrames gives Codex 18 project skills and a local production pipeline. Blender builds the shot, Remotion cuts it together and FFmpeg mixes the sound.
 
-[Get started](#first-render) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Make a story](#make-a-story) · [Features](#engine-features) · [Text safe area](#text-safe-area) · [Live dashboard](#live-render-dashboard) · [3D resources](docs/resources.md)
+[Text safe area](#text-safe-area) · [Live dashboard](#live-render-dashboard) · [Engine features](#engine-features) · [Example prompt](#try-this-prompt-in-codex) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Get started](#first-render) · [Make a story](#make-a-story) · [3D resources](docs/resources.md)
+
+## Text safe area
+
+**Keep your punchline above the description and away from the like button.** ZeRoFrames automatically keeps titles, shot labels, diagram text and subtitles inside a shared safe area for **YouTube Shorts, Instagram Reels and TikTok**. No setup is required.
+
+![A rendered title, gravity label and caption inside a gold outline, with simulated app buttons to the right and the description below](assets/text-safe-area.png)
+
+The renderer reserves **15% at the top, 22% on the right, 35% at the bottom and 10% on the left**. It moves edge labels inward, wraps or shrinks long text and leaves room for animated captions. If a line still cannot fit at the minimum size, the render stops and asks for shorter text.
+
+These are conservative ZeRoFrames margins. App controls vary by device, caption length and viewing mode. Check the platform preview before posting. Text already baked into Blender footage or images needs to be positioned in the original scene. [See placement details](docs/stories.md).
+
+## Live render dashboard
+
+![ZeRoFrames dashboard showing a completed render, the last Blender frame and job history](assets/monitor.png)
+
+The preview and final commands start a local web dashboard automatically. To open it independently, run **`npm run monitor`** and follow the URL printed in the terminal. The default is [http://127.0.0.1:4317/](http://127.0.0.1:4317/). If another workspace is using that port, check the printed URL for the next available port.
+
+Every second the dashboard updates the active stage, frame count, percentage, elapsed time and estimated time remaining. Blender provides saved frames. During Remotion assembly the monitor retains the last Blender image while encoding progress advances. Turn off **Follow latest** to inspect earlier jobs, check for stalls and find the corresponding log. The dashboard only listens on this computer.
+
+## Engine features
+
+### Build a world around your lead
+
+**From character sheet to editable 3D model.** Give Codex a sketch, several reference views or a starting mesh. The [Blender Reference Match skill](.agents/skills/blender-reference-match/SKILL.md) guides proportion checks, close-ups and turnarounds. Its landmark calculator measures how far corresponding points drift between reference and render. Ask for approval views before rigging and call out any angles the artist never supplied.
+
+**Realistic environments and materials.** Codex can write Blender Python to generate geometry, place lights, shape volumetric clouds and build sets. Connect [MifBlender](https://github.com/mifsopo1/MifBlender) to work inside a running Blender session. The renderer supports base color, roughness, normal and height maps. Cycles handles reflections, light transport and shadows for final shots.
+
+**Cast your own main character.** Start with a rigged Blender character or build one from approved art. Keep the same model, materials and voice across every scene. For a flat presenter or reaction, the overlay system can place your own transparent PNG over the 3D footage. [Walk through the character setup](docs/stories.md).
+
+### Direct the action one beat at a time
+
+- **Plan the shot.** The [Shot Director skill](.agents/skills/shot-director/SKILL.md) breaks a sentence into framing, lens choice, screen direction, camera movement and a cut point.
+- **Animate the performance.** Pose and keyframe the rig in Blender. Use timed events for object transforms, rigid bodies for gravity and collisions, and speed ramps for slow motion. The engine samples Blender time separately from the narration clock so a slow-motion reveal can land on a specific word.
+- **Move the camera.** Orbit a subject, whip toward a reveal or curve through a waypoint while tracking a moving target. Dial motion blur in per shot.
+- **Cut the sequence.** Remotion plays the rendered shots in order, adding captions, highlighted words, labels, diagrams and optional character overlays. Time captions by line or use word-level speech timings.
+
+### Control speed and motion blur
+
+**Slow motion** stretches the moment of impact. **Fast motion** compresses a long approach. **Speed ramps** connect the two smoothly. Add **motion blur** for a fast pan or a swinging prop, then reduce it when you want a crisp freeze-like moment.
+
+For a three-second shot, try this direction in Codex.
+
+> Start at normal speed. Slow to quarter speed at one second so we see the catch. Accelerate to double speed at two seconds, then ease back to normal by 2.8 seconds. Use subtle motion blur and keep the dialogue on time.
+
+The shot settings for that request are `"speed": [[0,1],[1,0.25],[2,2],[2.8,1]]` and `"blur": 0.25`. Each pair gives the second within the shot and the playback rate. Blur ranges from 0 to 1 per shot. For different blur settings, split the action into shots.
+
+### Give each character a voice
+
+Use [VoiceStudio](https://voicestudio.sh/) to design a narrator or clone a voice you own or have permission to use. In VoiceStudio, select a compatible model such as OmniVoice, import a clean reference with its transcript, audition a short line and save the chosen voice. Generate each character’s dialogue separately so you can direct pauses, laughs and emphasis. Check the selected model’s license before commercial use.
+
+Export the approved takes as audio files. Assemble the spoken lines into one timed dialogue track for `voice`. Add reactions and effects at exact shot times. The engine mixes ambience and music, lowers the music under speech and checks peak levels. Local **faster-whisper** can extract word times. Phoneme-based mouth cues give animators timing for a character rig. Voice generation runs in VoiceStudio, and facial animation still needs a prepared rig.
+
+### One script, three directions
+
+| Style | Direction | The same plane-window shot |
+| --- | --- | --- |
+| **A · Cinematic education** | Clear physical demonstrations, measured camera moves and restrained graphics | Follow the route across the globe, then hold on the two local clocks. |
+| **B · Illustrated 3D comedy** | Bold shapes, exaggerated poses, expressive timing and a prominent title | The passenger cheers, checks the time and freezes mid-celebration. |
+| **Z · Cinematic realism** | Believable sets, detailed materials, natural acting and selective stylized reactions | Track over the wing through fireworks and push into the cabin toward a glowing phone. |
+
+Codex uses the style to plan the art and acting. At render time, the selected letter chooses the matching shot `variants` for scenes, cameras, materials, movement and events. Shared shots keep their existing settings. The script and output timing stay fixed. Prepare the alternate scenes or settings before switching styles.
+
+### Check the cut before you commit to a final
+
+- **Fast previews, full-resolution finals.** Preview at 540 × 960 with Eevee. Render natively at 1080 × 1920 and 30 fps with Cycles, adaptive sampling, denoising and OptiX where available. CPU fallback handles other systems.
+- **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `public/productions/<job>/staging.json`.
+- **Export checks.** Review frame counts, dimensions, audio levels, decoding errors and warnings for black, frozen or silent sections. Every render gets a timestamped output and a QA report.
 
 ## Try this prompt in Codex
 
@@ -108,73 +175,6 @@ Setup installs dependencies, fetches 16 skills alongside the two bundled skills 
 Open `out/` and play the newest `bounce-test-preview-*.mp4`. You should see a [bouncing ball](assets/demo.gif) with a short test tone. The demo generates the scene and sound locally. If Blender is missing, set `BLENDER_PATH` in a copy of `.env.example` named `.env`, then run `npm run doctor`.
 
 **Ready for your own video?** [Make a story](#make-a-story) or [try the flight brief](#try-this-prompt-in-codex).
-
-## Engine features
-
-### Build a world around your lead
-
-**From character sheet to editable 3D model.** Give Codex a sketch, several reference views or a starting mesh. The [Blender Reference Match skill](.agents/skills/blender-reference-match/SKILL.md) guides proportion checks, close-ups and turnarounds. Its landmark calculator measures how far corresponding points drift between reference and render. Ask for approval views before rigging and call out any angles the artist never supplied.
-
-**Realistic environments and materials.** Codex can write Blender Python to generate geometry, place lights, shape volumetric clouds and build sets. Connect [MifBlender](https://github.com/mifsopo1/MifBlender) to work inside a running Blender session. The renderer supports base color, roughness, normal and height maps. Cycles handles reflections, light transport and shadows for final shots.
-
-**Cast your own main character.** Start with a rigged Blender character or build one from approved art. Keep the same model, materials and voice across every scene. For a flat presenter or reaction, the overlay system can place your own transparent PNG over the 3D footage. [Walk through the character setup](docs/stories.md).
-
-### Direct the action one beat at a time
-
-- **Plan the shot.** The [Shot Director skill](.agents/skills/shot-director/SKILL.md) breaks a sentence into framing, lens choice, screen direction, camera movement and a cut point.
-- **Animate the performance.** Pose and keyframe the rig in Blender. Use timed events for object transforms, rigid bodies for gravity and collisions, and speed ramps for slow motion. The engine samples Blender time separately from the narration clock so a slow-motion reveal can land on a specific word.
-- **Move the camera.** Orbit a subject, whip toward a reveal or curve through a waypoint while tracking a moving target. Dial motion blur in per shot.
-- **Cut the sequence.** Remotion plays the rendered shots in order, adding captions, highlighted words, labels, diagrams and optional character overlays. Time captions by line or use word-level speech timings.
-
-### Control speed and motion blur
-
-**Slow motion** stretches the moment of impact. **Fast motion** compresses a long approach. **Speed ramps** connect the two smoothly. Add **motion blur** for a fast pan or a swinging prop, then reduce it when you want a crisp freeze-like moment.
-
-For a three-second shot, try this direction in Codex.
-
-> Start at normal speed. Slow to quarter speed at one second so we see the catch. Accelerate to double speed at two seconds, then ease back to normal by 2.8 seconds. Use subtle motion blur and keep the dialogue on time.
-
-The shot settings for that request are `"speed": [[0,1],[1,0.25],[2,2],[2.8,1]]` and `"blur": 0.25`. Each pair gives the second within the shot and the playback rate. Blur ranges from 0 to 1 per shot. For different blur settings, split the action into shots.
-
-### Give each character a voice
-
-Use [VoiceStudio](https://voicestudio.sh/) to design a narrator or clone a voice you own or have permission to use. In VoiceStudio, select a compatible model such as OmniVoice, import a clean reference with its transcript, audition a short line and save the chosen voice. Generate each character’s dialogue separately so you can direct pauses, laughs and emphasis. Check the selected model’s license before commercial use.
-
-Export the approved takes as audio files. Assemble the spoken lines into one timed dialogue track for `voice`. Add reactions and effects at exact shot times. The engine mixes ambience and music, lowers the music under speech and checks peak levels. Local **faster-whisper** can extract word times. Phoneme-based mouth cues give animators timing for a character rig. Voice generation runs in VoiceStudio, and facial animation still needs a prepared rig.
-
-### One script, three directions
-
-| Style | Direction | The same plane-window shot |
-| --- | --- | --- |
-| **A · Cinematic education** | Clear physical demonstrations, measured camera moves and restrained graphics | Follow the route across the globe, then hold on the two local clocks. |
-| **B · Illustrated 3D comedy** | Bold shapes, exaggerated poses, expressive timing and a prominent title | The passenger cheers, checks the time and freezes mid-celebration. |
-| **Z · Cinematic realism** | Believable sets, detailed materials, natural acting and selective stylized reactions | Track over the wing through fireworks and push into the cabin toward a glowing phone. |
-
-Codex uses the style to plan the art and acting. At render time, the selected letter chooses the matching shot `variants` for scenes, cameras, materials, movement and events. Shared shots keep their existing settings. The script and output timing stay fixed. Prepare the alternate scenes or settings before switching styles.
-
-### Check the cut before you commit to a final
-
-- **Fast previews, full-resolution finals.** Preview at 540 × 960 with Eevee. Render natively at 1080 × 1920 and 30 fps with Cycles, adaptive sampling, denoising and OptiX where available. CPU fallback handles other systems.
-- **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `public/productions/<job>/staging.json`.
-- **Export checks.** Review frame counts, dimensions, audio levels, decoding errors and warnings for black, frozen or silent sections. Every render gets a timestamped output and a QA report.
-
-## Text safe area
-
-**Keep your punchline above the description and away from the like button.** ZeRoFrames automatically keeps titles, shot labels, diagram text and subtitles inside a shared safe area for **YouTube Shorts, Instagram Reels and TikTok**. No setup is required.
-
-![A rendered title, gravity label and caption inside a gold outline, with simulated app buttons to the right and the description below](assets/text-safe-area.png)
-
-The renderer reserves **15% at the top, 22% on the right, 35% at the bottom and 10% on the left**. It moves edge labels inward, wraps or shrinks long text and leaves room for animated captions. If a line still cannot fit at the minimum size, the render stops and asks for shorter text.
-
-These are conservative ZeRoFrames margins. App controls vary by device, caption length and viewing mode. Check the platform preview before posting. Text already baked into Blender footage or images needs to be positioned in the original scene. [See placement details](docs/stories.md).
-
-## Live render dashboard
-
-![ZeRoFrames dashboard showing a completed render, the last Blender frame and job history](assets/monitor.png)
-
-The preview and final commands start a local web dashboard automatically. To open it independently, run **`npm run monitor`** and follow the URL printed in the terminal. The default is [http://127.0.0.1:4317/](http://127.0.0.1:4317/). If another workspace is using that port, check the printed URL for the next available port.
-
-Every second the dashboard updates the active stage, frame count, percentage, elapsed time and estimated time remaining. Blender provides saved frames. During Remotion assembly the monitor retains the last Blender image while encoding progress advances. Turn off **Follow latest** to inspect earlier jobs, check for stalls and find the corresponding log. The dashboard only listens on this computer.
 
 ## Make a story
 
