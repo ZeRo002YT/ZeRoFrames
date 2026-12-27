@@ -11,6 +11,27 @@ Open the directory containing AGENTS.md. Keep hidden directories when copying th
 | watch | [bradautomates](https://github.com/bradautomates/claude-video). Local frames, yt-dlp and optional transcription or cloud analysis |
 | webapp-testing | [Anthropic](https://github.com/anthropics/skills/tree/main/skills/webapp-testing). Python Playwright and Chromium |
 
+## Original skill directories
+
+[blender-reference-match](../.agents/skills/blender-reference-match/SKILL.md) is maintained in this repository. [Shot Director](https://github.com/AustinZ21/cinematic-skills/tree/main/skills/shot-director) is adapted from AustinZ21’s MIT project. The bundled copy retains its [license](../.agents/skills/shot-director/LICENSE).
+
+- [rea-video](https://github.com/JuneYaooo/rea-video/tree/f3069512874086cb3f98d94c87a9e64300a61396/skills/rea-video)
+- [threejs-animation](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-animation)
+- [threejs-asset-pipeline](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-asset-pipeline)
+- [threejs-fundamentals](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-fundamentals)
+- [threejs-geometry](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-geometry)
+- [threejs-interaction](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-interaction)
+- [threejs-lighting](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-lighting)
+- [threejs-loaders](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-loaders)
+- [threejs-materials](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-materials)
+- [threejs-performance](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-performance)
+- [threejs-postprocessing](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing)
+- [threejs-react-three-fiber](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-react-three-fiber)
+- [threejs-shaders](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders)
+- [threejs-textures](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-textures)
+- [watch](https://github.com/bradautomates/claude-video/tree/03ceb42f7fa2c4439aca01752118044baabffb8f/skills/watch)
+- [webapp-testing](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing)
+
 ## Optional runtimes
 
 Install Python 3.11 or 3.12. After npm setup run the following from the root.
@@ -19,6 +40,6 @@ Install Python 3.11 or 3.12. After npm setup run the following from the root.
 python tools/setup-skills.py
 ```
 
-Use `py -3.12` on Windows or `python3` on macOS/Linux when needed. This creates .venv, installs speech recognition and the three Python skill runtimes, downloads Chromium and checks their CLIs. Linux may require additional Playwright system libraries. Activate with `.venv\\Scripts\\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Use that environment for Codex shell commands. For speech alone use `python -m pip install -r requirements.txt` inside an active virtual environment.
+Use `py -3.12` on Windows or `python3` on macOS/Linux when needed. This creates .venv, installs speech recognition and the three Python skill runtimes, downloads Chromium and checks their CLIs. Linux may require additional Playwright system libraries. Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Use that environment for Codex shell commands. For speech alone use `python -m pip install -r requirements.txt` inside an active virtual environment.
 
 Choose local analysis for private videos. Watch may upload media when configured with a Gemini key. Review each upstream SKILL.md before use. External services, model downloads, credentials, subscription licenses and app connectors are separate from repository skills. No personal accounts or API keys are bundled.

@@ -10,7 +10,25 @@
 
 Turn a timed JSON story and your Blender scenes into a vertical video. Blender animates the shots, FFmpeg mixes audio and Remotion assembles the edit with captions. Run the pipeline from a terminal or a Codex project.
 
-<img src="assets/demo.gif" width="216" align="right" alt="Generated Blender physics test showing a ball bouncing on a studio floor">
+[First render](#first-render) · [Live dashboard](#live-render-dashboard) · [Tools and 3D models](docs/resources.md) · [18 Codex skills](docs/skills.md)
+
+## Made with ZeRoFrames
+
+<a href="https://www.youtube.com/shorts/MLga68-hC9A"><img src="assets/shrimp.gif" width="275" align="right" alt="Pistol shrimp and a close look at its snapping claw"></a>
+
+### The Shrimp That Shoots an 8,500°F Bubble
+
+How does a shrimp turn a snap of its claw into a shockwave? This short moves from the seabed into a close-up of the claw, then slows down the formation and collapse of the bubble.
+
+The silent loop is an eight-second excerpt from the finished production. Watch the full Short with sound or explore more videos rendered for the channel.
+
+**[Play the full Short ↗](https://www.youtube.com/shorts/MLga68-hC9A)**
+
+**[More renders on @notzeroframes ↗](https://youtube.com/@notzeroframes?si=6vfYH__HRq4r4GDX)**
+
+The showcase footage is separate from the MIT-licensed engine. The installation test generates its own scene.
+
+<br clear="right">
 
 ## First render
 
@@ -25,16 +43,24 @@ npm run demo
 
 For a ZIP download, extract it with hidden folders intact and start at `npm run setup` in the extracted root. On Windows use `npm.cmd` if PowerShell blocks npm scripts.
 
-Setup installs locked npm dependencies, fetches 16 pinned skills from GitHub and runs the engine checks. For the engine alone run `npm ci` and `npm run doctor`. The first render downloads a headless browser. The demo generates its own scene and test tone. Find the 36-frame MP4 and QA report in `out/`. No account, voice model or private assets are needed for the demo.
+Setup installs locked npm dependencies, fetches 16 pinned skills from GitHub and runs the engine checks. For the engine alone run `npm ci` and `npm run doctor`. The first render downloads a headless browser. The demo generates its own scene and test tone. [Preview the generated test](assets/demo.gif). Find the 36-frame MP4 and QA report in `out/`. No account, voice model or private assets are needed for the demo.
 
 <br clear="right">
 
-## How the edit works
+## Engine features
 
 - **Direct the camera.** Animate orbits, whip moves, focus targets, speed ramps, motion blur and rigid bodies in Blender.
-- **Review the staging.** Track rendering on the [local dashboard](http://127.0.0.1:4317/) and review projected subject bounds in `public/productions/<job>/staging.json`.
+- **Review the staging.** Track rendering on the [local dashboard](#live-render-dashboard) and review projected subject bounds in `public/productions/<job>/staging.json`.
 - **Mix the soundtrack.** Add your own narration, ambience, timed effects and music with automatic ducking. Supply word timings or opt into local speech recognition.
 - **Export at 30 fps.** Preview at 540 × 960 with Eevee or render at 1080 × 1920 with Cycles. Finals try OptiX and fall back to CPU. QA checks frame count, dimensions, audio levels and decoding.
+
+## Live render dashboard
+
+![ZeRoFrames dashboard showing a completed render, the last Blender frame and job history](assets/monitor.png)
+
+The preview and final commands start a local web dashboard automatically. To open it independently, run **`npm run monitor`** and follow the URL printed in the terminal. The default is [http://127.0.0.1:4317/](http://127.0.0.1:4317/). If another workspace is using that port, check the printed URL for the next available port.
+
+Every second the dashboard updates the active stage, frame count, percentage, elapsed time and estimated time remaining. Blender provides saved frames. During Remotion assembly the monitor retains the last Blender image while encoding progress advances. Turn off **Follow latest** to inspect earlier jobs, check for stalls and find the corresponding log. The dashboard only listens on this computer.
 
 ## Make a story
 
@@ -51,6 +77,16 @@ npm run final -- orbit
 ```
 
 Use `npm run assets` to catalog local media and `npm run qa -- out/your-file.mp4` to inspect an export. Copy `.env.example` to `.env` if Blender, Python, FFmpeg or FFprobe need explicit executable paths. Environment variables take precedence.
+
+## Software and asset sources
+
+| Workflow | Original links |
+| --- | --- |
+| Render and edit | [Blender](https://www.blender.org/), [Remotion](https://www.remotion.dev/), [FFmpeg](https://ffmpeg.org/), [React](https://react.dev/) |
+| Optional AI tools | [Codex](https://developers.openai.com/codex/), [MifBlender](https://github.com/mifsopo1/MifBlender), [Envato MCP](https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server), [VoiceStudio](https://voicestudio.sh/) |
+| 3D models and materials | [Poly Haven](https://polyhaven.com/), [BlenderKit](https://www.blenderkit.com/), [Sketchfab](https://sketchfab.com/3d-models), [Fab](https://www.fab.com/), [MakeHuman](https://github.com/makehumancommunity/makehuman), [ambientCG](https://ambientcg.com/) |
+
+See the [full software, MCP and 3D resource directory](docs/resources.md) for setup links, additional model libraries and licensing notes. The core demo runs without MCP connections.
 
 ## Codex and skills
 

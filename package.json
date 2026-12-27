@@ -18,7 +18,8 @@
     "test": "npm run typecheck && node tools/monitor.test.cjs && node --test tests/*.test.mjs",
     "demo": "node tools/engine.mjs demo",
     "skills": "node tools/skills.mjs",
-    "setup": "npm ci && npm run skills && npm run doctor"
+    "setup": "npm ci && npm run skills && npm run doctor",
+    "showcase": "node tools/showcase.mjs"
   },
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
@@ -38,6 +39,7 @@
   "devDependencies": {
     "@types/react": "^18.3.12",
     "@types/three": "^0.169.0",
+    "marked": "^17.0.6",
     "typescript": "^5.6.3"
   },
   "license": "MIT",

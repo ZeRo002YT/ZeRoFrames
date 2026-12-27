@@ -6,7 +6,9 @@ const http = require('node:http');
 const {spawn} = require('node:child_process');
 const base = fs.realpathSync(path.join(__dirname,'..'));
 const folder = path.join(base,'.render-monitor');
-const host = '127.0.0.1', port = 4317;
+const host = '127.0.0.1'
+let port = 4317
+const workspace = require('node:crypto').createHash('sha256').update(base).digest('hex').slice(0,16)
 const valid = id => typeof id==='string' && /^[a-zA-Z0-9_-][a-zA-Z0-9_.-]{0,79}$/.test(id);
 const iso = ms => new Date(ms).toISOString();
 function inWorkspace(p) {
@@ -136,7 +138,7 @@ function serve(){
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Cross-Origin-Resource-Policy','same-origin');
     const fail=n=>{res.statusCode=n;res.end()};
-    if(!['127.0.0.1:4317','localhost:4317'].includes(req.headers.host))return fail(403);
+    if(![host+':'+port,'localhost:'+port].includes(req.headers.host))return fail(403);
     if(req.method!=='GET'&&req.method!=='HEAD')return fail(405);
     const route=req.url.split('?')[0];
     try{
@@ -145,7 +147,7 @@ function serve(){
         for(const id of ids())try{jobs.push(status(id).job)}catch{}
         jobs.sort((a,b)=>b.started.localeCompare(a.started));
         res.setHeader('Content-Type','application/json; charset=utf-8');
-        return res.end(JSON.stringify({jobs,time:iso(Date.now())}));
+        return res.end(JSON.stringify({workspace,jobs,time:iso(Date.now())}));
       }
       const resource=route==='/'?{file:local('tools/render-monitor.html'),type:'text/html; charset=utf-8'}:
         route.startsWith('/preview/')?status(route.slice(9)).image:null;
@@ -161,21 +163,24 @@ function serve(){
 async function online(){
   try{
     const r=await fetch('http://'+host+':'+port+'/api/status',{signal:AbortSignal.timeout(1100)});
-    return r.ok && Array.isArray((await r.json()).jobs);
+    return r.ok && (await r.json()).workspace===workspace ? 'ours' : 'busy';
   }catch{return false}
 }
 async function main([cmd,id,project,engine,stage,file,total]) {
-  if(cmd==='serve')return serve();
+  if(cmd==='serve'){port=Number(id||4317);return serve()}
   if(cmd==='start'){
+    while(await online()==='busy' && port<4330)port++
+    if(await online()==='busy')throw Error('No available monitor port')
     if(!(await online())){
-      const child=spawn(process.execPath,[__filename,'serve'],{cwd:base,windowsHide:true,detached:true,stdio:'ignore'});
+      const child=spawn(process.execPath,[__filename,'serve',String(port)],{cwd:base,windowsHide:true,detached:true,stdio:'ignore'});
       child.unref();
       for(let i=0;i<25;i++){
         await new Promise(resolve=>setTimeout(resolve,150));
-        if(await online())break;
+        if(await online()==='ours')break;
       }
-      if(!(await online())) throw Error('Dashboard did not start on loopback port 4317');
+      if(await online()!=='ours')throw Error('Dashboard did not start on port '+port);
     }
+    fs.mkdirSync(folder,{recursive:true}); fs.writeFileSync(path.join(folder,'port'),String(port));
     return console.log('http://'+host+':'+port+'/');
   }
   if(cmd==='finish')save({...load(id),finished:iso(Date.now())});

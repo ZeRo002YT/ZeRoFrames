@@ -1,4 +1,5 @@
 """Animate in Blender source time. Output time, events and audio remain at 30 fps."""
+import shutil
 import bpy,sys,json,math,tempfile,subprocess
 from pathlib import Path
 from mathutils import Vector
@@ -153,5 +154,8 @@ for a in data['shots']:
             scene.render.filepath=str(Path(tmp)/('%06d.png'%i))
             bpy.ops.render.render(write_still=True)
             print('Rendered %d/%d' % (a['start']+i+1,data['frames']),flush=True)
+        poster=Path(plan).parent / ('shot-%d.png' % a['start'])
+        shutil.copyfile(scene.render.filepath,poster)
+        print("Saved: '%s'" % poster,flush=True)
         subprocess.run([ff,'-v','error','-n','-framerate','30','-i',str(Path(tmp)/'%06d.png'),'-c:v','libx264','-pix_fmt','yuv420p','-crf','15' if final else '19',str(Path('public')/a['src'])],check=True)
 Path(plan).with_name('staging.json').write_text(json.dumps(findings,indent=2))

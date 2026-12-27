@@ -5,7 +5,7 @@ const fs=require('node:fs')
  try{
  const tab=await browser.newPage({context:()=>null,logLevel:'error',indent:false,pageIndex:0,onBrowserLog:null,onLog:()=>{}})
  await tab.setViewport({width:1152,height:890,deviceScaleFactor:1,isMobile:false,hasTouch:false,isLandscape:true})
- await tab.goto({url:'http://127.0.0.1:4317/',timeout:8000})
+ await tab.goto({url:'http://127.0.0.1:'+Number(fs.readFileSync('.render-monitor/port','utf8'))+'/',timeout:8000})
  for(let i=0;i<2;i++){
  await new Promise(r=>setTimeout(r,1700))
  console.log(await tab.evaluate(()=>[document.querySelector('#online').innerText,document.querySelector('#stage').innerText,document.querySelector('#frames').innerText,document.querySelector('img').naturalWidth]))

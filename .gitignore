@@ -35,3 +35,7 @@ backups/
 .agents/skills/*
 !.agents/skills/shot-director/
 !.agents/skills/blender-reference-match/
+
+!assets/shrimp.gif
+!assets/monitor.png
+/REVIEW.html
