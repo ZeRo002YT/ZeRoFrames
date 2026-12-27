@@ -52,14 +52,22 @@ The showcase footage is separate from the MIT-licensed engine. The installation 
 
 ## From 2D art to a 3D character
 
-**The deadpan expression is the test.** Compare the split eyebrow, half-closed eyes and slight downturn of the mouth. The Blender model carries those details into 3D, along with the square jaw, ribbed tank top and knotted drawstring.
+Attach your character sheet to the **same Codex prompt as your story**. Ask Codex to generate and texture the lead in Blender, then show you the model before rigging.
 
-<p class="character-pair">
-  <a href="assets/deadpan-turnaround.png"><img width="60%" src="assets/deadpan-turnaround.png" alt="Original 2D turnaround with front, back, side, three-quarter and face views"></a>
-  <a href="assets/deadpan-model.png"><img width="37%" src="assets/deadpan-model.png" alt="Blender recreation showing the deadpan face in close-up and the full-body 3D character"></a>
-</p>
+<table class="character-pair">
+<tr>
+<th width="62%" align="center">2D reference</th>
+<th width="38%" align="center">3D generated &amp; textured</th>
+</tr>
+<tr>
+<td width="62%"><a href="assets/deadpan-turnaround.png"><img width="100%" src="assets/deadpan-turnaround.png" alt="2D reference sheet with front, back, side, three-quarter and face views"></a></td>
+<td width="38%"><a href="assets/deadpan-model.png"><img width="100%" src="assets/deadpan-model.png" alt="Generated and textured 3D character in Blender, shown in close-up and full length"></a></td>
+</tr>
+</table>
 
-**01 · [Original 2D turnaround](assets/deadpan-turnaround.png)** &nbsp; / &nbsp; **02 · [3D model and face detail](assets/deadpan-model.png)**
+**Example story prompt**
+
+> Make a 15-second comedy about a runner who wins a race without changing his expression. Use the attached 2D sheet to model and texture him in Blender. Match the split eyebrow, half-closed eyes, ribbed tank top and knotted drawstring. Show me the face and full body for approval before rigging and animating the finish.
 
 **How close is the match?** Our goal is 99% visual likeness. These stills show the visual comparison. A measured score would require matching camera angles and annotated landmarks.
 

@@ -31,9 +31,11 @@ table{width:100%;border-collapse:separate;border-spacing:0;background:#1b1815;bo
 td,th{padding:13px 17px;text-align:left;vertical-align:top}td{border-top:1px solid #ffffff10}th{color:#ffd66a;background:#302415}
 td:first-child{min-width:134px}li{margin:.58em 0}li::marker{color:#ffa534}section{clear:both}summary{cursor:pointer;font-weight:600;color:#ffcf54}
 @media(max-width:650px){img[align=right]{display:block;float:none;margin:0 auto 24px}body{font-size:15px}td,th{padding:10px}table{display:block;overflow:auto}blockquote,pre{padding:14px}td:first-child{min-width:94px}}
-.character-pair{display:grid;grid-template-columns:1.62fr 1fr;gap:12px}
-.character-pair img{width:100%;display:block}
-@media(max-width:650px){.character-pair{grid-template-columns:1fr}}
+.character-pair{display:table;table-layout:fixed}
+.character-pair th{text-align:center;vertical-align:middle}
+.character-pair td{padding:5px;vertical-align:middle;min-width:0}
+.character-pair img{width:100%;display:block;border-radius:8px}
+@media(max-width:650px){.character-pair th{padding:8px 3px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 </style><body id="top">${main.replace('<br clear="right">','<br clear="right">'+player)}${sections}</body></html>`)
