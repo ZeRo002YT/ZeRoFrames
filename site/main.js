@@ -1,6 +1,60 @@
 const $=s=>document.querySelector(s)
 const all=s=>[...document.querySelectorAll(s)]
 const motion=matchMedia('(prefers-reduced-motion: reduce)')
+let motionOn=!motion.matches
+const motionButton=$('#motion')
+const ruler=$('.ruler')
+let elapsed=0, previous=null, frameRequest, visible=false
+function clock(now){
+  if(previous!==null) elapsed=(elapsed+now-previous)%16000
+  previous=now
+  const frame=Math.floor(elapsed*30/1000)
+  const pad=n=>String(n).padStart(2,'0')
+  $('#timecode').textContent='00:'+pad(Math.floor(frame/30))+':'+pad(frame%30)
+  ruler.style.setProperty('--position',(frame/480*99)+'%')
+  frameRequest=requestAnimationFrame(clock)
+}
+function syncClock(){
+  cancelAnimationFrame(frameRequest)
+  previous=null
+  if(visible && motionOn && !document.hidden)frameRequest=requestAnimationFrame(clock)
+}
+function setMotion(on){
+  motionOn=on
+  document.documentElement.dataset.motion=on?'on':'off'
+  const action=on?'Pause motion':'Play motion'
+  motionButton.title=action
+  motionButton.setAttribute('aria-label',action)
+  motionButton.querySelector('path').setAttribute('d',on?'M8 5v14M16 5v14':'M6 4v16l13-8Z')
+  syncClock()
+}
+setMotion(motionOn)
+motionButton.onclick=()=>setMotion(!motionOn)
+motion.addEventListener('change',()=>setMotion(!motion.matches))
+new IntersectionObserver(([entry])=>{
+  visible=entry.isIntersecting
+  syncClock()
+}).observe(ruler)
+document.addEventListener('visibilitychange',syncClock)
+
+// The contact glow starts at the pointer. Keyboard activation starts in the center.
+function feedback(event){
+  const control=event.target.closest('button, a')
+  if(!control || !motionOn)return
+  const rect=control.getBoundingClientRect()
+  const x=event.type==='pointerdown'?event.clientX-rect.left:rect.width/2
+  const y=event.type==='pointerdown'?event.clientY-rect.top:rect.height/2
+  const size=Math.min(360,Math.hypot(rect.width,rect.height)*1.7)
+  const ring=document.createElement('span')
+  ring.className='touch-glow'
+  ring.setAttribute('aria-hidden','true')
+  Object.assign(ring.style,{left:x-size/2+'px',top:y-size/2+'px',width:size+'px',height:size+'px'})
+  control.append(ring)
+  ring.animate([{transform:'scale(.02)',opacity:.76},{transform:'scale(1)',opacity:0}],{duration:520,easing:'cubic-bezier(.17,.72,.34,1)'}).finished.finally(()=>ring.remove())
+  control.animate([{scale:'1'},{scale:rect.width>340?'.985':'.955',offset:.3},{scale:'1.012',offset:.75},{scale:'1'}],{duration:320,easing:'ease-out'})
+}
+document.addEventListener('pointerdown',e=>{if(e.button===0)feedback(e)})
+document.addEventListener('click',e=>{if(e.detail===0)feedback(e)})
 const local=location.protocol==='file:' && document.body.hasAttribute('data-local-review')
 if(local){
   $('#download').href='../../ZeRoFrames-review.zip'
@@ -11,7 +65,7 @@ if(local){
   links[3].href='../LICENSE'
 }
 const animate=el=>{
-  if(!motion.matches)el.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:480,easing:'ease-out'})
+  if(motionOn)el.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:480,easing:'ease-out'})
 }
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
   if(entry.isIntersecting){animate(entry.target);observer.unobserve(entry.target)}
@@ -88,12 +142,17 @@ all('.modes button').forEach((button,i)=>button.onclick=()=>choose(i))
 choose(2)
 all('.copy').forEach(button=>button.onclick=async()=>{
   const target=document.getElementById(button.dataset.copy)
-  const label=button.querySelector('span')
+  const label=button.querySelector('span:not(.touch-glow)')
   try{await navigator.clipboard.writeText(target.textContent);label.textContent='Copied'}
   catch{
     const range=document.createRange();range.selectNodeContents(target)
     const sel=getSelection();sel.removeAllRanges();sel.addRange(range)
     label.textContent='Text selected'
   }
-  setTimeout(()=>label.textContent=target.id==='cmd'?'Copy':'Copy prompt',1900)
+  button.classList.add('confirmed')
+  clearTimeout(button.resetTimer)
+  button.resetTimer=setTimeout(()=>{
+    button.classList.remove('confirmed')
+    label.textContent=target.id==='cmd'?'Copy':'Copy prompt'
+  },1900)
 })
