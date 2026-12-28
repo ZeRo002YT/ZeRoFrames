@@ -1,5 +1,6 @@
 """Install optional local skill runtimes with Python 3.11 or 3.12."""
 import json
+import filecmp
 import re
 import os
 from pathlib import Path
@@ -23,15 +24,44 @@ bin_dir = env / ("Scripts" if os.name == "nt" else "bin")
 python = bin_dir / ("python.exe" if os.name == "nt" else "python")
 os.environ["PATH"] = str(bin_dir) + os.pathsep + os.environ["PATH"]
 
-for exe in ("ffmpeg", "ffprobe"):
-    if not shutil.which(exe):
-        source = subprocess.check_output(
-            ["node", "-p", f"require('@{exe}-installer/{exe}').path"], text=True
-        ).strip()
-        shutil.copy2(source, bin_dir / Path(source).name)
-
 def run(*args):
     subprocess.run([str(python), *args], check=True)
+
+def bundled(exe):
+    return Path(subprocess.check_output(
+        ["node", "-p", f"require('@{exe}-installer/{exe}').path"], text=True
+    ).strip())
+
+def supports_watch(exe):
+    if not exe:
+        return False
+    result = subprocess.run([exe, "-hide_banner", "-h", "filter=scale"],
+                            capture_output=True, timeout=20)
+    return result.returncode == 0 and b"force_divisible_by" in result.stdout + result.stderr
+
+if not shutil.which("ffprobe"):
+    probe = bundled("ffprobe")
+    shutil.copy2(probe, bin_dir / probe.name)
+
+# Watch needs a newer scale filter than some of the npm platform builds.
+if not supports_watch(shutil.which("ffmpeg")):
+    legacy = bundled("ffmpeg")
+    target = bin_dir / legacy.name
+    if target.is_symlink() or (target.exists() and not filecmp.cmp(target, legacy, shallow=False)):
+        raise SystemExit(f"Please update the custom FFmpeg at {target} to support force_divisible_by.")
+    run("-m", "pip", "install", "--only-binary=:all:", "imageio-ffmpeg==0.8.2")
+    source = Path(subprocess.check_output(
+        [str(python), "-c", "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"],
+        encoding="utf-8"
+    ).strip()).resolve()
+    if not source.is_relative_to(env.resolve()) or not supports_watch(source):
+        raise SystemExit("Install a current FFmpeg with force_divisible_by support and retry.")
+    # Preserve system installations and avoid writing through links.
+    import tempfile
+    with tempfile.TemporaryDirectory(dir=bin_dir) as scratch:
+        replacement = Path(scratch) / target.name
+        shutil.copy2(source, replacement)
+        replacement.replace(target)
 
 revision = json.loads(Path("skills-lock.json").read_text())["skills"]["rea-video"]["commit"]
 if not re.fullmatch("[0-9a-f]{40}", revision):

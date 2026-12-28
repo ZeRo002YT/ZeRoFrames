@@ -21,7 +21,7 @@ const article=marked.parse(md,{gfm:true}).replace(/<h([1-6])>(.*?)<\/h\1>/g,(_,n
  '<h'+n+' id="'+slugger.slug(label.replace(/<[^>]*>/g,''))+'">'+label+'</h'+n+'>')
  .replace(/<img src="https:[^"]+" alt="([^"]+)">/g,(_,alt)=>{
  if(alt==='Visit official website')return '<span class="website">VISIT OFFICIAL WEBSITE</span>'
- const values={Tests:'workflow',Release:'1.0.1',MIT:'MIT',Blender:'5',TypeScript:'React'}
+ const values={Tests:'workflow',Release:JSON.parse(read('package.json')).version,MIT:'MIT',Blender:'5',TypeScript:'React'}
  return '<span class="badge">'+(alt==='MIT'?'license':alt)+'<b>'+esc(values[alt]||'')+'</b></span>'
  })
  .replaceAll('https://zero002yt.github.io/ZeRoFrames/','pages-preview/index.html')
@@ -39,7 +39,7 @@ function repo(){
  <section class="listing"><div class="entry latest"><strong>ZeRo002YT</strong><span>${esc(git('log','-1','--format=%s'))}</span><b>${git('rev-list','--count','HEAD')} commits</b></div>${list}</section>
  ${readme}</div><aside><h3>About</h3><p>A Blender and Remotion engine for vertical 3D video, with timed JSON shots, audio mixing, render monitoring and Codex skills.</p><a href="pages-preview/index.html">↗ zero002yt.github.io/ZeRoFrames/</a>
  <p>${['blender','remotion','video-editing','3d-animation','codex-skills','ffmpeg','typescript','python','video-production','rendering','react'].map(t=>'<i>'+t+'</i>').join(' ')}</p>
- <a href="#readme">▤ &nbsp; Readme</a><br><a href="LICENSE">⚖ &nbsp; MIT license</a><hr><h3>Releases</h3><p class="muted">v1.0.1</p></aside></main>`
+ <a href="#readme">▤ &nbsp; Readme</a><br><a href="LICENSE">⚖ &nbsp; MIT license</a><hr><h3>Releases</h3><p class="muted">v${JSON.parse(read('package.json')).version}</p></aside></main>`
 }
 const markup=`<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${name} · Local GitHub preview</title>
