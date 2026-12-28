@@ -42,4 +42,6 @@ python tools/setup-skills.py
 
 Use `py -3.12` on Windows or `python3` on macOS/Linux when needed. This creates .venv, installs speech recognition and the three Python skill runtimes, downloads Chromium and checks their CLIs. Linux may require additional Playwright system libraries. Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Use that environment for Codex shell commands. For speech alone use `python -m pip install -r requirements.txt` inside an active virtual environment.
 
+Setup also makes a one-second test clip locally, probes it with rea-video, extracts a frame with Watch and opens it in Chromium through Playwright. It checks imports for OCR and speech recognition without downloading speech models. To repeat those checks after activating the environment, run `python tools/check-skills.py`. No personal footage or cloud credentials are needed.
+
 Choose local analysis for private videos. Watch may upload media when configured with a Gemini key. Review each upstream SKILL.md before use. External services, model downloads, credentials, subscription licenses and app connectors are separate from repository skills. No personal accounts or API keys are bundled.

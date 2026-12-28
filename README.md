@@ -170,6 +170,8 @@ npm run demo
 
 Setup installs dependencies, fetches 16 skills alongside the two bundled skills and checks the engine. Reopen the project if the skills menu needs refreshing. The first render downloads a headless browser. If PowerShell blocks npm, use `npm.cmd` instead.
 
+**Want all the local skill tools?** Install Python 3.12, then run `py -3.12 tools/setup-skills.py` on Windows or `python3.12 tools/setup-skills.py` on macOS or Linux. This sets up a project environment and tests video analysis, frame extraction and browser automation with a generated clip. See [skill setup](docs/skills.md) for activation and [optional plugins and MCP connections](docs/resources.md) for services that need separate installation or sign-in.
+
 ### 3. Confirm the result
 
 Open `out/` and play the newest `bounce-test-preview-*.mp4`. You should see a [bouncing ball](assets/demo.gif) with a short test tone. The demo generates the scene and sound locally. If Blender is missing, set `BLENDER_PATH` in a copy of `.env.example` named `.env`, then run `npm run doctor`.

@@ -10,6 +10,12 @@ import venv
 
 root = Path(__file__).resolve().parent.parent
 os.chdir(root)
+if sys.version_info[:2] not in ((3, 11), (3, 12)):
+    raise SystemExit("Use Python 3.11 or 3.12 for skill setup.")
+os.environ["PYTHONUTF8"] = "1"
+for name in ("watch", "webapp-testing", "rea-video"):
+    if not (root / ".agents" / "skills" / name / "SKILL.md").is_file():
+        raise SystemExit("Run npm run setup before installing the Python tools.")
 env = root / ".venv"
 if not (env / "pyvenv.cfg").exists():
     venv.create(env, with_pip=True)
@@ -37,3 +43,4 @@ run("-m", "pip", "check")
 run("-m", "rea_video", "--help")
 run(".agents/skills/webapp-testing/scripts/with_server.py", "--help")
 run(".agents/skills/watch/scripts/setup.py", "--json")
+run("tools/check-skills.py")
