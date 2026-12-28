@@ -28,5 +28,5 @@ jobs:
         if: github.event_name == 'workflow_dispatch'
         with:
           python-version: '3.12'
-      - run: python tools/setup-skills.py
+      - run: npm run setup:python
         if: github.event_name == 'workflow_dispatch'

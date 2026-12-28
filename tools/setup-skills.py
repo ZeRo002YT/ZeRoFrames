@@ -14,14 +14,24 @@ os.chdir(root)
 if sys.version_info[:2] not in ((3, 11), (3, 12)):
     raise SystemExit("Use Python 3.11 or 3.12 for skill setup.")
 os.environ["PYTHONUTF8"] = "1"
-for name in ("watch", "webapp-testing", "rea-video"):
-    if not (root / ".agents" / "skills" / name / "SKILL.md").is_file():
-        raise SystemExit("Run npm run setup before installing the Python tools.")
+for item in ("watch/scripts/setup.py", "watch/scripts/frames.py",
+             "webapp-testing/scripts/with_server.py", "rea-video/SKILL.md"):
+    if not (root / ".agents" / "skills" / item).is_file():
+        raise SystemExit(f"Missing {item}. Preserve any edited skill folder outside .agents/skills and run npm run setup.")
 env = root / ".venv"
+if env.is_symlink() or env.resolve() != env:
+    raise SystemExit("Use a project-local .venv directory.")
+if env.exists() and not (env / "pyvenv.cfg").is_file():
+    raise SystemExit("Existing .venv is incomplete. Preserve it outside the project before retrying.")
 if not (env / "pyvenv.cfg").exists():
     venv.create(env, with_pip=True)
 bin_dir = env / ("Scripts" if os.name == "nt" else "bin")
 python = bin_dir / ("python.exe" if os.name == "nt" else "python")
+subprocess.run([str(python), "-c",
+                "from pathlib import Path; import sys; "
+                "sys.exit(0 if Path(sys.prefix).resolve()==Path('.venv').resolve() "
+                "and sys.version_info[:2] in ((3,11),(3,12)) else 'Incompatible project environment')"],
+               check=True)
 os.environ["PATH"] = str(bin_dir) + os.pathsep + os.environ["PATH"]
 
 def run(*args):

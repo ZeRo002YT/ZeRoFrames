@@ -12,6 +12,8 @@
 
 **Direct a 3D short in Codex, from the first line of dialogue to the final frame.** ZeRoFrames gives Codex 18 project skills and a local production pipeline. Blender builds the shot, Remotion cuts it together and FFmpeg mixes the sound.
 
+**New here?** [Download the ZIP](https://github.com/ZeRo002YT/ZeRoFrames/archive/refs/heads/main.zip), extract it and open the project folder in Codex. Say **`setup the engine`** to install the tools and render a test clip.
+
 [Text safe area](#text-safe-area) · [Live dashboard](#live-render-dashboard) · [Engine features](#engine-features) · [Example prompt](#try-this-prompt-in-codex) · [2D to 3D](#from-2d-art-to-a-3d-character) · [Get started](#first-render) · [Make a story](#make-a-story) · [3D resources](docs/resources.md)
 
 ## Text safe area
@@ -146,7 +148,7 @@ Attach your character sheet to the **same Codex prompt as your story**. Ask Code
 
 ### 1. Open the engine in Codex
 
-Install [Codex](https://developers.openai.com/codex/), [Node.js 24 LTS](https://nodejs.org/), [Git](https://git-scm.com/) and [Blender](https://www.blender.org/download/). Use Blender 5 with a working graphics driver. The Windows demo was tested in Blender 5.2.
+Start with [Codex](https://developers.openai.com/codex/), an internet connection and a working graphics driver. Codex will check your machine for the remaining tools.
 
 **Starting from a ZIP?** Extract the entire ZIP, including hidden folders. In Codex, open the folder containing `AGENTS.md`, `package.json` and `.agents/`. Start a new local chat in that project. If you see another ZeRoFrames folder inside the one you opened, go one level deeper.
 
@@ -159,18 +161,30 @@ cd ZeRoFrames
 
 ### 2. Ask Codex to set it up
 
-> Read AGENTS.md and README.md. Check my Node, Git and Blender installations. Run npm run setup, verify the 18 skills, then run npm run demo. Show me the MP4, the QA report and the live dashboard address. Explain any missing requirement in plain English.
+Type this in the project chat.
 
-Prefer to run it yourself? Open a terminal in the project folder and enter each command on its own line.
+```text
+setup the engine
+```
+
+Codex checks for missing software, installs the project dependencies and sets up the Python tools for transcription, video analysis and browser testing. It verifies all 18 skill folders, runs the tests and renders a short demo. Review any installation or administrator prompts. The first run downloads browser binaries and may take several minutes.
+
+Codex then walks you through [plugin and MCP connections](docs/connections.md). You can stay local or sign in to selected services through their official screens. Keep credentials out of chat. If the skills menu needs refreshing, reopen the project.
+
+<details>
+<summary>Manual installation and core-only setup</summary>
+
+Install [Node.js 24 LTS](https://nodejs.org/), [Git](https://git-scm.com/), [Blender 5](https://www.blender.org/download/) and [Python 3.12 or 3.11](https://www.python.org/downloads/). In the project folder, run each command on its own line. If PowerShell blocks npm, use `npm.cmd`.
 
 ```sh
 npm run setup
+npm test
 npm run demo
 ```
 
-Setup installs dependencies, fetches 16 skills alongside the two bundled skills and checks the engine. Reopen the project if the skills menu needs refreshing. The first render downloads a headless browser. If PowerShell blocks npm, use `npm.cmd` instead.
+To skip Python, use `npm run setup:core` instead of the first command. This still downloads 16 skills alongside the two bundled skills. Run `npm run setup:python` to add the Python tools later. See [skill setup](docs/skills.md) for troubleshooting.
 
-**Want all the local skill tools?** Install Python 3.12, then run `py -3.12 tools/setup-skills.py` on Windows or `python3.12 tools/setup-skills.py` on macOS or Linux. This sets up a project environment and tests video analysis, frame extraction and browser automation with a generated clip. See [skill setup](docs/skills.md) for activation and [optional plugins and MCP connections](docs/resources.md) for services that need separate installation or sign-in.
+</details>
 
 ### 3. Confirm the result
 

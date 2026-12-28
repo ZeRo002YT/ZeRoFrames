@@ -1,6 +1,6 @@
 {
   "name": "zeroframes",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "scripts": {
     "monitor": "node tools/render-monitor.cjs start",
@@ -18,7 +18,9 @@
     "test": "npm run typecheck && node tools/monitor.test.cjs && node --test tests/*.test.mjs",
     "demo": "node tools/engine.mjs demo",
     "skills": "node tools/skills.mjs",
-    "setup": "npm ci --ignore-scripts && node tools/prepare-media.mjs && npm run skills && npm run doctor",
+    "setup": "node tools/setup.mjs",
+    "setup:core": "node tools/setup.mjs --core",
+    "setup:python": "node tools/setup.mjs --python-only",
     "showcase": "node tools/showcase.mjs",
     "pages": "node tools/build-pages.mjs",
     "preview:github": "node tools/preview-github.mjs"

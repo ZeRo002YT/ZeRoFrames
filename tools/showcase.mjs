@@ -6,12 +6,12 @@ import {marked} from 'marked'
 const read = file => readFileSync(file,'utf8')
 const main = marked.parse(read('README.md')).replace(/<a href="https:\/\/zero002yt.github.io\/ZeRoFrames\/"><img[^>]*><\/a>/,'<a href="pages-preview/index.html">Visit the website ↗</a>').replace(/<h2>([^<]+)<\/h2>/g,(_,t)=>'<h2 id="'+t.toLowerCase().replaceAll(' ','-')+'">'+t+'</h2>').replace(/<a href="https:\/\/github.com\/ZeRo002YT\/ZeRoFrames\/(actions|releases)[^"]*"><img[^>]*><\/a>/g,'')
   .replace(/<a href="LICENSE"><img[^>]*><\/a>|<img src="https:\/\/img.shields.io[^>]*>/g,'')
-  .replace(/href="docs\/(skills|stories|resources).md"/g,'href="#$1"')
+  .replace(/href="docs\/(skills|stories|resources|connections).md"/g,'href="#$1"')
 const player=existsSync('out/showcase.mp4')?'<details><summary>Play the original video locally</summary><video controls preload="none" width="306" src="out/showcase.mp4"></video></details>':''
-const sections=['resources','skills','stories'].map(name=>
+const sections=['resources','skills','stories','connections'].map(name=>
   '<section id="'+name+'">'+marked.parse(read('docs/'+name+'.md'))
     .replaceAll('href="../','href="').replaceAll('href="README.md"','href="#top"')
-    .replace(/href="(skills|stories|resources).md"/g,'href="#$1"')+'</section>').join('')
+    .replace(/href="(skills|stories|resources|connections).md"/g,'href="#$1"')+'</section>').join('')
 writeFileSync('REVIEW.html',`<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">

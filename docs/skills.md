@@ -32,15 +32,15 @@ Open the directory containing AGENTS.md. Keep hidden directories when copying th
 - [watch](https://github.com/bradautomates/claude-video/tree/03ceb42f7fa2c4439aca01752118044baabffb8f/skills/watch)
 - [webapp-testing](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing)
 
-## Optional runtimes
+## Local tools included in setup
 
-Install Python 3.11 or 3.12. After npm setup run the following from the root.
+Open the extracted folder in Codex and say **setup the engine**. The default `npm run setup` includes the Python tools. It selects an existing project environment or looks for Python 3.12 or 3.11. Use `npm run setup:core` for the renderer alone. To add or retry just the Python tools after core setup, run this from the project root.
 
 ```sh
-python tools/setup-skills.py
+npm run setup:python
 ```
 
-Use `py -3.12` on Windows or `python3` on macOS/Linux when needed. This creates .venv, installs speech recognition and the three Python skill runtimes, downloads Chromium and checks their CLIs. Linux may require additional Playwright system libraries. Activate with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. Use that environment for Codex shell commands. For speech alone use `python -m pip install -r requirements.txt` inside an active virtual environment.
+Setup creates `.venv`, installs speech recognition and the three Python skill runtimes, downloads Chromium and checks their CLIs. Linux may need the matching Python venv package and Playwright system libraries. The engine detects the environment automatically. For manual Python commands activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell. See [Connect your creative tools](connections.md) for optional accounts and MCP servers.
 
 Setup also makes a one-second test clip locally, probes it with rea-video, extracts a frame with Watch and opens it in Chromium through Playwright. It checks imports for OCR and speech recognition without downloading speech models. To repeat those checks after activating the environment, run `python tools/check-skills.py`. No personal footage or cloud credentials are needed.
 

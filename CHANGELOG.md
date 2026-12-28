@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Start installation by telling Codex “setup the engine” from the extracted project.
+- Include the Python tools and browser checks by default, with separate core and Python commands for recovery.
+- Guide users through optional plugin and MCP connections and verify each selected integration.
+
 ## 1.0.2
 
 - Supply a compatible FFmpeg for Watch when the system has no suitable build.
