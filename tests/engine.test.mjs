@@ -27,7 +27,9 @@ test('asset-free checkout and shot validation',t=>{
   assert.match(check().stderr,/Blender source/)
   writeFileSync(join(cwd,story.shots[0].blend),'fixture placeholder')
   execFileSync(ff.path,['-v','error','-f','lavfi','-i','sine=duration=1',story.voice],{cwd})
-  assert.match(check().stdout,/36 frames/)
+  const checked=check()
+  assert.equal(checked.status,0,checked.stderr)
+  assert.match(checked.stdout,/36 frames/)
   story.shots[0].in=0.2
   assert.match(check().stderr,/Timeline gap/)
 })

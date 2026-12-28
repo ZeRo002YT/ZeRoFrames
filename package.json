@@ -18,7 +18,7 @@
     "test": "npm run typecheck && node tools/monitor.test.cjs && node --test tests/*.test.mjs",
     "demo": "node tools/engine.mjs demo",
     "skills": "node tools/skills.mjs",
-    "setup": "npm ci --ignore-scripts && npm run skills && npm run doctor",
+    "setup": "npm ci --ignore-scripts && node tools/prepare-media.mjs && npm run skills && npm run doctor",
     "showcase": "node tools/showcase.mjs",
     "pages": "node tools/build-pages.mjs",
     "preview:github": "node tools/preview-github.mjs"
