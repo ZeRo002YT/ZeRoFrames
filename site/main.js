@@ -16,7 +16,7 @@ function clock(now){
 function syncClock(){
   cancelAnimationFrame(frameRequest)
   previous=null
-  if(visible && !document.hidden)frameRequest=requestAnimationFrame(clock)
+  if(motionOn && visible && !document.hidden)frameRequest=requestAnimationFrame(clock)
 }
 function setMotion(on){
   motionOn=on

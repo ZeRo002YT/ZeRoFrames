@@ -1,6 +1,7 @@
 // Local approximation of a GitHub visitor's view. No GitHub API calls or uploads.
 import {readFileSync, writeFileSync} from 'node:fs'
 import {execFileSync} from 'node:child_process'
+import {clean} from './sanitize.mjs'
 import {marked} from 'marked'
 import GithubSlugger from 'github-slugger'
 const read=f=>readFileSync(f,'utf8')
@@ -20,11 +21,11 @@ const article=marked.parse(md,{gfm:true}).replace(/<h([1-6])>(.*?)<\/h\1>/g,(_,n
  '<h'+n+' id="'+slugger.slug(label.replace(/<[^>]*>/g,''))+'">'+label+'</h'+n+'>')
  .replace(/<img src="https:[^"]+" alt="([^"]+)">/g,(_,alt)=>{
  if(alt==='Visit official website')return '<span class="website">VISIT OFFICIAL WEBSITE</span>'
- const values={Tests:'workflow',Release:'pending',MIT:'MIT',Blender:'5',TypeScript:'React'}
+ const values={Tests:'workflow',Release:'1.0.1',MIT:'MIT',Blender:'5',TypeScript:'React'}
  return '<span class="badge">'+(alt==='MIT'?'license':alt)+'<b>'+esc(values[alt]||'')+'</b></span>'
  })
  .replaceAll('https://zero002yt.github.io/ZeRoFrames/','pages-preview/index.html')
-const readme='<section id="readme">'+('<div class="tabs"><b>'+book+' README</b><a href="LICENSE">MIT license</a></div>')+'<article class="markdown-body">'+article+'</article></section>'
+const readme='<section id="readme">'+('<div class="tabs"><b>'+book+' README</b><a href="LICENSE">MIT license</a></div>')+'<article class="markdown-body">'+clean(article)+'</article></section>'
 function repo(){
  const entries=git('ls-files').split('\n').filter(Boolean)
  const rows=[...new Set(entries.map(f=>f.split('/')[0]))].map(n=>[n,entries.some(f=>f.startsWith(n+'/'))])
@@ -38,9 +39,9 @@ function repo(){
  <section class="listing"><div class="entry latest"><strong>ZeRo002YT</strong><span>${esc(git('log','-1','--format=%s'))}</span><b>${git('rev-list','--count','HEAD')} commits</b></div>${list}</section>
  ${readme}</div><aside><h3>About</h3><p>A Blender and Remotion engine for vertical 3D video, with timed JSON shots, audio mixing, render monitoring and Codex skills.</p><a href="pages-preview/index.html">↗ zero002yt.github.io/ZeRoFrames/</a>
  <p>${['blender','remotion','video-editing','3d-animation','codex-skills','ffmpeg','typescript','python','video-production','rendering','react'].map(t=>'<i>'+t+'</i>').join(' ')}</p>
- <a href="#readme">▤ &nbsp; Readme</a><br><a href="LICENSE">⚖ &nbsp; MIT license</a><hr><h3>Releases</h3><p class="muted">No release published</p></aside></main>`
+ <a href="#readme">▤ &nbsp; Readme</a><br><a href="LICENSE">⚖ &nbsp; MIT license</a><hr><h3>Releases</h3><p class="muted">v1.0.1</p></aside></main>`
 }
-const markup=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+const markup=`<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${name} · Local GitHub preview</title>
 <style>${css}
 *{box-sizing:border-box}body{margin:0;background:#0d1117;color:#f0f6fc;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#58a6ff;text-decoration:none}a:hover{text-decoration:underline}

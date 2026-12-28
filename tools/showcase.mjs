@@ -1,4 +1,5 @@
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
+import {clean} from './sanitize.mjs'
 import {marked} from 'marked'
 
 // Build a local reading copy from project documents. Never serve the project tree.
@@ -13,7 +14,7 @@ const sections=['resources','skills','stories'].map(name=>
     .replace(/href="(skills|stories|resources).md"/g,'href="#$1"')+'</section>').join('')
 writeFileSync('REVIEW.html',`<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' file: data:; style-src 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>ZeRoFrames · Repository review</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px;color-scheme:dark}
@@ -38,5 +39,5 @@ td:first-child{min-width:134px}li{margin:.58em 0}li::marker{color:#ffa534}sectio
 @media(max-width:650px){.character-pair th{padding:8px 3px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-</style><body id="top">${main.replace('<br clear="right">','<br clear="right">'+player)}${sections}</body></html>`)
+</style><body id="top">${clean(main).replace(/<br clear="right"\s*\/?>/,'<br clear="right">'+player)}${clean(sections)}</body></html>`)
 console.log('Open REVIEW.html locally.')

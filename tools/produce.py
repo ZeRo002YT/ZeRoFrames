@@ -130,9 +130,11 @@ def review(scene,a,i):
         if min(r[2],q[2])>max(r[0],q[0]) and min(r[3],q[3])>max(r[1],q[1]):
             findings.append([a['start']+i,n+' / '+m,'projected bounds overlap'])
 findings=[]
-for a in data['shots']:
+for index,a in enumerate(data['shots']):
     bpy.ops.wm.open_mainfile(filepath=str(Path(a['blend']).resolve()),use_scripts=False)
     scene=bpy.context.scene
+    scene.render.use_compositing=False  # Prevent File Output nodes writing outside this job
+    scene.render.use_sequencer=False
     setup(scene,a)
     times=[a.get('first',1)]
     for i in range(1,a['length']):times.append(times[-1]+speed(a.get('speed',[[0,1]]),(i-.5)/30))
@@ -149,6 +151,7 @@ for a in data['shots']:
     with tempfile.TemporaryDirectory(dir=Path(plan).parent) as tmp:
         prev=0
         for i,f in enumerate(times):
+            if abs(f)>1048574: raise ValueError('Source frame out of range')
             if scene.rigidbody_world:
                 for fr in range(prev+1,int(f)):scene.frame_set(fr)
             prev=int(f)
@@ -160,5 +163,5 @@ for a in data['shots']:
         poster=Path(plan).parent / ('shot-%d.png' % a['start'])
         shutil.copyfile(scene.render.filepath,poster)
         print("Saved: '%s'" % poster,flush=True)
-        subprocess.run([ff,'-v','error','-n','-framerate','30','-i',str(Path(tmp)/'%06d.png'),'-c:v','libx264','-pix_fmt','yuv420p','-crf','15' if final else '19',str(Path('public')/a['src'])],check=True)
+        subprocess.run([ff,'-v','error','-n','-framerate','30','-i',str(Path(tmp)/'%06d.png'),'-c:v','libx264','-pix_fmt','yuv420p','-crf','15' if final else '19',str(Path(plan).parent/'media'/f'{index}.mp4')],check=True)
 Path(plan).with_name('staging.json').write_text(json.dumps(findings,indent=2))

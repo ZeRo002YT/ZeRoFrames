@@ -8,7 +8,7 @@ const base = fs.realpathSync(path.join(__dirname,'..'));
 const folder = path.join(base,'.render-monitor');
 const host = '127.0.0.1'
 let port = 4317
-const workspace = require('node:crypto').createHash('sha256').update(base).digest('hex').slice(0,16)
+const workspace = require('node:crypto').createHash('sha256').update('v2:'+base).digest('hex').slice(0,16)
 const valid = id => typeof id==='string' && /^[a-zA-Z0-9_-][a-zA-Z0-9_.-]{0,79}$/.test(id);
 const iso = ms => new Date(ms).toISOString();
 function inWorkspace(p) {
@@ -18,6 +18,7 @@ function inWorkspace(p) {
   return p;
 }
 function local(p) {
+  if(fs.lstatSync(folder,{throwIfNoEntry:false})?.isSymbolicLink())throw Error('Linked monitor directory');
   const abs=inWorkspace(path.resolve(base,p));
   return inWorkspace(fs.realpathSync(abs));
 }
@@ -94,6 +95,7 @@ function photo(job,name){
   for(const p of [name,path.resolve(base,path.dirname(job.log),name)]){
     try {
       const file=local(p);
+      if(!path.relative(base,file).split(path.sep).join('/').startsWith('out/jobs/'))continue;
       if(!/\.(png|jpe?g)$/i.test(file)||!fs.statSync(file).isFile())continue;
       const b=Buffer.alloc(8),fd=fs.openSync(file,'r');
       try{fs.readSync(fd,b,0,8,0)}finally{fs.closeSync(fd)}
@@ -109,7 +111,7 @@ function status(id){
   let updated=started,stamp=null,p={frame:0,total:goal};
   try {
     const file=local(log),st=fs.statSync(file);
-    if(!st.isFile())throw Error('Invalid log');
+    if(!st.isFile()||!file.endsWith('.log'))throw Error('Invalid log');
     updated=iso(st.mtimeMs);stamp=[file,st.mtimeMs,st.size,goal].join('|');
     if(cache.get(id)?.stamp===stamp)p=cache.get(id).p;
     else {
@@ -133,15 +135,24 @@ function status(id){
 }
 
 function serve(){
+  const html=fs.readFileSync(local('tools/render-monitor.html'),'utf8').replaceAll('\r\n','\n');
+  const script=html.split('<script>')[1].split('</script>')[0];
+  const hash=require('node:crypto').createHash('sha256').update(script).digest('base64');
   const server=http.createServer((req,res)=>{
     res.setHeader('Cache-Control','no-store');
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Cross-Origin-Resource-Policy','same-origin');
+    res.setHeader('X-Frame-Options','DENY');
+    res.setHeader('Referrer-Policy','no-referrer');
+    res.setHeader('Content-Security-Policy',"default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; connect-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'sha256-"+hash+"'");
     const fail=n=>{res.statusCode=n;res.end()};
     if(![host+':'+port,'localhost:'+port].includes(req.headers.host))return fail(403);
     if(req.method!=='GET'&&req.method!=='HEAD')return fail(405);
     const route=req.url.split('?')[0];
     try{
+      const site=req.headers['sec-fetch-site'];
+      const direct=route==='/'&&req.headers['sec-fetch-mode']==='navigate'&&req.headers['sec-fetch-dest']==='document';
+      if(!direct&&((site&&!['same-origin','none'].includes(site))||(req.headers.origin&&req.headers.origin!=='http://'+req.headers.host)))return fail(403);
       if(route==='/api/status'){
         const jobs=[];
         for(const id of ids())try{jobs.push(status(id).job)}catch{}
@@ -153,17 +164,18 @@ function serve(){
         route.startsWith('/preview/')?status(route.slice(9)).image:null;
       if(!resource)return fail(404);
       res.setHeader('Content-Type',resource.type);
+      if(route==='/')return res.end(html);
       const stream=fs.createReadStream(resource.file);
       stream.on('error',()=>res.destroy());stream.pipe(res);
     }catch{fail(404)}
   });
   server.on('error',e=>{console.error(e.message);process.exitCode=1});
-  server.listen(port,host,()=>console.log('http://'+host+':'+port+'/'));
+  server.listen(port,host,()=>{port=server.address().port;console.log('http://'+host+':'+port+'/')});
 }
 async function online(){
   try{
-    const r=await fetch('http://'+host+':'+port+'/api/status',{signal:AbortSignal.timeout(1100)});
-    return r.ok && (await r.json()).workspace===workspace ? 'ours' : 'busy';
+    const r=await fetch('http://'+host+':'+port+'/api/status',{redirect:'manual',signal:AbortSignal.timeout(1100)});
+    return r.ok && (await r.json().catch(()=>({}))).workspace===workspace ? 'ours' : 'busy';
   }catch{return false}
 }
 async function main([cmd,id,project,engine,stage,file,total]) {
@@ -180,7 +192,10 @@ async function main([cmd,id,project,engine,stage,file,total]) {
       }
       if(await online()!=='ours')throw Error('Dashboard did not start on port '+port);
     }
-    fs.mkdirSync(folder,{recursive:true}); fs.writeFileSync(path.join(folder,'port'),String(port));
+    fs.mkdirSync(folder,{recursive:true}); local(folder);
+    const tmp=path.join(folder,'port-'+process.pid);
+    fs.writeFileSync(tmp,String(port),{flag:'wx'});
+    fs.renameSync(tmp,path.join(folder,'port'));
     return console.log('http://'+host+':'+port+'/');
   }
   if(cmd==='finish')save({...load(id),finished:iso(Date.now())});

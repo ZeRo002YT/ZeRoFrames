@@ -1,3 +1,4 @@
+import {inputOptions} from './paths.mjs'
 import fs from 'node:fs'
 import {dictionary} from 'cmu-pronouncing-dictionary'
 export function cues(words,offset=0){
@@ -17,7 +18,7 @@ export function mix(run,ff,s,out){
   if(!path||!fs.existsSync(path)||![at,duration,volume].every(Number.isFinite)||at<0||duration<=0||volume<0)throw Error('Invalid audio event '+path)
   const i=tracks.length
   if(loop)args.push('-stream_loop','-1')
-  args.push('-i',path)
+  args.push(...inputOptions,'-i',path)
   filters.push('['+i+':a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration='+duration+',asetpts=PTS-STARTPTS,volume='+volume+',adelay='+Math.round(at*1000)+'|'+Math.round(at*1000)+',apad,atrim=duration='+s.seconds+'[t'+i+']')
   tracks.push('[t'+i+']')
  }

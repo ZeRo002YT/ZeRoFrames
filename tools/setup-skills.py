@@ -1,5 +1,6 @@
 """Install optional local skill runtimes with Python 3.11 or 3.12."""
 import json
+import re
 import os
 from pathlib import Path
 import subprocess
@@ -27,6 +28,8 @@ def run(*args):
     subprocess.run([str(python), *args], check=True)
 
 revision = json.loads(Path("skills-lock.json").read_text())["skills"]["rea-video"]["commit"]
+if not re.fullmatch("[0-9a-f]{40}", revision):
+    raise ValueError("Expected pinned skill revision")
 run("-m", "pip", "install", "-r", "requirements.txt", "playwright", "yt-dlp",
     "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video.git@" + revision)
 run("-m", "playwright", "install", "chromium")

@@ -7,6 +7,7 @@ const key=engine+'-'+Date.now()+'-'+process.pid, monitor=path.join(__dirname,'re
 const log=path.resolve(__dirname,'../.render-monitor',key+'.log')
 const call=(...a)=>spawnSync(process.execPath,[monitor,...a],{encoding:'utf8',windowsHide:true})
 fs.mkdirSync(path.dirname(log),{recursive:true})
+if(fs.lstatSync(path.dirname(log)).isSymbolicLink())throw Error('Linked monitor directory')
 const stream=fs.createWriteStream(log,{flags:'wx'})
 if(call('track',key,project,engine,stage,log,total).status!==0)console.warn('Unable to register render in monitor')
 const server=spawn(process.execPath,[monitor,'start'],{windowsHide:true,stdio:['ignore','inherit','inherit']})

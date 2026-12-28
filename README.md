@@ -78,7 +78,7 @@ Codex uses the style to plan the art and acting. At render time, the selected le
 ### Check the cut before you commit to a final
 
 - **Fast previews, full-resolution finals.** Preview at 540 × 960 with Eevee. Render natively at 1080 × 1920 and 30 fps with Cycles, adaptive sampling, denoising and OptiX where available. CPU fallback handles other systems.
-- **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `public/productions/<job>/staging.json`.
+- **Staging review.** Look for out-of-frame subjects, overlapping bounds and caption conflicts in `out/jobs/<job>/staging.json`.
 - **Export checks.** Review frame counts, dimensions, audio levels, decoding errors and warnings for black, frozen or silent sections. Every render gets a timestamped output and a QA report.
 
 ## Try this prompt in Codex
